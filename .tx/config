@@ -1,0 +1,8 @@
+[main]
+host = https://app.transifex.com
+
+[o:quassel:p:quassel:r:master]
+file_filter = <lang>.po
+source_file = quassel.pot
+source_lang = en
+type = PO
