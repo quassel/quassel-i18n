@@ -1,0 +1,758 @@
+{
+  "ignore": [
+    "Daniel Albers",
+    "FIRST AUTHOR",
+    "Launchpad Translations Administrators",
+    "Transifex Bot"
+  ],
+  "aliases": {
+    "adolfo jayme": {
+      "name": "Adolfo Jayme Barrientos",
+      "nick": ""
+    },
+    "adolfo jayme-barrientos": {
+      "name": "Adolfo Jayme Barrientos",
+      "nick": ""
+    },
+    "adolfo jayme barrientos": {
+      "name": "Adolfo Jayme Barrientos",
+      "nick": ""
+    },
+    "cedric31": {
+      "name": "Cédric Valmary",
+      "nick": "Cedric31"
+    },
+    "chris": {
+      "name": "Chris Egeland",
+      "nick": ""
+    },
+    "condex": {
+      "name": "David Calvo",
+      "nick": "Condex"
+    },
+    "contradictioned": {
+      "name": "Manuel Hoffmann",
+      "nick": "contradictioned"
+    },
+    "cordata": {
+      "name": "Tinjo Kohen",
+      "nick": "cordata"
+    },
+    "crystal rainslide": {
+      "name": "Crystal RainSlide",
+      "nick": "RainSlide"
+    },
+    "demiray “tulliana” muhterem": {
+      "name": "Demiray Muhterem",
+      "nick": "tulliana"
+    },
+    "differentreality": {
+      "name": "Stella Rouzi",
+      "nick": "differentreality"
+    },
+    "dongorongoro": {
+      "name": "Jonathan Farnham",
+      "nick": "Dongorongoro"
+    },
+    "enjolras": {
+      "name": "Miguel Revilla",
+      "nick": "enjolras"
+    },
+    "francesco": {
+      "name": "Francesco",
+      "nick": "Francis"
+    },
+    "francis": {
+      "name": "Francesco",
+      "nick": "Francis"
+    },
+    "fredrik h": {
+      "name": "Fredrik H",
+      "nick": "zNigel"
+    },
+    "freqmod": {
+      "name": "Frederik M.J. Vestre",
+      "nick": "freqmod"
+    },
+    "furyfire": {
+      "name": "Jens True",
+      "nick": "furyfire"
+    },
+    "heffer": {
+      "name": "Felix Kaechele",
+      "nick": "Heffer"
+    },
+    "johu": {
+      "name": "Johannes Huber",
+      "nick": "johu"
+    },
+    "jonas thyssen": {
+      "name": "Jonas Benthin Thyssen",
+      "nick": ""
+    },
+    "jonay": {
+      "name": "Jonay Santana",
+      "nick": ""
+    },
+    "jovanj": {
+      "name": "Jovan Jojkić",
+      "nick": "JovanJ"
+    },
+    "larso": {
+      "name": "Lasse Liehu",
+      "nick": "Larso"
+    },
+    "leonfeng": {
+      "name": "Feng Chao",
+      "nick": "leonfeng"
+    },
+    "libregeekingkid": {
+      "name": "Raju Devidas Vindane",
+      "nick": "libregeekingkid"
+    },
+    "liudas alisauskas": {
+      "name": "Liudas Ališauskas",
+      "nick": ""
+    },
+    "m4yer": {
+      "name": "Martin Mayer",
+      "nick": "m4yer"
+    },
+    "mbouzada": {
+      "name": "Miguel Anxo Bouzada",
+      "nick": ""
+    },
+    "mustafa velİoĞlu": {
+      "name": "Mustafa Velioğlu",
+      "nick": ""
+    },
+    "pad": {
+      "name": "Pedro Araujo",
+      "nick": "Pad"
+    },
+    "quizzlo": {
+      "name": "Marco Paolone",
+      "nick": "Quizzlo"
+    },
+    "rainslide": {
+      "name": "Crystal RainSlide",
+      "nick": "RainSlide"
+    },
+    "roentgen": {
+      "name": "Arthur Țițeică",
+      "nick": "roentgen"
+    },
+    "sandsmark": {
+      "name": "Martin Sandsmark",
+      "nick": "sandsmark"
+    },
+    "scarabeus": {
+      "name": "Tomáš Chvátal",
+      "nick": "scarabeus"
+    },
+    "simonphilips": {
+      "name": "Simon Philips",
+      "nick": ""
+    },
+    "stefanos michael sofroniou": {
+      "name": "Stefanos Sofroniou",
+      "nick": ""
+    },
+    "sungjin gang": {
+      "name": "Thomas Sungjin Kang",
+      "nick": "ujuc"
+    },
+    "sungjin kang": {
+      "name": "Thomas Sungjin Kang",
+      "nick": "ujuc"
+    },
+    "tae-hoon kwon": {
+      "name": "Tae-Hoon Kwon",
+      "nick": ""
+    },
+    "tampakrap": {
+      "name": "Theo Chatzimichos",
+      "nick": "tampakrap"
+    },
+    "thomas sungjin kang": {
+      "name": "Thomas Sungjin Kang",
+      "nick": "ujuc"
+    },
+    "tobefree": {
+      "name": "Tobias Frei",
+      "nick": "ToBeFree"
+    },
+    "ujuc gang": {
+      "name": "Thomas Sungjin Kang",
+      "nick": "ujuc"
+    },
+    "vit pelcak": {
+      "name": "Vít Pelčák",
+      "nick": ""
+    },
+    "vitor": {
+      "name": "Vitor Luis",
+      "nick": "PeGaSuS-Coder"
+    },
+    "volkangezer": {
+      "name": "Volkan Gezer",
+      "nick": ""
+    },
+    "warlordfff": {
+      "name": "Kostas Koudaras",
+      "nick": "warlordfff"
+    },
+    "yannis anthymidis": {
+      "name": "Yannis Anthymidis",
+      "nick": ""
+    },
+    "znigel": {
+      "name": "Fredrik H",
+      "nick": "zNigel"
+    },
+    "γιάννης ανθυμίδης": {
+      "name": "Yannis Anthymidis",
+      "nick": ""
+    }
+  },
+  "languages": {
+    "cs": [
+      {
+        "name": "Jaroslav Lichtblau",
+        "nick": ""
+      },
+      {
+        "name": "Tomáš Chvátal",
+        "nick": "scarabeus"
+      },
+      {
+        "name": "Vít Pelčák",
+        "nick": ""
+      }
+    ],
+    "da": [
+      {
+        "name": "Adam Tulinius",
+        "nick": "adamt"
+      },
+      {
+        "name": "Jens True",
+        "nick": "furyfire"
+      },
+      {
+        "name": "Joe Hansen",
+        "nick": ""
+      },
+      {
+        "name": "Jonas Benthin Thyssen",
+        "nick": ""
+      },
+      {
+        "name": "Per Nielsen",
+        "nick": ""
+      },
+      {
+        "name": "",
+        "nick": "scootergrisen"
+      }
+    ],
+    "de": [
+      {
+        "name": "David Roden",
+        "nick": "Bombe"
+      },
+      {
+        "name": "Felix Kaechele",
+        "nick": "Heffer"
+      },
+      {
+        "name": "",
+        "nick": "Finkregh"
+      },
+      {
+        "name": "Florian Anderiasch",
+        "nick": ""
+      },
+      {
+        "name": "",
+        "nick": "Hightension"
+      },
+      {
+        "name": "Kevin Funk",
+        "nick": "KRF"
+      },
+      {
+        "name": "Manuel Hoffmann",
+        "nick": "contradictioned"
+      },
+      {
+        "name": "Martin Mayer",
+        "nick": "m4yer"
+      },
+      {
+        "name": "Matthias Coy",
+        "nick": "pennywise"
+      },
+      {
+        "name": "Michael Groh",
+        "nick": "brot"
+      },
+      {
+        "name": "Sebastian Meyer",
+        "nick": ""
+      },
+      {
+        "name": "Steve M",
+        "nick": ""
+      },
+      {
+        "name": "Tobias Frei",
+        "nick": "ToBeFree"
+      }
+    ],
+    "el": [
+      {
+        "name": "Kostas Koudaras",
+        "nick": "warlordfff"
+      },
+      {
+        "name": "Stefanos Sofroniou",
+        "nick": ""
+      },
+      {
+        "name": "Stella Rouzi",
+        "nick": "differentreality"
+      },
+      {
+        "name": "Theo Chatzimichos",
+        "nick": "tampakrap"
+      },
+      {
+        "name": "Theofilos Intzoglou",
+        "nick": ""
+      },
+      {
+        "name": "Yannis Anthymidis",
+        "nick": ""
+      }
+    ],
+    "en_GB": [
+      {
+        "name": "Johannes Huber",
+        "nick": "johu"
+      },
+      {
+        "name": "Robert Readman",
+        "nick": ""
+      }
+    ],
+    "en_US": [
+      {
+        "name": "Chris Egeland",
+        "nick": ""
+      }
+    ],
+    "eo": [
+      {
+        "name": "Tinjo Kohen",
+        "nick": "cordata"
+      }
+    ],
+    "es": [
+      {
+        "name": "Adolfo Jayme Barrientos",
+        "nick": ""
+      },
+      {
+        "name": "Chris Egeland",
+        "nick": ""
+      },
+      {
+        "name": "Javier Llorente",
+        "nick": ""
+      },
+      {
+        "name": "Jonathan Farnham",
+        "nick": "Dongorongoro"
+      },
+      {
+        "name": "Jonay Santana",
+        "nick": ""
+      },
+      {
+        "name": "Miguel Revilla",
+        "nick": "enjolras"
+      },
+      {
+        "name": "Rafael Belmonte",
+        "nick": "EagleScreen"
+      }
+    ],
+    "et": [
+      {
+        "name": "Georg",
+        "nick": ""
+      }
+    ],
+    "fi": [
+      {
+        "name": "Atte Virtanen",
+        "nick": ""
+      },
+      {
+        "name": "Jiri Grönroos",
+        "nick": ""
+      },
+      {
+        "name": "Lasse Liehu",
+        "nick": "Larso"
+      },
+      {
+        "name": "",
+        "nick": "mikuu"
+      }
+    ],
+    "fr": [
+      {
+        "name": "Bruno Patri",
+        "nick": ""
+      },
+      {
+        "name": "",
+        "nick": "d0p1"
+      },
+      {
+        "name": "",
+        "nick": "Dorian"
+      },
+      {
+        "name": "",
+        "nick": "GrecKo"
+      },
+      {
+        "name": "Guillaume Gay",
+        "nick": ""
+      },
+      {
+        "name": "Olivier Caron",
+        "nick": ""
+      },
+      {
+        "name": "Regis Perrin",
+        "nick": "ZRegis"
+      },
+      {
+        "name": "",
+        "nick": "Vlavv"
+      },
+      {
+        "name": "",
+        "nick": "Zoddo"
+      }
+    ],
+    "gl": [
+      {
+        "name": "David Calvo",
+        "nick": "Condex"
+      },
+      {
+        "name": "Miguel Anxo Bouzada",
+        "nick": ""
+      }
+    ],
+    "hi": [
+      {
+        "name": "Raju Devidas Vindane",
+        "nick": "libregeekingkid"
+      }
+    ],
+    "hu": [
+      {
+        "name": "Gábor Németh",
+        "nick": "ELITE_x"
+      },
+      {
+        "name": "Kristóf Kiszel",
+        "nick": ""
+      },
+      {
+        "name": "",
+        "nick": "ulysses"
+      }
+    ],
+    "it": [
+      {
+        "name": "Fabiano Francesconi",
+        "nick": "elbryan"
+      },
+      {
+        "name": "Francesco",
+        "nick": "Francis"
+      },
+      {
+        "name": "Marco Paolone",
+        "nick": "Quizzlo"
+      }
+    ],
+    "ja": [
+      {
+        "name": "Daniel E. Moctezuma",
+        "nick": ""
+      }
+    ],
+    "ko": [
+      {
+        "name": "Tae-Hoon Kwon",
+        "nick": ""
+      },
+      {
+        "name": "Thomas Sungjin Kang",
+        "nick": "ujuc"
+      }
+    ],
+    "lt": [
+      {
+        "name": "Liudas Ališauskas",
+        "nick": ""
+      }
+    ],
+    "mr": [
+      {
+        "name": "Raju Devidas Vindane",
+        "nick": "libregeekingkid"
+      }
+    ],
+    "nb": [
+      {
+        "name": "Chris Egeland",
+        "nick": ""
+      },
+      {
+        "name": "Frederik M.J. Vestre",
+        "nick": "freqmod"
+      },
+      {
+        "name": "Martin Sandsmark",
+        "nick": "sandsmark"
+      },
+      {
+        "name": "Terje Andersen",
+        "nick": "tan"
+      },
+      {
+        "name": "Thorbjørn Bruarøy",
+        "nick": ""
+      }
+    ],
+    "nl": [
+      {
+        "name": "",
+        "nick": "cumulus007"
+      },
+      {
+        "name": "Joep Seuren",
+        "nick": ""
+      },
+      {
+        "name": "",
+        "nick": "redmar"
+      },
+      {
+        "name": "Simon Philips",
+        "nick": ""
+      }
+    ],
+    "oc": [
+      {
+        "name": "Cédric Valmary",
+        "nick": "Cedric31"
+      }
+    ],
+    "pa": [
+      {
+        "name": "A S Alam",
+        "nick": ""
+      }
+    ],
+    "pl": [
+      {
+        "name": "",
+        "nick": "derpella"
+      },
+      {
+        "name": "Marcin Jabrzyk",
+        "nick": ""
+      },
+      {
+        "name": "Miłosz Rachwał",
+        "nick": ""
+      }
+    ],
+    "pt": [
+      {
+        "name": "",
+        "nick": "Almufadado"
+      },
+      {
+        "name": "Vitor Luis",
+        "nick": "PeGaSuS-Coder"
+      },
+      {
+        "name": "Zé",
+        "nick": ""
+      }
+    ],
+    "pt_BR": [
+      {
+        "name": "André Gondim",
+        "nick": ""
+      },
+      {
+        "name": "André Marcelo Alvarenga",
+        "nick": ""
+      },
+      {
+        "name": "Eugênio F",
+        "nick": ""
+      },
+      {
+        "name": "Lucas A. V. Dantas",
+        "nick": ""
+      },
+      {
+        "name": "Pedro Araujo",
+        "nick": "Pad"
+      }
+    ],
+    "ro": [
+      {
+        "name": "Arthur Țițeică",
+        "nick": "roentgen"
+      },
+      {
+        "name": "Sergiu Bivol",
+        "nick": ""
+      }
+    ],
+    "ru": [
+      {
+        "name": "Andrei Stepanov",
+        "nick": ""
+      },
+      {
+        "name": "Edward Hades",
+        "nick": ""
+      },
+      {
+        "name": "Maia Kozheva",
+        "nick": ""
+      },
+      {
+        "name": "Maxim Prokopyev",
+        "nick": ""
+      },
+      {
+        "name": "",
+        "nick": "sfionov"
+      },
+      {
+        "name": "Svetlana Tkachenko",
+        "nick": "gry"
+      },
+      {
+        "name": "Viktor Suprun",
+        "nick": ""
+      },
+      {
+        "name": "Yaroslav Veremenko",
+        "nick": ""
+      }
+    ],
+    "sl": [
+      {
+        "name": "Andrej Mernik",
+        "nick": ""
+      },
+      {
+        "name": "Jure Repinc",
+        "nick": "JLP"
+      }
+    ],
+    "sq": [
+      {
+        "name": "Vilson Gjeci",
+        "nick": ""
+      }
+    ],
+    "sr": [
+      {
+        "name": "Jovan Jojkić",
+        "nick": "JovanJ"
+      }
+    ],
+    "sv": [
+      {
+        "name": "Anders Hagward",
+        "nick": ""
+      },
+      {
+        "name": "Daniel Nylander",
+        "nick": ""
+      },
+      {
+        "name": "Fredrik H",
+        "nick": "zNigel"
+      }
+    ],
+    "tr": [
+      {
+        "name": "Demiray Muhterem",
+        "nick": "tulliana"
+      },
+      {
+        "name": "Emrah Ergin",
+        "nick": ""
+      },
+      {
+        "name": "H. İbrahim Güngör",
+        "nick": "igungor"
+      },
+      {
+        "name": "Mustafa Velioğlu",
+        "nick": ""
+      },
+      {
+        "name": "Volkan Gezer",
+        "nick": ""
+      },
+      {
+        "name": "",
+        "nick": "zeugma"
+      }
+    ],
+    "uk": [
+      {
+        "name": "Yuri Chornoivan",
+        "nick": ""
+      }
+    ],
+    "zh_CN": [
+      {
+        "name": "Crystal RainSlide",
+        "nick": "RainSlide"
+      },
+      {
+        "name": "Feng Chao",
+        "nick": "leonfeng"
+      },
+      {
+        "name": "Shengjing Zhu",
+        "nick": ""
+      },
+      {
+        "name": "英华",
+        "nick": ""
+      }
+    ]
+  }
+}
