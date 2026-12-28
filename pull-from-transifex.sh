@@ -22,10 +22,12 @@ fi
 translators=""
 while read -r _mode pofile; do
     translator=$(git diff --cached -- "$pofile" | perl -le '
+        my $done = 0;
         while (<>) {
+            next if $done;
             if (/^(?:\+(?:#|.*?:)|[ +]"Last-Translator:) *(.*?)(<[^@>]+@[^>]+>)/p) {
                 $xltrs{$2} = $1 unless $xltrs{$2};
-                last if $& =~ /Last-Translator:/;
+                $done = 1 if $& =~ /Last-Translator:/;
             }
         }
         push(@out, $n.$e) while (($e, $n) = each %xltrs);
