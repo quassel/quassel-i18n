@@ -1,35 +1,53 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -euo pipefail
 
-tx pull -a $* > /dev/null &&
-for po in po/*.po; do
-  basename "${po%.po}"
-done | sort > po/LINGUAS &&
-git add po/*.po po/LINGUAS && (
-  translators=$(while read mode pofile; do
-    translator=$(git diff --cached -- ${pofile} | perl -le '
-      while (<>) {
-        if (/^(?:\+(?:#|.*?:)|[ +]"Last-Translator:) *(.*?)(<[^@>]+@[^>]+>)/p) {
-          $xltrs{$2} = $1 unless $xltrs{$2};
-          last if $& =~ /Last-Translator:/;
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
+
+tx pull --all "$@"
+
+for po in *.po; do
+    basename "${po%.po}"
+done | LC_ALL=C sort > LINGUAS
+
+git add -- *.po LINGUAS
+
+if git diff --cached --quiet; then
+    echo "No translation changes from Transifex."
+    exit 0
+fi
+
+translators=""
+while read -r _mode pofile; do
+    translator=$(git diff --cached -- "$pofile" | perl -le '
+        while (<>) {
+            if (/^(?:\+(?:#|.*?:)|[ +]"Last-Translator:) *(.*?)(<[^@>]+@[^>]+>)/p) {
+                $xltrs{$2} = $1 unless $xltrs{$2};
+                last if $& =~ /Last-Translator:/;
+            }
         }
-      }
-      push(@out, $n.$e) while (($e, $n) = each %xltrs);
-      print(join(", ", @out));
+        push(@out, $n.$e) while (($e, $n) = each %xltrs);
+        print(join(", ", @out));
     ')
-    lang=${pofile%.po}
-    lang=${lang#po/}
-    echo " - ${lang}: ${translator}"
-  done < <(git status --porcelain po/*.po | egrep '^[AM]  '))
+    lang="${pofile%.po}"
+    if [ -n "$translator" ]; then
+        translators="${translators} - ${lang}: ${translator}"$'\n'
+    fi
+done < <(git status --porcelain -- '*.po' | grep -E '^[AM]  ')
 
-  git commit -m "Update translations from Transifex
+stats=$(for i in *.po; do
+    msgfmt --statistics -o /dev/null "$i" 2>&1
+done | perl -ne '/([0-9]+) translated/ and $translated+=$1;
+                 END { printf("%d translated messages", $translated); }')
 
-  $(for i in po/*.po; do
-      msgfmt --statistics $i
-    done |&
-    perl -ne '/([0-9]+) translated/ and $translated+=$1;
-              END { printf("%d translated messages", $translated); }'
-  )
+commit_msg="Update translations from Transifex
+
+${stats}"
+if [ -n "$translators" ]; then
+    commit_msg="${commit_msg}
 
 Many thanks to:
-${translators}"
-)
+${translators%$'\n'}"
+fi
+
+git commit -m "$commit_msg"
