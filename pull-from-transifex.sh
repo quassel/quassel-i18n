@@ -10,7 +10,9 @@ for po in *.po; do
     basename "${po%.po}"
 done | LC_ALL=C sort > LINGUAS
 
-git add -- *.po LINGUAS
+./update-translators.py
+
+git add -- *.po LINGUAS translators.json
 
 if git diff --cached --quiet; then
     echo "No translation changes from Transifex."

@@ -27,7 +27,8 @@ Localization syncing runs via GitHub Actions in two stages:
    - If `quassel.pot` changed, commits it to `master` and pushes source strings
      to Transifex (`tx push --source`).
    - Runs `./pull-from-transifex.sh --force` to fetch updated `.po` files from
-     Transifex, regenerate `LINGUAS`, and commit any changes to `master`.
+     Transifex, regenerate `LINGUAS`, update `translators.json` via
+     `update-translators.py`, and commit any changes to `master`.
 
 2. **Updating the `po/` submodule in `quassel/quassel` (`.github/workflows/update-translations.yml` in `quassel/quassel`):**
    - Runs weekly (and via manual `workflow_dispatch`).

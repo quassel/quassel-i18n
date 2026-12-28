@@ -41,7 +41,8 @@ Transifex is automated via GitHub Actions:
 - `.github/workflows/sync-translations.yml` in `quassel/quassel-i18n` runs
   daily to regenerate `quassel.pot` from `quassel/quassel:master`, push
   updated source strings to Transifex (`tx push --source`), and pull updated
-  translations (`./pull-from-transifex.sh --force`) into `quassel-i18n:master`.
+  translations (`./pull-from-transifex.sh --force`, which also updates
+  `translators.json` for Quassel's About dialog) into `quassel-i18n:master`.
 - `.github/workflows/update-translations.yml` in `quassel/quassel` runs
   weekly to open a Pull Request updating the `po/` submodule pointer.
 
