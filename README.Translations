@@ -1,52 +1,66 @@
-In order to create or update a translatable file, run the following
-command in the directory po/:
+Quassel IRC Translations
+========================
 
-./update.sh xx
+Translations for Quassel IRC are managed via Transifex:
+<https://app.transifex.com/quassel/quassel/>
 
-where xx is the two-letter language code according to ISO 639 (which,
-if needed, may be suffixed by a country code according to ISO 3166).
-Quassel will automatically load these translation files based on the
-system locale. Examples for valid codes: de, en_US
+Building Translations
+---------------------
 
-You can open translation files with poedit for example and add/edit
-translated strings.
+Qt does not use `.po` files directly, but compiles them into binary `.qm`
+files at build time. By default, all languages are built. To limit the built
+languages, set the `LINGUAS` environment variable before running CMake:
 
-The *.po files can and should be kept in sync with the source code by
-running update.sh regularly (existing translations won't be removed).
+    export LINGUAS="cs de fr"
+    cmake /path/to/source
 
-NOTE: Remember to remove X-Virgin-Header line if you want to preserve
-your header.
+NOTE: Qt 6 Linguist tools (`lupdate`, `lconvert`, `lrelease`) must be
+      installed to generate translation files.
 
-Qt itself does not use the *.po files, but a compact binary format
-(*.qm). These files will automatically be generated at build time. By
-default, all languages will be built. To select languages, use
-environment variable LINGUAS to specify superset of languages you want
-to build in. As you can see in example there we will build only Czech
-German and French translations.
+Working With `.po` Files Locally
+--------------------------------
 
-EXAMPLE:
-$ export LINGUAS="cs de fr"
-$ cmake /path/to/source
+To update a single `.po` file against the current `quassel.pot` template, run
+the following inside the `po/` submodule directory:
 
-NOTE: You'll need lupdate, lconvert, lrelease installed with your Qt in
-      order to generate translation files. Some distributions don't
-      package that tool; in that case you won't get translations.
+    ./update.sh xx
 
-The .pot file is regenerated using `./update-pot.sh` and can be pushed
-to Transifex via `tx push -s`.
-Transifex is configured to read this file from
-<https://github.com/quassel/quassel-i18n/raw/tx-sync/po/quassel.pot> at regular
-intervals. This configuration can be changed at
-https://www.transifex.com/quassel/quassel/content/ → "Auto update resources".
-A manual update can be triggered via `tx push -s`.
+where `xx` is the ISO 639 language code (optionally with an ISO 3166 country
+code, e.g. `de`, `en_US`). You can then edit the `.po` file with Poedit or
+another gettext editor.
 
-== For maintainers ==
-To synchronize the i18n repository with the main repository follow these steps:
+NOTE: Remember to remove any `X-Virgin-Header` line if you want to preserve
+      your header.
 
-$ git submodule update --init
-$ pushd po
-$ ./update-pot.sh
-$ git commit quassel.pot
-$ git push
-$ popd
-$ git submodule update --remote
+Automated Transifex Synchronization
+-----------------------------------
+
+Synchronization between `quassel/quassel`, `quassel/quassel-i18n`, and
+Transifex is automated via GitHub Actions:
+
+- `.github/workflows/sync-translations.yml` in `quassel/quassel-i18n` runs
+  daily to regenerate `quassel.pot` from `quassel/quassel:master`, push
+  updated source strings to Transifex (`tx push --source`), and pull updated
+  translations (`./pull-from-transifex.sh --force`) into `quassel-i18n:master`.
+- `.github/workflows/update-translations.yml` in `quassel/quassel` runs
+  weekly to open a Pull Request updating the `po/` submodule pointer.
+
+Manual Maintainer Operations
+----------------------------
+
+To regenerate `quassel.pot` and push/pull manually using the Transifex CLI
+(<https://github.com/transifex/cli>) with `TX_TOKEN` set:
+
+    git submodule update --init
+    cd po
+    ./update-pot.sh ../src
+    git commit -m "Update quassel.pot" quassel.pot
+    tx push --source
+    ./pull-from-transifex.sh --force
+    git push origin HEAD:master
+
+To bump the submodule pointer in `quassel/quassel`:
+
+    git submodule update --remote po
+    git add po
+    git commit -m "Update translations submodule"
