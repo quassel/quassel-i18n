@@ -1,0 +1,126 @@
+# Synchronize source strings (quassel.pot) from quassel/quassel to Transifex,
+# and pull updated translations from Transifex back into quassel-i18n:master.
+name: Sync Translations with Transifex
+
+on:
+  schedule:
+    # Run daily at 03:17 UTC
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+    inputs:
+      quassel_ref:
+        description: 'Branch or tag of quassel/quassel to extract strings from'
+        required: false
+        default: 'master'
+        type: string
+      push_source:
+        description: 'Push quassel.pot to Transifex'
+        required: false
+        default: true
+        type: boolean
+      pull_translations:
+        description: 'Pull translations from Transifex'
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: transifex-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sync with Transifex
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out quassel/quassel
+        uses: actions/checkout@v7
+        with:
+          repository: quassel/quassel
+          ref: ${{ inputs.quassel_ref || 'master' }}
+          path: quassel
+          submodules: false
+
+      - name: Check out quassel/quassel-i18n into quassel/po
+        uses: actions/checkout@v7
+        with:
+          ref: master
+          path: quassel/po
+          fetch-depth: 0
+
+      - name: Install Qt 6 Linguist tools and gettext
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            gettext \
+            patch \
+            qt6-l10n-tools
+
+      - name: Install Transifex CLI
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.push_source || inputs.pull_translations }}
+        run: |
+          mkdir -p "$HOME/.local/bin"
+          cd "$HOME/.local/bin"
+          curl -fsSL https://raw.githubusercontent.com/transifex/cli/master/install.sh | bash
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Configure git identity
+        run: |
+          git -C quassel/po config user.name "quassel-bot"
+          git -C quassel/po config user.email "devel@quassel-irc.org"
+
+      - name: Record initial HEAD
+        id: initial
+        run: echo "sha=$(git -C quassel/po rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Regenerate quassel.pot from Quassel sources
+        id: pot
+        working-directory: quassel/po
+        run: |
+          ./update-pot.sh ../src
+          if git diff --quiet -- quassel.pot; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git add quassel.pot
+            git commit -m "Update quassel.pot"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify TX_TOKEN secret
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.push_source || inputs.pull_translations }}
+        env:
+          TX_TOKEN: ${{ secrets.TX_TOKEN }}
+        run: |
+          if [ -z "$TX_TOKEN" ]; then
+            echo "::error::TX_TOKEN secret is not configured in this repository."
+            exit 1
+          fi
+
+      - name: Push quassel.pot to Transifex
+        if: >-
+          (github.event_name == 'workflow_dispatch' && inputs.push_source) ||
+          (github.event_name != 'workflow_dispatch' && steps.pot.outputs.changed == 'true')
+        working-directory: quassel/po
+        env:
+          TX_TOKEN: ${{ secrets.TX_TOKEN }}
+        run: tx push --source
+
+      - name: Pull translations from Transifex
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.pull_translations }}
+        working-directory: quassel/po
+        env:
+          TX_TOKEN: ${{ secrets.TX_TOKEN }}
+        run: ./pull-from-transifex.sh --force
+
+      - name: Push updates to quassel-i18n
+        working-directory: quassel/po
+        run: |
+          if [ "$(git rev-parse HEAD)" != "${{ steps.initial.outputs.sha }}" ]; then
+            git push origin HEAD:master
+          else
+            echo "No changes to push."
+          fi
