@@ -18,636 +18,472 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 "X-Qt-Contexts: true\n"
 
-#: ../src/uisupport/aboutdata.cpp:118
+#: ../src/uisupport/aboutdata.cpp:166
 msgctxt "AboutData|"
 msgid "Quassel IRC"
 msgstr "Quassel IRC"
 
-#: ../src/uisupport/aboutdata.cpp:121
+#: ../src/uisupport/aboutdata.cpp:169
 msgctxt "AboutData|"
 msgid "A modern, distributed IRC client"
 msgstr "Um cliente de IRC moderno e distribuído"
 
-#: ../src/uisupport/aboutdata.cpp:154
+#: ../src/uisupport/aboutdata.cpp:224
 msgctxt "AboutData|"
 msgid "Project founder, lead developer"
 msgstr "Fundador do projeto, desenvolvedor líder"
 
-#: ../src/uisupport/aboutdata.cpp:155
+#: ../src/uisupport/aboutdata.cpp:225
 msgctxt "AboutData|"
 msgid "Project motivator, lead developer"
 msgstr "Motivador do projeto, desenvolvedor líder"
 
-#: ../src/uisupport/aboutdata.cpp:156
+#: ../src/uisupport/aboutdata.cpp:226
 msgctxt "AboutData|"
 msgid "Former lead developer"
 msgstr "Ex-desenvolvedor líder"
 
-#: ../src/uisupport/aboutdata.cpp:157
+#: ../src/uisupport/aboutdata.cpp:227
 msgctxt "AboutData|"
 msgid "Master of Translation, many fixes and enhancements, Travis support"
 msgstr "Mestre de Tradução, muitas correções e melhorias, suporte a Travis"
 
-#: ../src/uisupport/aboutdata.cpp:158
+#: ../src/uisupport/aboutdata.cpp:228
 msgctxt "AboutData|"
 msgid "Many features, fixes and improvements"
 msgstr "Muitos recursos, correções e melhorias"
 
-#: ../src/uisupport/aboutdata.cpp:159
+#: ../src/uisupport/aboutdata.cpp:229
 msgctxt "AboutData|"
 msgid "Many fixes and improvements, bug and patch triaging, community support"
 msgstr "Muitas correções e melhorias, triagem de bugs e patches, suporte à comunidade"
 
-#: ../src/uisupport/aboutdata.cpp:160
+#: ../src/uisupport/aboutdata.cpp:230
 msgctxt "AboutData|"
 msgid ""
 "IRCv3 support, documentation, many other improvements, testing, outstanding "
 "PRs"
 msgstr "Suporte a IRCv3, documentação, muitas outras melhorias, testes, PRs excepcionais"
 
-#: ../src/uisupport/aboutdata.cpp:161
+#: ../src/uisupport/aboutdata.cpp:231
 msgctxt "AboutData|"
 msgid ""
 "Quasseldroid, architecture, (mobile) performance, many other improvements "
 "and fixes, testing"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:165
+#: ../src/uisupport/aboutdata.cpp:235
 msgctxt "AboutData|"
 msgid "OSX UI improvements"
 msgstr "Melhorias na UI de utilizador do OSX"
 
-#: ../src/uisupport/aboutdata.cpp:166 ../src/uisupport/aboutdata.cpp:179
-#: ../src/uisupport/aboutdata.cpp:205 ../src/uisupport/aboutdata.cpp:208
-#: ../src/uisupport/aboutdata.cpp:226 ../src/uisupport/aboutdata.cpp:235
-#: ../src/uisupport/aboutdata.cpp:259 ../src/uisupport/aboutdata.cpp:277
-#: ../src/uisupport/aboutdata.cpp:300 ../src/uisupport/aboutdata.cpp:339
+#: ../src/uisupport/aboutdata.cpp:236 ../src/uisupport/aboutdata.cpp:246
+#: ../src/uisupport/aboutdata.cpp:264 ../src/uisupport/aboutdata.cpp:267
+#: ../src/uisupport/aboutdata.cpp:277 ../src/uisupport/aboutdata.cpp:285
+#: ../src/uisupport/aboutdata.cpp:301 ../src/uisupport/aboutdata.cpp:310
+#: ../src/uisupport/aboutdata.cpp:311 ../src/uisupport/aboutdata.cpp:327
+#: ../src/uisupport/aboutdata.cpp:349
 msgctxt "AboutData|"
 msgid "Fixes"
 msgstr "Correcções"
 
-#: ../src/uisupport/aboutdata.cpp:167 ../src/uisupport/aboutdata.cpp:184
+#: ../src/uisupport/aboutdata.cpp:237 ../src/uisupport/aboutdata.cpp:248
 msgctxt "AboutData|"
 msgid "Chatview improvements"
 msgstr "Melhoramentos no Chatview"
 
-#: ../src/uisupport/aboutdata.cpp:168
+#: ../src/uisupport/aboutdata.cpp:238 ../src/uisupport/aboutdata.cpp:319
 msgctxt "AboutData|"
-msgid "Early beta tester and bughunter, Danish translation"
-msgstr "Testador beta precoce e caçador de erros, tradução Dinamarquesa"
+msgid "Early beta tester and bughunter"
+msgstr "Testador beta precoce e caçador de erros"
 
-#: ../src/uisupport/aboutdata.cpp:169 ../src/uisupport/aboutdata.cpp:250
-#: ../src/uisupport/aboutdata.cpp:283 ../src/uisupport/aboutdata.cpp:296
-msgctxt "AboutData|"
-msgid "Spanish translation"
-msgstr "Tradução Espanhola"
-
-#: ../src/uisupport/aboutdata.cpp:170
+#: ../src/uisupport/aboutdata.cpp:239
 msgctxt "AboutData|"
 msgid "Build system fixes"
 msgstr "Correcções no sistema de compilação"
 
-#: ../src/uisupport/aboutdata.cpp:171 ../src/uisupport/aboutdata.cpp:321
+#: ../src/uisupport/aboutdata.cpp:240 ../src/uisupport/aboutdata.cpp:340
 msgctxt "AboutData|"
 msgid "Database performance improvements"
 msgstr "Melhorias no desempenho do banco de dados"
 
-#: ../src/uisupport/aboutdata.cpp:172
+#: ../src/uisupport/aboutdata.cpp:241
 msgctxt "AboutData|"
 msgid "UI improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:173
+#: ../src/uisupport/aboutdata.cpp:242
 msgctxt "AboutData|"
 msgid "Tray icon fix"
 msgstr "Correcção do ícone de bandeja"
 
-#: ../src/uisupport/aboutdata.cpp:174
+#: ../src/uisupport/aboutdata.cpp:243
 msgctxt "AboutData|"
 msgid "Language improvements"
 msgstr "Melhorias de idioma"
 
-#: ../src/uisupport/aboutdata.cpp:175 ../src/uisupport/aboutdata.cpp:319
+#: ../src/uisupport/aboutdata.cpp:244 ../src/uisupport/aboutdata.cpp:339
 msgctxt "AboutData|"
 msgid "Documentation improvements"
 msgstr "Melhorias de documentação"
 
-#: ../src/uisupport/aboutdata.cpp:176 ../src/uisupport/aboutdata.cpp:195
+#: ../src/uisupport/aboutdata.cpp:245 ../src/uisupport/aboutdata.cpp:257
 msgctxt "AboutData|"
 msgid "Various improvements"
 msgstr "Diversas melhorias"
 
-#: ../src/uisupport/aboutdata.cpp:177 ../src/uisupport/aboutdata.cpp:289
-msgctxt "AboutData|"
-msgid "Brazilian translation"
-msgstr "Tradução Brasileira"
-
-#: ../src/uisupport/aboutdata.cpp:178 ../src/uisupport/aboutdata.cpp:253
-msgctxt "AboutData|"
-msgid "Slovenian translation"
-msgstr "Tradução Eslovena"
-
-#: ../src/uisupport/aboutdata.cpp:180 ../src/uisupport/aboutdata.cpp:312
-msgctxt "AboutData|"
-msgid "Romanian translation"
-msgstr "Tradução Romena"
-
-#: ../src/uisupport/aboutdata.cpp:181
-msgctxt "AboutData|"
-msgid "Punjabi translation"
-msgstr "Tradução Punjabi"
-
-#: ../src/uisupport/aboutdata.cpp:182 ../src/uisupport/aboutdata.cpp:245
-#: ../src/uisupport/aboutdata.cpp:261 ../src/uisupport/aboutdata.cpp:262
-msgctxt "AboutData|"
-msgid "Finnish translation"
-msgstr "Tradução Finlandesa"
-
-#: ../src/uisupport/aboutdata.cpp:183
+#: ../src/uisupport/aboutdata.cpp:247
 msgctxt "AboutData|"
 msgid "Message indicator support"
 msgstr "Suporte de indicador de mensagem"
 
-#: ../src/uisupport/aboutdata.cpp:185 ../src/uisupport/aboutdata.cpp:186
-#: ../src/uisupport/aboutdata.cpp:338
+#: ../src/uisupport/aboutdata.cpp:249 ../src/uisupport/aboutdata.cpp:250
+#: ../src/uisupport/aboutdata.cpp:348
 msgctxt "AboutData|"
 msgid "Build system fix"
 msgstr "Correcções no sistema de build"
 
-#: ../src/uisupport/aboutdata.cpp:187
+#: ../src/uisupport/aboutdata.cpp:251
 msgctxt "AboutData|"
 msgid "Windows build system fixes"
 msgstr "Correcções no sistema de compilação em Windows"
 
-#: ../src/uisupport/aboutdata.cpp:188
+#: ../src/uisupport/aboutdata.cpp:252
 msgctxt "AboutData|"
 msgid "AppData metadata, LDAP support"
 msgstr "Meta-dados AppData, suporte LDAP"
 
-#: ../src/uisupport/aboutdata.cpp:189
+#: ../src/uisupport/aboutdata.cpp:253
 msgctxt "AboutData|"
 msgid "Nicer tooltips, spell check and other improvements"
 msgstr "Sugestões de ferramentas, verificação ortográfica e outras melhorias"
 
-#: ../src/uisupport/aboutdata.cpp:190
+#: ../src/uisupport/aboutdata.cpp:254
 msgctxt "AboutData|"
 msgid "Crash fixes"
 msgstr "Correcções de erros de bloqueio"
 
-#: ../src/uisupport/aboutdata.cpp:191 ../src/uisupport/aboutdata.cpp:216
-#: ../src/uisupport/aboutdata.cpp:301
-msgctxt "AboutData|"
-msgid "French translation"
-msgstr "Tradução Francesa"
-
-#: ../src/uisupport/aboutdata.cpp:192
-msgctxt "AboutData|"
-msgid "Occitan translation"
-msgstr "Tradução Occitana"
-
-#: ../src/uisupport/aboutdata.cpp:193
+#: ../src/uisupport/aboutdata.cpp:255
 msgctxt "AboutData|"
 msgid "Usability review"
 msgstr "Revisão de usabilidade"
 
-#: ../src/uisupport/aboutdata.cpp:194
+#: ../src/uisupport/aboutdata.cpp:256
 msgctxt "AboutData|"
 msgid "SASL support"
 msgstr "Suporte a SASL"
 
-#: ../src/uisupport/aboutdata.cpp:196 ../src/uisupport/aboutdata.cpp:197
-#: ../src/uisupport/aboutdata.cpp:202
+#: ../src/uisupport/aboutdata.cpp:258 ../src/uisupport/aboutdata.cpp:259
+#: ../src/uisupport/aboutdata.cpp:261
 msgctxt "AboutData|"
 msgid "Various fixes and improvements"
 msgstr "Diversas reparações e melhorias"
 
-#: ../src/uisupport/aboutdata.cpp:198
+#: ../src/uisupport/aboutdata.cpp:260
 msgctxt "AboutData|"
 msgid "Settings fixes"
 msgstr "Correções de configurações"
 
-#: ../src/uisupport/aboutdata.cpp:199 ../src/uisupport/aboutdata.cpp:282
-msgctxt "AboutData|"
-msgid "Galician translation"
-msgstr "Tradução Galega"
-
-#: ../src/uisupport/aboutdata.cpp:200 ../src/uisupport/aboutdata.cpp:330
-msgctxt "AboutData|"
-msgid "Esperanto translation"
-msgstr "Tradução Esperanto"
-
-#: ../src/uisupport/aboutdata.cpp:201
-msgctxt "AboutData|"
-msgid "Japanese translation"
-msgstr "Tradução Japonesa"
-
-#: ../src/uisupport/aboutdata.cpp:203 ../src/uisupport/aboutdata.cpp:286
+#: ../src/uisupport/aboutdata.cpp:262 ../src/uisupport/aboutdata.cpp:317
 msgctxt "AboutData|"
 msgid "Gentoo maintainer"
 msgstr "Responsável Gentoo"
 
-#: ../src/uisupport/aboutdata.cpp:204 ../src/uisupport/aboutdata.cpp:220
-#: ../src/uisupport/aboutdata.cpp:333
+#: ../src/uisupport/aboutdata.cpp:263 ../src/uisupport/aboutdata.cpp:274
+#: ../src/uisupport/aboutdata.cpp:346
 msgctxt "AboutData|"
 msgid "Certificate handling improvements"
 msgstr "Melhorias no tratamento de certificados"
 
-#: ../src/uisupport/aboutdata.cpp:206
+#: ../src/uisupport/aboutdata.cpp:265
 msgctxt "AboutData|"
 msgid "Early beta tester and bughunter (on Vista™!)"
 msgstr "Testador beta inicial e caçador de erros (no Vista™!)"
 
-#: ../src/uisupport/aboutdata.cpp:207
+#: ../src/uisupport/aboutdata.cpp:266
 msgctxt "AboutData|"
 msgid "Translation system fixes"
 msgstr "Correcções no sistema de traduções"
 
-#: ../src/uisupport/aboutdata.cpp:209
+#: ../src/uisupport/aboutdata.cpp:268
 msgctxt "AboutData|"
 msgid "OSX Notification Center support"
 msgstr "Suporte ao Centro de Notificação OSX"
 
-#: ../src/uisupport/aboutdata.cpp:210 ../src/uisupport/aboutdata.cpp:227
-#: ../src/uisupport/aboutdata.cpp:337 ../src/uisupport/aboutdata.cpp:344
-msgctxt "AboutData|"
-msgid "Turkish translation"
-msgstr "Tradução Turca"
-
-#: ../src/uisupport/aboutdata.cpp:211 ../src/uisupport/aboutdata.cpp:279
+#: ../src/uisupport/aboutdata.cpp:269 ../src/uisupport/aboutdata.cpp:312
 msgctxt "AboutData|"
 msgid "Mac fixes"
 msgstr "Correcções Mac"
 
-#: ../src/uisupport/aboutdata.cpp:212
+#: ../src/uisupport/aboutdata.cpp:270
 msgctxt "AboutData|"
 msgid "D-Bus notifications"
 msgstr "Notificações D-Bus"
 
-#: ../src/uisupport/aboutdata.cpp:213
-msgctxt "AboutData|"
-msgid "Polish translation"
-msgstr "Tradução Polaca"
-
-#: ../src/uisupport/aboutdata.cpp:214 ../src/uisupport/aboutdata.cpp:302
+#: ../src/uisupport/aboutdata.cpp:271 ../src/uisupport/aboutdata.cpp:328
 msgctxt "AboutData|"
 msgid "Build system improvements"
 msgstr "Melhoramentos do sistema de compilação"
 
-#: ../src/uisupport/aboutdata.cpp:215
+#: ../src/uisupport/aboutdata.cpp:272
 msgctxt "AboutData|"
 msgid "Formatting support and other input line improvements, many other fixes"
 msgstr "Suporte a formatação e outras melhorias no sistema de digitação, muitas outras correcções"
 
-#: ../src/uisupport/aboutdata.cpp:217
+#: ../src/uisupport/aboutdata.cpp:273
 msgctxt "AboutData|"
 msgid "BluesTheme stylesheet"
 msgstr "Folha de estilo BluesTheme"
 
-#: ../src/uisupport/aboutdata.cpp:218 ../src/uisupport/aboutdata.cpp:267
-#: ../src/uisupport/aboutdata.cpp:313 ../src/uisupport/aboutdata.cpp:334
-msgctxt "AboutData|"
-msgid "Russian translation"
-msgstr "Tradução Russa"
-
-#: ../src/uisupport/aboutdata.cpp:219 ../src/uisupport/aboutdata.cpp:272
-msgctxt "AboutData|"
-msgid "Italian translation"
-msgstr "Tradução Italiana"
-
-#: ../src/uisupport/aboutdata.cpp:221 ../src/uisupport/aboutdata.cpp:257
-#: ../src/uisupport/aboutdata.cpp:268 ../src/uisupport/aboutdata.cpp:273
-#: ../src/uisupport/aboutdata.cpp:276 ../src/uisupport/aboutdata.cpp:331
-msgctxt "AboutData|"
-msgid "German translation"
-msgstr "Tradução alemã"
-
-#: ../src/uisupport/aboutdata.cpp:222
+#: ../src/uisupport/aboutdata.cpp:275
 msgctxt "AboutData|"
 msgid "Sanitize topic handling, twitch.tv support"
 msgstr "Limpeza da manipulação de tópicos, suporte a twitch.tv"
 
-#: ../src/uisupport/aboutdata.cpp:223
-msgctxt "AboutData|"
-msgid "Norwegian translation"
-msgstr "Tradução Norueguesa"
-
-#: ../src/uisupport/aboutdata.cpp:224
-msgctxt "AboutData|"
-msgid "Hungarian translation"
-msgstr "Tradução Húngara"
-
-#: ../src/uisupport/aboutdata.cpp:225
+#: ../src/uisupport/aboutdata.cpp:276
 msgctxt "AboutData|"
 msgid "IRC parser improvements"
 msgstr "Melhorias no analisador do IRC"
 
-#: ../src/uisupport/aboutdata.cpp:228
+#: ../src/uisupport/aboutdata.cpp:278
 msgctxt "AboutData|"
 msgid "Windows build support and Appveyor maintenance, snorenotify backend"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:229
+#: ../src/uisupport/aboutdata.cpp:279
 msgctxt "AboutData|"
 msgid "Initial Qt5 support"
 msgstr "Suporte inicial do Qt5"
 
-#: ../src/uisupport/aboutdata.cpp:230
+#: ../src/uisupport/aboutdata.cpp:280
 msgctxt "AboutData|"
 msgid "{Ku|U}buntu packager, motivator, promoter"
 msgstr "Pacotes {Ku|U}buntu, motivador, promotor"
 
-#: ../src/uisupport/aboutdata.cpp:231
+#: ../src/uisupport/aboutdata.cpp:281
 msgctxt "AboutData|"
 msgid "Various features and improvements"
 msgstr "Vários recursos e melhorias"
 
-#: ../src/uisupport/aboutdata.cpp:232 ../src/uisupport/aboutdata.cpp:233
-#: ../src/uisupport/aboutdata.cpp:244 ../src/uisupport/aboutdata.cpp:251
-#: ../src/uisupport/aboutdata.cpp:256 ../src/uisupport/aboutdata.cpp:275
-#: ../src/uisupport/aboutdata.cpp:293 ../src/uisupport/aboutdata.cpp:307
+#: ../src/uisupport/aboutdata.cpp:282 ../src/uisupport/aboutdata.cpp:283
+#: ../src/uisupport/aboutdata.cpp:292 ../src/uisupport/aboutdata.cpp:296
+#: ../src/uisupport/aboutdata.cpp:299 ../src/uisupport/aboutdata.cpp:309
+#: ../src/uisupport/aboutdata.cpp:322 ../src/uisupport/aboutdata.cpp:333
 msgctxt "AboutData|"
 msgid "Various fixes"
 msgstr "Várias correcções"
 
-#: ../src/uisupport/aboutdata.cpp:234 ../src/uisupport/aboutdata.cpp:238
-#: ../src/uisupport/aboutdata.cpp:299 ../src/uisupport/aboutdata.cpp:304
-#: ../src/uisupport/aboutdata.cpp:316
+#: ../src/uisupport/aboutdata.cpp:284 ../src/uisupport/aboutdata.cpp:287
+#: ../src/uisupport/aboutdata.cpp:326 ../src/uisupport/aboutdata.cpp:330
+#: ../src/uisupport/aboutdata.cpp:336 ../src/uisupport/aboutdata.cpp:338
 msgctxt "AboutData|"
 msgid "Bugfixes"
 msgstr "Correção de erros"
 
-#: ../src/uisupport/aboutdata.cpp:236 ../src/uisupport/aboutdata.cpp:332
-#: ../src/uisupport/aboutdata.cpp:335
-msgctxt "AboutData|"
-msgid "Czech translation"
-msgstr "Tradução Checa"
-
-#: ../src/uisupport/aboutdata.cpp:237
+#: ../src/uisupport/aboutdata.cpp:286
 msgctxt "AboutData|"
 msgid "Python improvements"
 msgstr "Melhorias em Python"
 
-#: ../src/uisupport/aboutdata.cpp:239
+#: ../src/uisupport/aboutdata.cpp:288
 msgctxt "AboutData|"
-msgid "Proxy improvements, Spanish translation"
-msgstr "Melhorias de proxy, tradução em espanhol"
+msgid "Proxy improvements"
+msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:240
+#: ../src/uisupport/aboutdata.cpp:289
 msgctxt "AboutData|"
 msgid "Postgres improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:241
+#: ../src/uisupport/aboutdata.cpp:290
 msgctxt "AboutData|"
 msgid "Postgres migration fixes"
 msgstr "Correções de migração do Postgres"
 
-#: ../src/uisupport/aboutdata.cpp:242 ../src/uisupport/aboutdata.cpp:246
-#: ../src/uisupport/aboutdata.cpp:290
-msgctxt "AboutData|"
-msgid "Danish translation"
-msgstr "Tradução Dinamarquesa"
-
-#: ../src/uisupport/aboutdata.cpp:243
+#: ../src/uisupport/aboutdata.cpp:291
 msgctxt "AboutData|"
 msgid "Context menu fixes"
 msgstr "Correcções do menu de contexto"
 
-#: ../src/uisupport/aboutdata.cpp:247
+#: ../src/uisupport/aboutdata.cpp:293
 msgctxt "AboutData|"
 msgid "Many fixes and improvements, bug triaging"
 msgstr "Muitas correcções e melhorias, triagem de erros"
 
-#: ../src/uisupport/aboutdata.cpp:248
+#: ../src/uisupport/aboutdata.cpp:294
 msgctxt "AboutData|"
 msgid "Original \"All-Seeing Eye\" logo"
 msgstr "Logotipo original \"All-Seeing Eye\""
 
-#: ../src/uisupport/aboutdata.cpp:249
+#: ../src/uisupport/aboutdata.cpp:295
 msgctxt "AboutData|"
 msgid "Project founder, various improvements"
 msgstr "Fundador do projeto, várias melhorias"
 
-#: ../src/uisupport/aboutdata.cpp:252
-msgctxt "AboutData|"
-msgid "Serbian translation"
-msgstr "Tradução Sérvia"
-
-#: ../src/uisupport/aboutdata.cpp:254
+#: ../src/uisupport/aboutdata.cpp:297
 msgctxt "AboutData|"
 msgid ""
 "Tireless tester, {Ku|U}buntu tester and lobbyist, liters of delicious "
 "Finnish alcohol"
 msgstr "Testador incansável,  testador {Ku|U} e lobista, litros de delicioso álcool Finlandês"
 
-#: ../src/uisupport/aboutdata.cpp:255
+#: ../src/uisupport/aboutdata.cpp:298
 msgctxt "AboutData|"
 msgid "Qt5 porting help, Travis CI setup"
 msgstr "Ajuda de porte a Qt5, configuração do Travis CI"
 
-#: ../src/uisupport/aboutdata.cpp:258
+#: ../src/uisupport/aboutdata.cpp:300
 msgctxt "AboutData|"
 msgid "Buffer merge improvements"
 msgstr "Melhorias de fusão de buffer"
 
-#: ../src/uisupport/aboutdata.cpp:260 ../src/uisupport/aboutdata.cpp:317
-#: ../src/uisupport/aboutdata.cpp:318 ../src/uisupport/aboutdata.cpp:325
-#: ../src/uisupport/aboutdata.cpp:326
-msgctxt "AboutData|"
-msgid "Greek translation"
-msgstr "Tradução Grega"
-
-#: ../src/uisupport/aboutdata.cpp:263 ../src/uisupport/aboutdata.cpp:270
-#: ../src/uisupport/aboutdata.cpp:306 ../src/uisupport/aboutdata.cpp:336
+#: ../src/uisupport/aboutdata.cpp:302 ../src/uisupport/aboutdata.cpp:306
+#: ../src/uisupport/aboutdata.cpp:332 ../src/uisupport/aboutdata.cpp:347
 msgctxt "AboutData|"
 msgid "Improvements"
 msgstr "Melhorias"
 
-#: ../src/uisupport/aboutdata.cpp:264
+#: ../src/uisupport/aboutdata.cpp:303
 msgctxt "AboutData|"
 msgid "OSX improvements"
 msgstr "Melhorias OSX"
 
-#: ../src/uisupport/aboutdata.cpp:265
-msgctxt "AboutData|"
-msgid "Lithuanian translation"
-msgstr "Tradução Lituana"
-
-#: ../src/uisupport/aboutdata.cpp:266
+#: ../src/uisupport/aboutdata.cpp:304
 msgctxt "AboutData|"
 msgid "Documentation fixes"
 msgstr "Correcções de documentação"
 
-#: ../src/uisupport/aboutdata.cpp:269
+#: ../src/uisupport/aboutdata.cpp:305
 msgctxt "AboutData|"
 msgid "IRC network list updates"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:271
+#: ../src/uisupport/aboutdata.cpp:307
 msgctxt "AboutData|"
 msgid "Ideas, hacking, initial motivation"
 msgstr "Ideias, ajustes, motivação inicial"
 
-#: ../src/uisupport/aboutdata.cpp:274
+#: ../src/uisupport/aboutdata.cpp:308
 msgctxt "AboutData|"
 msgid "Many fixes and improvements, Sonnet support, QuasselDroid"
 msgstr "Muitas correções e melhorias, suporte ao Sonnet, QuasselDroid"
 
-#: ../src/uisupport/aboutdata.cpp:278
-msgctxt "AboutData|"
-msgid "German translation, fixes"
-msgstr "Tradução Alemã, correcções"
-
-#: ../src/uisupport/aboutdata.cpp:280
+#: ../src/uisupport/aboutdata.cpp:313
 msgctxt "AboutData|"
 msgid "Many fixes and improvements; Ubuntu PPAs"
 msgstr "Muitas correções e melhorias; PPAs do Ubuntu"
 
-#: ../src/uisupport/aboutdata.cpp:281
+#: ../src/uisupport/aboutdata.cpp:314
 msgctxt "AboutData|"
 msgid "SQL improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:284
+#: ../src/uisupport/aboutdata.cpp:315
 msgctxt "AboutData|"
 msgid "Wayland fixes"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:285
+#: ../src/uisupport/aboutdata.cpp:316
 msgctxt "AboutData|"
 msgid "Tons of Oxygen icons including the Quassel logo"
 msgstr "Toneladas de ícones Oxygen incluindo o logotipo da Quassel"
 
-#: ../src/uisupport/aboutdata.cpp:287
+#: ../src/uisupport/aboutdata.cpp:318
 msgctxt "AboutData|"
 msgid "Initial design and main window layout"
 msgstr "Design inicial e layout da janela principal"
 
-#: ../src/uisupport/aboutdata.cpp:288
-msgctxt "AboutData|"
-msgid "Early beta tester and bughunter"
-msgstr "Testador beta precoce e caçador de erros"
-
-#: ../src/uisupport/aboutdata.cpp:291
+#: ../src/uisupport/aboutdata.cpp:320
 msgctxt "AboutData|"
 msgid "Linewrap for input line"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:292
+#: ../src/uisupport/aboutdata.cpp:321
 msgctxt "AboutData|"
 msgid "Performance improvements and cleanups"
 msgstr "Melhorias de desempenho e limpeza"
 
-#: ../src/uisupport/aboutdata.cpp:294
+#: ../src/uisupport/aboutdata.cpp:323
 msgctxt "AboutData|"
 msgid "/print command"
 msgstr "Comando /print"
 
-#: ../src/uisupport/aboutdata.cpp:295
+#: ../src/uisupport/aboutdata.cpp:324
 msgctxt "AboutData|"
 msgid "Performance improvements"
 msgstr "Melhorias de performance"
 
-#: ../src/uisupport/aboutdata.cpp:297
+#: ../src/uisupport/aboutdata.cpp:325
 msgctxt "AboutData|"
 msgid "CMake fixes"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:298
-msgctxt "AboutData|"
-msgid "Hindi and Marathi translations"
-msgstr "Traduções Hindi e Marata"
-
-#: ../src/uisupport/aboutdata.cpp:303
+#: ../src/uisupport/aboutdata.cpp:329
 msgctxt "AboutData|"
 msgid ""
 "Windows build support, automated OSX builds in Travis, various improvements"
 msgstr "Suporte de compilação em Windows, compilações OSX automatizadas no Travis, várias melhorias"
 
-#: ../src/uisupport/aboutdata.cpp:305
+#: ../src/uisupport/aboutdata.cpp:331
 msgctxt "AboutData|"
 msgid "Emacs keybindings"
 msgstr "Combinações de teclas para Emacs"
 
-#: ../src/uisupport/aboutdata.cpp:308
+#: ../src/uisupport/aboutdata.cpp:334
 msgctxt "AboutData|"
 msgid "Highlight configuration improvements"
 msgstr "Melhorias na configuração de menções"
 
-#: ../src/uisupport/aboutdata.cpp:309
+#: ../src/uisupport/aboutdata.cpp:335
 msgctxt "AboutData|"
 msgid "Debian/Kubuntu packager, (packaging/build system) bughunter"
 msgstr "Pacote Debian/Ubuntu, caçador de erros (empacotamento/sistema de compilação)"
 
-#: ../src/uisupport/aboutdata.cpp:310
-msgctxt "AboutData|"
-msgid "Bugfixes, German translation"
-msgstr "Correção de erros, tradução em Alemão"
-
-#: ../src/uisupport/aboutdata.cpp:311
+#: ../src/uisupport/aboutdata.cpp:337
 msgctxt "AboutData|"
 msgid "Audio backend improvements"
 msgstr "Melhorias de backend de áudio"
 
-#: ../src/uisupport/aboutdata.cpp:314
-msgctxt "AboutData|"
-msgid "Chinese translation"
-msgstr "Tradução Chinesa"
-
-#: ../src/uisupport/aboutdata.cpp:315
-msgctxt "AboutData|"
-msgid "Dutch translation"
-msgstr "Tradução Holandesa"
-
-#: ../src/uisupport/aboutdata.cpp:320 ../src/uisupport/aboutdata.cpp:323
-msgctxt "AboutData|"
-msgid "Korean translation"
-msgstr "Tradução Coreana"
-
-#: ../src/uisupport/aboutdata.cpp:322
+#: ../src/uisupport/aboutdata.cpp:341
 msgctxt "AboutData|"
 msgid "Alias improvements"
 msgstr "Melhorias de alias"
 
-#: ../src/uisupport/aboutdata.cpp:324
+#: ../src/uisupport/aboutdata.cpp:342
 msgctxt "AboutData|"
-msgid "Norwegian translation, documentation"
-msgstr "Tradução Norueguesa, documentação"
+msgid "Documentation"
+msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:327
+#: ../src/uisupport/aboutdata.cpp:343
 msgctxt "AboutData|"
 msgid "Former Windows builder"
 msgstr "Antigo criador de compilações para Windows"
 
-#: ../src/uisupport/aboutdata.cpp:328
+#: ../src/uisupport/aboutdata.cpp:344
 msgctxt "AboutData|"
 msgid "Fixes, Debian packaging"
 msgstr "Correções, pacote Debian"
 
-#: ../src/uisupport/aboutdata.cpp:329
+#: ../src/uisupport/aboutdata.cpp:345
 msgctxt "AboutData|"
 msgid "Fixes and feedback"
 msgstr "Correções e feedback"
 
-#: ../src/uisupport/aboutdata.cpp:340
+#: ../src/uisupport/aboutdata.cpp:350
 msgctxt "AboutData|"
 msgid "Logger fixes"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:341
+#: ../src/uisupport/aboutdata.cpp:351
 msgctxt "AboutData|"
 msgid "Network detection improvements"
 msgstr "Melhorias na detecção de rede"
 
-#: ../src/uisupport/aboutdata.cpp:342
+#: ../src/uisupport/aboutdata.cpp:361
+#, qt-format
 msgctxt "AboutData|"
-msgid "Ukrainian translation"
-msgstr "Tradução Ucraniana"
-
-#: ../src/uisupport/aboutdata.cpp:343
-msgctxt "AboutData|"
-msgid "Portuguese translation"
-msgstr "Tradução Portuguesa"
+msgid "%1 translation"
+msgstr ""
 
 #: ../src/qtui/aboutdlg.ui:17
 msgctxt "AboutDlg|"
@@ -680,22 +516,27 @@ msgstr "&Contribuidores"
 
 #: ../src/qtui/aboutdlg.ui:172
 msgctxt "AboutDlg|"
+msgid "Trans&lators"
+msgstr ""
+
+#: ../src/qtui/aboutdlg.ui:192
+msgctxt "AboutDlg|"
 msgid "&Thanks To"
 msgstr "Agradecimen&tos"
 
-#: ../src/qtui/aboutdlg.cpp:44
+#: ../src/qtui/aboutdlg.cpp:46
 msgctxt "AboutDlg|"
 msgid "Unknown date"
 msgstr ""
 
-#: ../src/qtui/aboutdlg.cpp:49
+#: ../src/qtui/aboutdlg.cpp:51
 #, qt-format
 msgctxt "AboutDlg|"
 msgid ""
 "<b>Version:</b> %1<br><b>Version date:</b> %2<br><b>Protocol version:</b> %3"
 msgstr "<b>Versão:</b> %1<br><b>Data da Versão:</b> %2<br><b>Versão do Protocolo:</b> %3"
 
-#: ../src/qtui/aboutdlg.cpp:65
+#: ../src/qtui/aboutdlg.cpp:68
 #, qt-format
 msgctxt "AboutDlg|"
 msgid ""
@@ -717,46 +558,67 @@ msgid ""
 "report bugs."
 msgstr ""
 
-#: ../src/qtui/aboutdlg.cpp:85
+#: ../src/qtui/aboutdlg.cpp:88
 msgctxt "AboutDlg|"
 msgid "Quassel IRC is mainly developed by:"
 msgstr "O Quassel IRC é desenvolvido principalmente por:"
 
-#: ../src/qtui/aboutdlg.cpp:98
+#: ../src/qtui/aboutdlg.cpp:101
 msgctxt "AboutDlg|"
 msgid ""
 "We would like to thank the following contributors (in alphabetical order) "
 "and everybody we forgot to mention here:"
 msgstr "Gostaríamos de agradecer aos seguintes contribuidores (por ordem alfabética) e a todos que esquecemos de aqui mencionar:"
 
-#: ../src/qtui/aboutdlg.cpp:104
+#: ../src/qtui/aboutdlg.cpp:107
 msgctxt "AboutDlg|"
 msgid ""
 "...and anybody else finding and reporting bugs, giving feedback, helping "
 "others and being part of the community!"
 msgstr "…e qualquer outra pessoa encontrando e relatando erros, dando feedback, ajudando os outros e fazendo parte da comunidade!"
 
-#: ../src/qtui/aboutdlg.cpp:110
+#: ../src/qtui/aboutdlg.cpp:120
 msgctxt "AboutDlg|"
-msgid "Special thanks goes to:"
-msgstr "Um agradecimento especial vai para:"
+msgid ""
+"Quassel IRC is translated by volunteers on <a "
+"href=\"https://app.transifex.com/quassel/quassel/\">Transifex</a>."
+msgstr ""
 
-#: ../src/qtui/aboutdlg.cpp:116
+#: ../src/qtui/aboutdlg.cpp:123
 msgctxt "AboutDlg|"
-msgid "for the original Quassel logo - The All-Seeing Eye"
-msgstr "pelo logótipo original do Quassel - The All-Seeing Eye"
-
-#: ../src/qtui/aboutdlg.cpp:122
-msgctxt "AboutDlg|"
-msgid "for the Oxygen Quassel logo"
+msgid ""
+"Quassel IRC has been translated by the following contributors (grouped by "
+"language):"
 msgstr ""
 
 #: ../src/qtui/aboutdlg.cpp:128
 msgctxt "AboutDlg|"
+msgid ""
+"Want to help translate Quassel IRC into your language? Join us on <a "
+"href=\"https://app.transifex.com/quassel/quassel/\">Transifex</a>!"
+msgstr ""
+
+#: ../src/qtui/aboutdlg.cpp:135
+msgctxt "AboutDlg|"
+msgid "Special thanks goes to:"
+msgstr "Um agradecimento especial vai para:"
+
+#: ../src/qtui/aboutdlg.cpp:141
+msgctxt "AboutDlg|"
+msgid "for the original Quassel logo - The All-Seeing Eye"
+msgstr "pelo logótipo original do Quassel - The All-Seeing Eye"
+
+#: ../src/qtui/aboutdlg.cpp:147
+msgctxt "AboutDlg|"
+msgid "for the Oxygen Quassel logo"
+msgstr ""
+
+#: ../src/qtui/aboutdlg.cpp:153
+msgctxt "AboutDlg|"
 msgid "for the amazing Breeze and Oxygen icon themes"
 msgstr "pelos incríveis temas de ícones Breeze e Oxygen"
 
-#: ../src/qtui/aboutdlg.cpp:134
+#: ../src/qtui/aboutdlg.cpp:159
 msgctxt "AboutDlg|"
 msgid ""
 "for creating an awesome framework, and for sponsoring development with "
@@ -3226,43 +3088,43 @@ msgctxt "CoreConnectDlg|"
 msgid "Connect to Core"
 msgstr "Conectar ao Núcleo"
 
-#: ../src/client/coreconnection.cpp:173
+#: ../src/client/coreconnection.cpp:174
 msgctxt "CoreConnection|"
 msgid "Network is down"
 msgstr "A rede está desligada"
 
-#: ../src/client/coreconnection.cpp:256
+#: ../src/client/coreconnection.cpp:257
 msgctxt "CoreConnection|"
 msgid "Disconnected"
 msgstr "Desconectado"
 
-#: ../src/client/coreconnection.cpp:290
+#: ../src/client/coreconnection.cpp:291
 msgctxt "CoreConnection|"
 msgid "Disconnected from core."
 msgstr "Desconectado do núcleo."
 
-#: ../src/client/coreconnection.cpp:366
+#: ../src/client/coreconnection.cpp:367
 msgctxt "CoreConnection|"
 msgid "Initializing..."
 msgstr ""
 
-#: ../src/client/coreconnection.cpp:421
+#: ../src/client/coreconnection.cpp:422
 msgctxt "CoreConnection|"
 msgid "Receiving session state"
 msgstr "A receber estado da sessão"
 
-#: ../src/client/coreconnection.cpp:423
+#: ../src/client/coreconnection.cpp:424
 #, qt-format
 msgctxt "CoreConnection|"
 msgid "Synchronizing to %1..."
 msgstr "A sincronizar com %1..."
 
-#: ../src/client/coreconnection.cpp:453
+#: ../src/client/coreconnection.cpp:454
 msgctxt "CoreConnection|"
 msgid "Receiving network states"
 msgstr "A receber estados da rede"
 
-#: ../src/client/coreconnection.cpp:504
+#: ../src/client/coreconnection.cpp:505
 #, qt-format
 msgctxt "CoreConnection|"
 msgid "Synchronized to %1"
@@ -3280,7 +3142,7 @@ msgstr "Detecção do Estado da Rede"
 
 #: ../src/qtui/settingspages/coreconnectionsettingspage.ui:26
 msgctxt "CoreConnectionSettingsPage|"
-msgid "Rely on Qt's network configuration manager to detect if we're online"
+msgid "Rely on Qt's network information backend to detect if we're online"
 msgstr ""
 
 #: ../src/qtui/settingspages/coreconnectionsettingspage.ui:29
@@ -3719,35 +3581,35 @@ msgid ""
 "connected clients."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:299
+#: ../src/core/corenetwork.cpp:309
 msgctxt "CoreNetwork|"
 msgid "Connection failed. Cycling to next server..."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:311 ../src/core/corenetwork.cpp:316
+#: ../src/core/corenetwork.cpp:321 ../src/core/corenetwork.cpp:326
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Connecting to %1:%2..."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:384
+#: ../src/core/corenetwork.cpp:394
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Disconnecting. (%1)"
 msgstr "A desconectar. (%1)"
 
-#: ../src/core/corenetwork.cpp:384
+#: ../src/core/corenetwork.cpp:394
 msgctxt "CoreNetwork|"
 msgid "Core Shutdown"
 msgstr "Encerramento do Núcleo"
 
-#: ../src/core/corenetwork.cpp:626
+#: ../src/core/corenetwork.cpp:622
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Could not connect to %1 (%2)"
 msgstr "Não foi possível conectar a %1 (%2)"
 
-#: ../src/core/corenetwork.cpp:632
+#: ../src/core/corenetwork.cpp:628
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Connection failure: %1"
@@ -3758,84 +3620,84 @@ msgctxt "CoreNetwork|"
 msgid "Requesting capability list..."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1215
+#: ../src/core/corenetwork.cpp:1218
 msgctxt "CoreNetwork|"
 msgid "SASL EXTERNAL authentication not supported"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1231
+#: ../src/core/corenetwork.cpp:1234
 msgctxt "CoreNetwork|"
 msgid "SASL PLAIN authentication not supported"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1343
+#: ../src/core/corenetwork.cpp:1346
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Could not negotiate some capabilities, retrying individually (%1)..."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1379
+#: ../src/core/corenetwork.cpp:1382
 msgctxt "CoreNetwork|"
 msgid "No capabilities available"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1385
+#: ../src/core/corenetwork.cpp:1388
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid ""
 "None of the capabilities provided by the server are supported (found: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1393
+#: ../src/core/corenetwork.cpp:1396
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid ""
 "No additional capabilities are supported (found: %1; currently enabled: %2)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1410 ../src/core/corenetwork.cpp:1433
+#: ../src/core/corenetwork.cpp:1413 ../src/core/corenetwork.cpp:1436
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Quassel is configured to ignore some capabilities (skipped: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1424
+#: ../src/core/corenetwork.cpp:1427
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Ready to negotiate (found: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1446
+#: ../src/core/corenetwork.cpp:1449
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Negotiating capabilities (requesting: %1)..."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1466
+#: ../src/core/corenetwork.cpp:1469
 msgctxt "CoreNetwork|"
 msgid "SASL authentication currently not supported by server"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1474
+#: ../src/core/corenetwork.cpp:1477
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Capability negotiation finished (enabled: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1608
+#: ../src/core/corenetwork.cpp:1615
 msgctxt "CoreNetwork|"
 msgid ""
 "Encrypted connection couldn't be verified, disconnecting since verification "
 "is required"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1612 ../src/core/corenetwork.cpp:1631
+#: ../src/core/corenetwork.cpp:1619 ../src/core/corenetwork.cpp:1638
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid " (Reason: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1627
+#: ../src/core/corenetwork.cpp:1634
 msgctxt "CoreNetwork|"
 msgid ""
 "Encrypted connection couldn't be verified, continuing since verification is "
@@ -6058,12 +5920,12 @@ msgctxt "ItemViewSettingsPage|"
 msgid "Other activity"
 msgstr "Outra actividade"
 
-#: ../src/qtui/knotificationbackend.cpp:71
+#: ../src/qtui/knotificationbackend.cpp:72
 msgctxt "KNotificationBackend|"
 msgid "View"
 msgstr ""
 
-#: ../src/qtui/knotificationbackend.cpp:130
+#: ../src/qtui/knotificationbackend.cpp:122
 #, qt-format
 msgctxt "KNotificationBackend|"
 msgid "%n pending highlight(s)"
@@ -6230,503 +6092,503 @@ msgctxt "MainPage|"
 msgid "Connect to Core..."
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:351
+#: ../src/qtui/mainwin.cpp:349
 msgctxt "MainWin|"
 msgid "General"
 msgstr "Geral"
 
-#: ../src/qtui/mainwin.cpp:355
+#: ../src/qtui/mainwin.cpp:353
 msgctxt "MainWin|"
 msgid "&Connect to Core..."
 msgstr "&Conectar ao Núcleo..."
 
-#: ../src/qtui/mainwin.cpp:357
+#: ../src/qtui/mainwin.cpp:355
 msgctxt "MainWin|"
 msgid "&Disconnect from Core"
 msgstr "&Desconectar do Núcleo"
 
-#: ../src/qtui/mainwin.cpp:358
+#: ../src/qtui/mainwin.cpp:356
 msgctxt "MainWin|"
 msgid "Change &Password..."
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:359
+#: ../src/qtui/mainwin.cpp:357
 msgctxt "MainWin|"
 msgid "Core &Info..."
 msgstr "&Info do Núcleo..."
 
-#: ../src/qtui/mainwin.cpp:361
+#: ../src/qtui/mainwin.cpp:359
 msgctxt "MainWin|"
 msgid "Configure &Networks..."
 msgstr "Configurar &Redes..."
 
-#: ../src/qtui/mainwin.cpp:362
+#: ../src/qtui/mainwin.cpp:360
 msgctxt "MainWin|"
 msgid "&Quit"
 msgstr "&Sair"
 
-#: ../src/qtui/mainwin.cpp:365
+#: ../src/qtui/mainwin.cpp:363
 msgctxt "MainWin|"
 msgid "&Configure Chat Lists..."
 msgstr "&Configurar Listas de Conversas..."
 
-#: ../src/qtui/mainwin.cpp:367
+#: ../src/qtui/mainwin.cpp:365
 msgctxt "MainWin|"
 msgid "Show &Search Bar"
 msgstr "Mostrar Barra de &Procura"
 
-#: ../src/qtui/mainwin.cpp:368
+#: ../src/qtui/mainwin.cpp:366
 msgctxt "MainWin|"
 msgid "Show Away Log"
 msgstr "Mostrar Registo de Ausência"
 
-#: ../src/qtui/mainwin.cpp:369
+#: ../src/qtui/mainwin.cpp:367
 msgctxt "MainWin|"
 msgid "Show &Menubar"
 msgstr "Mostrar Barra de &Menus"
 
-#: ../src/qtui/mainwin.cpp:370
+#: ../src/qtui/mainwin.cpp:368
 msgctxt "MainWin|"
 msgid "Show Status &Bar"
 msgstr "Mostrar &Barra de Estado"
 
-#: ../src/qtui/mainwin.cpp:372
+#: ../src/qtui/mainwin.cpp:370
 msgctxt "MainWin|"
 msgid "&Lock Layout"
 msgstr "&Trancar Disposição"
 
-#: ../src/qtui/mainwin.cpp:384
+#: ../src/qtui/mainwin.cpp:378
 msgctxt "MainWin|"
 msgid "&Full Screen Mode"
 msgstr "&Modo Ecrã Completo"
 
-#: ../src/qtui/mainwin.cpp:395
+#: ../src/qtui/mainwin.cpp:389
 msgctxt "MainWin|"
 msgid "Configure &Shortcuts..."
 msgstr "Configurar o&s Atalhos..."
 
-#: ../src/qtui/mainwin.cpp:398
+#: ../src/qtui/mainwin.cpp:392
 msgctxt "MainWin|"
 msgid "&Configure Quassel..."
 msgstr "&Configurar Quassel..."
 
-#: ../src/qtui/mainwin.cpp:402
+#: ../src/qtui/mainwin.cpp:396
 msgctxt "MainWin|"
 msgid "&About Quassel"
 msgstr "&Acerca do Quassel"
 
-#: ../src/qtui/mainwin.cpp:404
+#: ../src/qtui/mainwin.cpp:398
 msgctxt "MainWin|"
 msgid "About &Qt"
 msgstr "Acerca do &Qt"
 
-#: ../src/qtui/mainwin.cpp:408
+#: ../src/qtui/mainwin.cpp:402
 msgctxt "MainWin|"
 msgid "Debug &NetworkModel"
 msgstr "Depurar Modelo da &Rede"
 
-#: ../src/qtui/mainwin.cpp:410
+#: ../src/qtui/mainwin.cpp:404
 msgctxt "MainWin|"
 msgid "Debug &BufferViewOverlay"
 msgstr "Depurar &BufferViewOverlay"
 
-#: ../src/qtui/mainwin.cpp:412
+#: ../src/qtui/mainwin.cpp:406
 msgctxt "MainWin|"
 msgid "Debug &MessageModel"
 msgstr "Depurar &Modelo da Mensagem"
 
-#: ../src/qtui/mainwin.cpp:413
+#: ../src/qtui/mainwin.cpp:407
 msgctxt "MainWin|"
 msgid "Debug &HotList"
 msgstr "Depurar Lista &Preferida"
 
-#: ../src/qtui/mainwin.cpp:414
+#: ../src/qtui/mainwin.cpp:408
 msgctxt "MainWin|"
 msgid "Debug &Log"
 msgstr "Depurar Re&gisto"
 
-#: ../src/qtui/mainwin.cpp:416
+#: ../src/qtui/mainwin.cpp:410
 msgctxt "MainWin|"
 msgid "Show &Resource Tree"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:419
+#: ../src/qtui/mainwin.cpp:413
 msgctxt "MainWin|"
 msgid "Reload Stylesheet"
 msgstr "Recarregar Folha de Estilo"
 
-#: ../src/qtui/mainwin.cpp:426
+#: ../src/qtui/mainwin.cpp:420
 msgctxt "MainWin|"
 msgid "Hide Current Buffer"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:429
+#: ../src/qtui/mainwin.cpp:423
 msgctxt "MainWin|"
 msgid "Text formatting"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:434
+#: ../src/qtui/mainwin.cpp:428
 msgctxt "MainWin|"
 msgid "Apply foreground color"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:441
+#: ../src/qtui/mainwin.cpp:435
 msgctxt "MainWin|"
 msgid "Apply background color"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:448
+#: ../src/qtui/mainwin.cpp:442
 msgctxt "MainWin|"
 msgid "Clear formatting"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:454
+#: ../src/qtui/mainwin.cpp:448
 msgctxt "MainWin|"
 msgid "Toggle bold"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:456
+#: ../src/qtui/mainwin.cpp:450
 msgctxt "MainWin|"
 msgid "Toggle italics"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:459
+#: ../src/qtui/mainwin.cpp:453
 msgctxt "MainWin|"
 msgid "Toggle underline"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:466
+#: ../src/qtui/mainwin.cpp:460
 msgctxt "MainWin|"
 msgid "Toggle strikethrough"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:473
+#: ../src/qtui/mainwin.cpp:467
 msgctxt "MainWin|"
 msgid "Navigation"
 msgstr "Navegação"
 
-#: ../src/qtui/mainwin.cpp:477
+#: ../src/qtui/mainwin.cpp:471
 msgctxt "MainWin|"
 msgid "Jump to hot chat"
 msgstr "Saltar para a conversa preferida"
 
-#: ../src/qtui/mainwin.cpp:479
+#: ../src/qtui/mainwin.cpp:473
 msgctxt "MainWin|"
 msgid "Activate the buffer search"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:491
+#: ../src/qtui/mainwin.cpp:485
 msgctxt "MainWin|"
 msgid "Set Quick Access #0"
 msgstr "Definir Acesso Rápido #9"
 
-#: ../src/qtui/mainwin.cpp:494
+#: ../src/qtui/mainwin.cpp:488
 msgctxt "MainWin|"
 msgid "Set Quick Access #1"
 msgstr "Definir Acesso Rápido #9"
 
-#: ../src/qtui/mainwin.cpp:497
+#: ../src/qtui/mainwin.cpp:491
 msgctxt "MainWin|"
 msgid "Set Quick Access #2"
 msgstr "Definir Acesso Rápido #9"
 
-#: ../src/qtui/mainwin.cpp:500
+#: ../src/qtui/mainwin.cpp:494
 msgctxt "MainWin|"
 msgid "Set Quick Access #3"
 msgstr "Definir Acesso Rápido #9"
 
-#: ../src/qtui/mainwin.cpp:503
+#: ../src/qtui/mainwin.cpp:497
 msgctxt "MainWin|"
 msgid "Set Quick Access #4"
 msgstr "Definir Acesso Rápido #9"
 
-#: ../src/qtui/mainwin.cpp:506
+#: ../src/qtui/mainwin.cpp:500
 msgctxt "MainWin|"
 msgid "Set Quick Access #5"
 msgstr "Definir Acesso Rápido #9"
 
-#: ../src/qtui/mainwin.cpp:509
+#: ../src/qtui/mainwin.cpp:503
 msgctxt "MainWin|"
 msgid "Set Quick Access #6"
 msgstr "Definir Acesso Rápido #9"
 
-#: ../src/qtui/mainwin.cpp:512
+#: ../src/qtui/mainwin.cpp:506
 msgctxt "MainWin|"
 msgid "Set Quick Access #7"
 msgstr "Definir Acesso Rápido #9"
 
-#: ../src/qtui/mainwin.cpp:515
+#: ../src/qtui/mainwin.cpp:509
 msgctxt "MainWin|"
 msgid "Set Quick Access #8"
 msgstr "Definir Acesso Rápido #9"
 
-#: ../src/qtui/mainwin.cpp:518
+#: ../src/qtui/mainwin.cpp:512
 msgctxt "MainWin|"
 msgid "Set Quick Access #9"
 msgstr "Definir Acesso Rápido #9"
 
-#: ../src/qtui/mainwin.cpp:521
+#: ../src/qtui/mainwin.cpp:515
 msgctxt "MainWin|"
 msgid "Quick Access #0"
 msgstr "Acesso Rápido #0"
 
-#: ../src/qtui/mainwin.cpp:523
+#: ../src/qtui/mainwin.cpp:517
 msgctxt "MainWin|"
 msgid "Quick Access #1"
 msgstr "Acesso Rápido #0"
 
-#: ../src/qtui/mainwin.cpp:525
+#: ../src/qtui/mainwin.cpp:519
 msgctxt "MainWin|"
 msgid "Quick Access #2"
 msgstr "Acesso Rápido #0"
 
-#: ../src/qtui/mainwin.cpp:527
+#: ../src/qtui/mainwin.cpp:521
 msgctxt "MainWin|"
 msgid "Quick Access #3"
 msgstr "Acesso Rápido #0"
 
-#: ../src/qtui/mainwin.cpp:529
+#: ../src/qtui/mainwin.cpp:523
 msgctxt "MainWin|"
 msgid "Quick Access #4"
 msgstr "Acesso Rápido #0"
 
-#: ../src/qtui/mainwin.cpp:531
+#: ../src/qtui/mainwin.cpp:525
 msgctxt "MainWin|"
 msgid "Quick Access #5"
 msgstr "Acesso Rápido #0"
 
-#: ../src/qtui/mainwin.cpp:533
+#: ../src/qtui/mainwin.cpp:527
 msgctxt "MainWin|"
 msgid "Quick Access #6"
 msgstr "Acesso Rápido #6"
 
-#: ../src/qtui/mainwin.cpp:535
+#: ../src/qtui/mainwin.cpp:529
 msgctxt "MainWin|"
 msgid "Quick Access #7"
 msgstr "Acesso Rápido #7"
 
-#: ../src/qtui/mainwin.cpp:537
+#: ../src/qtui/mainwin.cpp:531
 msgctxt "MainWin|"
 msgid "Quick Access #8"
 msgstr "Acesso Rápido #8"
 
-#: ../src/qtui/mainwin.cpp:539
+#: ../src/qtui/mainwin.cpp:533
 msgctxt "MainWin|"
 msgid "Quick Access #9"
 msgstr "Acesso Rápido #9"
 
-#: ../src/qtui/mainwin.cpp:545
+#: ../src/qtui/mainwin.cpp:539
 msgctxt "MainWin|"
 msgid "Activate Next Chat List"
 msgstr "Apagar Lista de Conversa?"
 
-#: ../src/qtui/mainwin.cpp:552
+#: ../src/qtui/mainwin.cpp:546
 msgctxt "MainWin|"
 msgid "Activate Previous Chat List"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:559
+#: ../src/qtui/mainwin.cpp:553
 msgctxt "MainWin|"
 msgid "Go to Next Chat"
 msgstr "Ir Para a Conversa"
 
-#: ../src/qtui/mainwin.cpp:566
+#: ../src/qtui/mainwin.cpp:560
 msgctxt "MainWin|"
 msgid "Go to Previous Chat"
 msgstr "Ir Para a Conversa"
 
-#: ../src/qtui/mainwin.cpp:577
+#: ../src/qtui/mainwin.cpp:571
 msgctxt "MainWin|"
 msgid "&File"
 msgstr "&Ficheiro"
 
-#: ../src/qtui/mainwin.cpp:592
+#: ../src/qtui/mainwin.cpp:586
 msgctxt "MainWin|"
 msgid "&Networks"
 msgstr "&Redes"
 
-#: ../src/qtui/mainwin.cpp:598
+#: ../src/qtui/mainwin.cpp:592
 msgctxt "MainWin|"
 msgid "&View"
 msgstr "&Ver"
 
-#: ../src/qtui/mainwin.cpp:599
+#: ../src/qtui/mainwin.cpp:593
 msgctxt "MainWin|"
 msgid "&Chat Lists"
 msgstr "Listas de &Conversa"
 
-#: ../src/qtui/mainwin.cpp:601
+#: ../src/qtui/mainwin.cpp:595
 msgctxt "MainWin|"
 msgid "&Toolbars"
 msgstr "Barras de &Ferramentas"
 
-#: ../src/qtui/mainwin.cpp:615
+#: ../src/qtui/mainwin.cpp:609
 msgctxt "MainWin|"
 msgid "&Settings"
 msgstr "&Definições"
 
-#: ../src/qtui/mainwin.cpp:629
+#: ../src/qtui/mainwin.cpp:618
 msgctxt "MainWin|"
 msgid "&Help"
 msgstr "A&juda"
 
-#: ../src/qtui/mainwin.cpp:642
+#: ../src/qtui/mainwin.cpp:627
 msgctxt "MainWin|"
 msgid "Debug"
 msgstr "Depurar"
 
-#: ../src/qtui/mainwin.cpp:810
+#: ../src/qtui/mainwin.cpp:795
 msgctxt "MainWin|"
 msgid "Feature Not Supported"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:811
+#: ../src/qtui/mainwin.cpp:796
 msgctxt "MainWin|"
 msgid "<b>Your Quassel Core does not support this feature</b>"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:813
+#: ../src/qtui/mainwin.cpp:798
 msgctxt "MainWin|"
 msgid ""
 "You need a Quassel Core v0.12.0 or newer in order to be able to remotely "
 "change your password."
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:822
+#: ../src/qtui/mainwin.cpp:807
 msgctxt "MainWin|"
 msgid "Upgrading..."
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:823
+#: ../src/qtui/mainwin.cpp:808
 msgctxt "MainWin|"
 msgid "Your database is being upgraded"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:827
+#: ../src/qtui/mainwin.cpp:812
 msgctxt "MainWin|"
 msgid ""
 "In order to support new features, we need to make changes to your backlog "
 "database. This may take a long while."
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:828
+#: ../src/qtui/mainwin.cpp:813
 msgctxt "MainWin|"
 msgid "Do not exit Quassel until the upgrade is complete!"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:843
+#: ../src/qtui/mainwin.cpp:828
 msgctxt "MainWin|"
 msgid "Fatal error"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:844
+#: ../src/qtui/mainwin.cpp:829
 msgctxt "MainWin|"
 msgid "Quassel encountered a fatal error and is terminated."
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:846
+#: ../src/qtui/mainwin.cpp:831
 msgctxt "MainWin|"
 msgid "Reason:<em>"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:960
+#: ../src/qtui/mainwin.cpp:945
 msgctxt "MainWin|"
 msgid "Nicks"
 msgstr "Alcunhas"
 
-#: ../src/qtui/mainwin.cpp:970
+#: ../src/qtui/mainwin.cpp:955
 msgctxt "MainWin|"
 msgid "Show Nick List"
 msgstr "Mostrar Lista de Alcunhas"
 
-#: ../src/qtui/mainwin.cpp:984
+#: ../src/qtui/mainwin.cpp:969
 msgctxt "MainWin|"
 msgid "Chat Monitor"
 msgstr "Monitor de Conversa"
 
-#: ../src/qtui/mainwin.cpp:995
+#: ../src/qtui/mainwin.cpp:980
 msgctxt "MainWin|"
 msgid "Show Chat Monitor"
 msgstr "Mostrar Monitorização da Conversa"
 
-#: ../src/qtui/mainwin.cpp:1000
+#: ../src/qtui/mainwin.cpp:985
 msgctxt "MainWin|"
 msgid "Inputline"
 msgstr "Linha de entrada"
 
-#: ../src/qtui/mainwin.cpp:1009
+#: ../src/qtui/mainwin.cpp:994
 msgctxt "MainWin|"
 msgid "Show Input Line"
 msgstr "Mostrar Linha de Entrada"
 
-#: ../src/qtui/mainwin.cpp:1019
+#: ../src/qtui/mainwin.cpp:1004
 msgctxt "MainWin|"
 msgid "Topic"
 msgstr "Tópico"
 
-#: ../src/qtui/mainwin.cpp:1033
+#: ../src/qtui/mainwin.cpp:1018
 msgctxt "MainWin|"
 msgid "Show Topic Line"
 msgstr "Mostrar Linha do Tópico"
 
-#: ../src/qtui/mainwin.cpp:1038
+#: ../src/qtui/mainwin.cpp:1023
 msgctxt "MainWin|"
 msgid "Transfers"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:1049
+#: ../src/qtui/mainwin.cpp:1034
 msgctxt "MainWin|"
 msgid "Show File Transfers"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:1144
+#: ../src/qtui/mainwin.cpp:1129
 msgctxt "MainWin|"
 msgid "Main Toolbar"
 msgstr "Barra de Ferramentas Principal"
 
-#: ../src/qtui/mainwin.cpp:1164
+#: ../src/qtui/mainwin.cpp:1149
 msgctxt "MainWin|"
 msgid "Nick Toolbar"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:1245
+#: ../src/qtui/mainwin.cpp:1230
 msgctxt "MainWin|"
 msgid "Connected to core."
 msgstr "Conectado ao núcleo."
 
-#: ../src/qtui/mainwin.cpp:1341
+#: ../src/qtui/mainwin.cpp:1326
 msgctxt "MainWin|"
 msgid "Not connected to core."
 msgstr "Não conectado ao núcleo."
 
-#: ../src/qtui/mainwin.cpp:1359 ../src/qtui/mainwin.cpp:1370
+#: ../src/qtui/mainwin.cpp:1344 ../src/qtui/mainwin.cpp:1355
 msgctxt "MainWin|"
 msgid "Unencrypted Connection"
 msgstr "Conexão Não Encriptada"
 
-#: ../src/qtui/mainwin.cpp:1360
+#: ../src/qtui/mainwin.cpp:1345
 msgctxt "MainWin|"
 msgid "<b>Your client does not support SSL encryption</b>"
 msgstr "<b>O seu cliente não suporta encriptação SSL</b>"
 
-#: ../src/qtui/mainwin.cpp:1362 ../src/qtui/mainwin.cpp:1373
+#: ../src/qtui/mainwin.cpp:1347 ../src/qtui/mainwin.cpp:1358
 msgctxt "MainWin|"
 msgid ""
 "Sensitive data, like passwords, will be transmitted unencrypted to your "
 "Quassel core."
 msgstr "Dados sensitivos, como as senhas, serão transmitidos desencriptados para o seu núcleo Quassel."
 
-#: ../src/qtui/mainwin.cpp:1371
+#: ../src/qtui/mainwin.cpp:1356
 msgctxt "MainWin|"
 msgid "<b>Your core does not support SSL encryption</b>"
 msgstr "<b>O seu núcleo não suporta encriptação SSL</b>"
 
-#: ../src/qtui/mainwin.cpp:1388 ../src/qtui/mainwin.cpp:1408
+#: ../src/qtui/mainwin.cpp:1373 ../src/qtui/mainwin.cpp:1393
 msgctxt "MainWin|"
 msgid "Untrusted Security Certificate"
 msgstr "Certificado de Segurança Não Confiável"
 
-#: ../src/qtui/mainwin.cpp:1389
+#: ../src/qtui/mainwin.cpp:1374
 #, qt-format
 msgctxt "MainWin|"
 msgid ""
@@ -6734,43 +6596,43 @@ msgid ""
 "following reasons:</b>"
 msgstr "<b>O certificado SSL fornecido pelo núcleo em %1 não é confiável pelas seguintes razões:</b>"
 
-#: ../src/qtui/mainwin.cpp:1392
+#: ../src/qtui/mainwin.cpp:1377
 msgctxt "MainWin|"
 msgid "Continue"
 msgstr "Continuar"
 
-#: ../src/qtui/mainwin.cpp:1393
+#: ../src/qtui/mainwin.cpp:1378
 msgctxt "MainWin|"
 msgid "Show Certificate"
 msgstr "Mostrar Certificado"
 
-#: ../src/qtui/mainwin.cpp:1409
+#: ../src/qtui/mainwin.cpp:1394
 msgctxt "MainWin|"
 msgid ""
 "Would you like to accept this certificate forever without being prompted?"
 msgstr "Deseja aceitar este certificado para sempre sem ser solicitado?"
 
-#: ../src/qtui/mainwin.cpp:1411
+#: ../src/qtui/mainwin.cpp:1396
 msgctxt "MainWin|"
 msgid "Current Session Only"
 msgstr "Apenas Sessão Actual"
 
-#: ../src/qtui/mainwin.cpp:1412
+#: ../src/qtui/mainwin.cpp:1397
 msgctxt "MainWin|"
 msgid "Forever"
 msgstr "Para Sempre"
 
-#: ../src/qtui/mainwin.cpp:1420
+#: ../src/qtui/mainwin.cpp:1405
 msgctxt "MainWin|"
 msgid "Core Connection Error"
 msgstr "Erro de Conexão do Núcleo"
 
-#: ../src/qtui/mainwin.cpp:1450 ../src/qtui/mainwin.cpp:1451
+#: ../src/qtui/mainwin.cpp:1435 ../src/qtui/mainwin.cpp:1436
 msgctxt "MainWin|"
 msgid "No network selected"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:1453
+#: ../src/qtui/mainwin.cpp:1438
 msgctxt "MainWin|"
 msgid "Select a network before trying to view the channel list."
 msgstr ""
@@ -6834,12 +6696,12 @@ msgctxt "MsgProcessorStatusWidget|"
 msgid "Receiving Backlog"
 msgstr "A receber histórico"
 
-#: ../src/uisupport/multilineedit.cpp:103
+#: ../src/uisupport/multilineedit.cpp:104
 msgctxt "MultiLineEdit|"
 msgid "Auto Spell Check"
 msgstr ""
 
-#: ../src/uisupport/multilineedit.cpp:732
+#: ../src/uisupport/multilineedit.cpp:733
 #, qt-format
 msgctxt "MultiLineEdit|"
 msgid "Do you really want to paste %n line(s)?"
@@ -6848,7 +6710,7 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
-#: ../src/uisupport/multilineedit.cpp:741
+#: ../src/uisupport/multilineedit.cpp:742
 msgctxt "MultiLineEdit|"
 msgid "Paste Protection"
 msgstr "Protecção de Colagem"
@@ -7718,37 +7580,37 @@ msgid ""
 "you entered your old password correctly!"
 msgstr ""
 
-#: ../src/core/postgresqlstorage.cpp:62
+#: ../src/core/postgresqlstorage.cpp:63
 msgctxt "PostgreSqlStorage|"
 msgid "PostgreSQL driver plugin not available for Qt. Installed drivers:"
 msgstr ""
 
-#: ../src/core/postgresqlstorage.cpp:82
+#: ../src/core/postgresqlstorage.cpp:83
 msgctxt "PostgreSqlStorage|"
 msgid "PostgreSQL Turbo Bomber HD!"
 msgstr "PostgreSQL Turbo Bomber HD!"
 
-#: ../src/core/postgresqlstorage.cpp:88
+#: ../src/core/postgresqlstorage.cpp:89
 msgctxt "PostgreSqlStorage|"
 msgid "Username"
 msgstr ""
 
-#: ../src/core/postgresqlstorage.cpp:88
+#: ../src/core/postgresqlstorage.cpp:89
 msgctxt "PostgreSqlStorage|"
 msgid "Password"
 msgstr ""
 
-#: ../src/core/postgresqlstorage.cpp:88
+#: ../src/core/postgresqlstorage.cpp:89
 msgctxt "PostgreSqlStorage|"
 msgid "Hostname"
 msgstr ""
 
-#: ../src/core/postgresqlstorage.cpp:89
+#: ../src/core/postgresqlstorage.cpp:90
 msgctxt "PostgreSqlStorage|"
 msgid "Port"
 msgstr ""
 
-#: ../src/core/postgresqlstorage.cpp:89
+#: ../src/core/postgresqlstorage.cpp:90
 msgctxt "PostgreSqlStorage|"
 msgid "Database"
 msgstr ""
@@ -7786,140 +7648,140 @@ msgid ""
 "wizard any time and use the settings dialog for more detailed changes."
 msgstr "Este assistente irá ajudá-lo a definir a sua identificação predefinida e a sua rede de conexão IRC.<br>Isto apenas cobre as definições básicas. Pode cancelar este assistente a qualquer hora e usar o diálogo de definições para alterações mais detalhadas."
 
-#: ../src/uisupport/qssparser.cpp:167 ../src/uisupport/qssparser.cpp:222
-#: ../src/uisupport/qssparser.cpp:382
+#: ../src/uisupport/qssparser.cpp:164 ../src/uisupport/qssparser.cpp:219
+#: ../src/uisupport/qssparser.cpp:379
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid block declaration: %1"
 msgstr "Declaração de bloco inválida: %1"
 
-#: ../src/uisupport/qssparser.cpp:186
+#: ../src/uisupport/qssparser.cpp:183
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid palette role assignment: %1"
 msgstr "Atribuição da função da paleta inválida: %1"
 
-#: ../src/uisupport/qssparser.cpp:205
+#: ../src/uisupport/qssparser.cpp:202
 #, qt-format
 msgctxt "QssParser|"
 msgid "Unknown palette role name: %1"
 msgstr "Nome da função da paleta desconhecida: %1"
 
-#: ../src/uisupport/qssparser.cpp:249
+#: ../src/uisupport/qssparser.cpp:246
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid subelement name in %1"
 msgstr "Nome de subelemento inválido em %1"
 
-#: ../src/uisupport/qssparser.cpp:293
+#: ../src/uisupport/qssparser.cpp:290
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid message type in %1"
 msgstr "Tipo de mensagem inválida em %1"
 
-#: ../src/uisupport/qssparser.cpp:303
+#: ../src/uisupport/qssparser.cpp:300
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid condition %1"
 msgstr "Condição inválida %1"
 
-#: ../src/uisupport/qssparser.cpp:316
+#: ../src/uisupport/qssparser.cpp:313
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid message label: %1"
 msgstr "Etiqueta de mensagem inválida: %1"
 
-#: ../src/uisupport/qssparser.cpp:327
+#: ../src/uisupport/qssparser.cpp:324
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid senderhash specification: %1"
 msgstr "Especificação senderhash inválida: %1"
 
-#: ../src/uisupport/qssparser.cpp:331
+#: ../src/uisupport/qssparser.cpp:328
 msgctxt "QssParser|"
 msgid "Senderhash can be at most \"0x0f\"!"
 msgstr "O senderhash pode ser no máximo \"0x0f\"!"
 
-#: ../src/uisupport/qssparser.cpp:347
+#: ../src/uisupport/qssparser.cpp:344
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid format name: %1"
 msgstr "Formato de nome inválido: %1"
 
-#: ../src/uisupport/qssparser.cpp:355
+#: ../src/uisupport/qssparser.cpp:352
 #, qt-format
 msgctxt "QssParser|"
 msgid "Illegal IRC color specification (must be between 00 and 0f): %1"
 msgstr "Especificação de cor IRC ilegal (deve estar entre 00 e 0f): %1"
 
-#: ../src/uisupport/qssparser.cpp:364
+#: ../src/uisupport/qssparser.cpp:361
 #, qt-format
 msgctxt "QssParser|"
 msgid "Unhandled condition: %1"
 msgstr "Condição não manuseada: %1"
 
-#: ../src/uisupport/qssparser.cpp:398
+#: ../src/uisupport/qssparser.cpp:395
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid proplist %1"
 msgstr "Proplist inválido %1"
 
-#: ../src/uisupport/qssparser.cpp:417
+#: ../src/uisupport/qssparser.cpp:414
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid chatlist item type %1"
 msgstr "Tipo do item chatlist inválido %1"
 
-#: ../src/uisupport/qssparser.cpp:433
+#: ../src/uisupport/qssparser.cpp:430
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid chatlist state %1"
 msgstr "Estado  chatlist inválido %1"
 
-#: ../src/uisupport/qssparser.cpp:462
+#: ../src/uisupport/qssparser.cpp:459
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid property declaration: %1"
 msgstr "Declaração de propriedade inválida: %1"
 
-#: ../src/uisupport/qssparser.cpp:500
+#: ../src/uisupport/qssparser.cpp:497
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid font property: %1"
 msgstr "Propriedade de letra inválida: %1"
 
-#: ../src/uisupport/qssparser.cpp:506
+#: ../src/uisupport/qssparser.cpp:503
 #, qt-format
 msgctxt "QssParser|"
 msgid "Unknown ChatLine property: %1"
 msgstr "Propriedade ChatLine desconhecida: %1"
 
-#: ../src/uisupport/qssparser.cpp:525
+#: ../src/uisupport/qssparser.cpp:522
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid boolean value: %1"
 msgstr ""
 
-#: ../src/uisupport/qssparser.cpp:562
+#: ../src/uisupport/qssparser.cpp:559
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid palette color role specification: %1"
 msgstr "Especificação da função da paleta de cores inválida: %1"
 
-#: ../src/uisupport/qssparser.cpp:569
+#: ../src/uisupport/qssparser.cpp:566
 #, qt-format
 msgctxt "QssParser|"
 msgid "Unknown palette color role: %1"
 msgstr "Função da paleta de cores desconhecida: %1"
 
-#: ../src/uisupport/qssparser.cpp:577 ../src/uisupport/qssparser.cpp:601
+#: ../src/uisupport/qssparser.cpp:575 ../src/uisupport/qssparser.cpp:600
 #: ../src/uisupport/qssparser.cpp:624
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid gradient declaration: %1"
 msgstr "Declaração de gradiente inválida: %1"
 
-#: ../src/uisupport/qssparser.cpp:586 ../src/uisupport/qssparser.cpp:609
+#: ../src/uisupport/qssparser.cpp:584 ../src/uisupport/qssparser.cpp:608
 #: ../src/uisupport/qssparser.cpp:634
 #, qt-format
 msgctxt "QssParser|"
@@ -7950,7 +7812,7 @@ msgctxt "QssParser|"
 msgid "Invalid font size specification: %1"
 msgstr "Especificação de tamanho de letra inválida: %1"
 
-#: ../src/qtui/qtmultimedianotificationbackend.cpp:161
+#: ../src/qtui/qtmultimedianotificationbackend.cpp:163
 msgctxt "QtMultimediaNotificationBackend::ConfigWidget|"
 msgid "Select Audio File"
 msgstr "Selecionar arquivo de áudio"
@@ -8299,27 +8161,27 @@ msgctxt "Quassel|"
 msgid "Quassel IRC is a modern, distributed IRC client."
 msgstr ""
 
-#: ../src/common/util.cpp:182
+#: ../src/common/util.cpp:181
 msgctxt "Quassel::secondsToString()|"
 msgid "year"
 msgstr "ano"
 
-#: ../src/common/util.cpp:184
+#: ../src/common/util.cpp:183
 msgctxt "Quassel::secondsToString()|"
 msgid "day"
 msgstr "dia"
 
-#: ../src/common/util.cpp:185
+#: ../src/common/util.cpp:184
 msgctxt "Quassel::secondsToString()|"
 msgid "h"
 msgstr "h"
 
-#: ../src/common/util.cpp:186
+#: ../src/common/util.cpp:185
 msgctxt "Quassel::secondsToString()|"
 msgid "min"
 msgstr "min"
 
-#: ../src/common/util.cpp:187
+#: ../src/common/util.cpp:186
 msgctxt "Quassel::secondsToString()|"
 msgid "sec"
 msgstr "seg"

@@ -17,636 +17,472 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != 11 ? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || (n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Qt-Contexts: true\n"
 
-#: ../src/uisupport/aboutdata.cpp:118
+#: ../src/uisupport/aboutdata.cpp:166
 msgctxt "AboutData|"
 msgid "Quassel IRC"
 msgstr "Quassel IRC"
 
-#: ../src/uisupport/aboutdata.cpp:121
+#: ../src/uisupport/aboutdata.cpp:169
 msgctxt "AboutData|"
 msgid "A modern, distributed IRC client"
 msgstr "Сучасний, розподілений клієнт IRC"
 
-#: ../src/uisupport/aboutdata.cpp:154
+#: ../src/uisupport/aboutdata.cpp:224
 msgctxt "AboutData|"
 msgid "Project founder, lead developer"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:155
+#: ../src/uisupport/aboutdata.cpp:225
 msgctxt "AboutData|"
 msgid "Project motivator, lead developer"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:156
+#: ../src/uisupport/aboutdata.cpp:226
 msgctxt "AboutData|"
 msgid "Former lead developer"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:157
+#: ../src/uisupport/aboutdata.cpp:227
 msgctxt "AboutData|"
 msgid "Master of Translation, many fixes and enhancements, Travis support"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:158
+#: ../src/uisupport/aboutdata.cpp:228
 msgctxt "AboutData|"
 msgid "Many features, fixes and improvements"
 msgstr "Автор багатьох можливостей, виправлень та покращень"
 
-#: ../src/uisupport/aboutdata.cpp:159
+#: ../src/uisupport/aboutdata.cpp:229
 msgctxt "AboutData|"
 msgid "Many fixes and improvements, bug and patch triaging, community support"
 msgstr "Автор багатьох виправлень та покращень, визначення причин вад та латок, супровідник спільноти"
 
-#: ../src/uisupport/aboutdata.cpp:160
+#: ../src/uisupport/aboutdata.cpp:230
 msgctxt "AboutData|"
 msgid ""
 "IRCv3 support, documentation, many other improvements, testing, outstanding "
 "PRs"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:161
+#: ../src/uisupport/aboutdata.cpp:231
 msgctxt "AboutData|"
 msgid ""
 "Quasseldroid, architecture, (mobile) performance, many other improvements "
 "and fixes, testing"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:165
+#: ../src/uisupport/aboutdata.cpp:235
 msgctxt "AboutData|"
 msgid "OSX UI improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:166 ../src/uisupport/aboutdata.cpp:179
-#: ../src/uisupport/aboutdata.cpp:205 ../src/uisupport/aboutdata.cpp:208
-#: ../src/uisupport/aboutdata.cpp:226 ../src/uisupport/aboutdata.cpp:235
-#: ../src/uisupport/aboutdata.cpp:259 ../src/uisupport/aboutdata.cpp:277
-#: ../src/uisupport/aboutdata.cpp:300 ../src/uisupport/aboutdata.cpp:339
+#: ../src/uisupport/aboutdata.cpp:236 ../src/uisupport/aboutdata.cpp:246
+#: ../src/uisupport/aboutdata.cpp:264 ../src/uisupport/aboutdata.cpp:267
+#: ../src/uisupport/aboutdata.cpp:277 ../src/uisupport/aboutdata.cpp:285
+#: ../src/uisupport/aboutdata.cpp:301 ../src/uisupport/aboutdata.cpp:310
+#: ../src/uisupport/aboutdata.cpp:311 ../src/uisupport/aboutdata.cpp:327
+#: ../src/uisupport/aboutdata.cpp:349
 msgctxt "AboutData|"
 msgid "Fixes"
 msgstr "Виправлення"
 
-#: ../src/uisupport/aboutdata.cpp:167 ../src/uisupport/aboutdata.cpp:184
+#: ../src/uisupport/aboutdata.cpp:237 ../src/uisupport/aboutdata.cpp:248
 msgctxt "AboutData|"
 msgid "Chatview improvements"
 msgstr "Покращення панелі спілкування"
 
-#: ../src/uisupport/aboutdata.cpp:168
+#: ../src/uisupport/aboutdata.cpp:238 ../src/uisupport/aboutdata.cpp:319
 msgctxt "AboutData|"
-msgid "Early beta tester and bughunter, Danish translation"
-msgstr "Тестування та пошук вад, переклад данською"
+msgid "Early beta tester and bughunter"
+msgstr "Тестування та пошук вад"
 
-#: ../src/uisupport/aboutdata.cpp:169 ../src/uisupport/aboutdata.cpp:250
-#: ../src/uisupport/aboutdata.cpp:283 ../src/uisupport/aboutdata.cpp:296
-msgctxt "AboutData|"
-msgid "Spanish translation"
-msgstr "Переклад іспанською"
-
-#: ../src/uisupport/aboutdata.cpp:170
+#: ../src/uisupport/aboutdata.cpp:239
 msgctxt "AboutData|"
 msgid "Build system fixes"
 msgstr "Виправлення у системі збирання"
 
-#: ../src/uisupport/aboutdata.cpp:171 ../src/uisupport/aboutdata.cpp:321
+#: ../src/uisupport/aboutdata.cpp:240 ../src/uisupport/aboutdata.cpp:340
 msgctxt "AboutData|"
 msgid "Database performance improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:172
+#: ../src/uisupport/aboutdata.cpp:241
 msgctxt "AboutData|"
 msgid "UI improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:173
+#: ../src/uisupport/aboutdata.cpp:242
 msgctxt "AboutData|"
 msgid "Tray icon fix"
 msgstr "Виправлення піктограми лотка"
 
-#: ../src/uisupport/aboutdata.cpp:174
+#: ../src/uisupport/aboutdata.cpp:243
 msgctxt "AboutData|"
 msgid "Language improvements"
 msgstr "Покращення підтримки мов"
 
-#: ../src/uisupport/aboutdata.cpp:175 ../src/uisupport/aboutdata.cpp:319
+#: ../src/uisupport/aboutdata.cpp:244 ../src/uisupport/aboutdata.cpp:339
 msgctxt "AboutData|"
 msgid "Documentation improvements"
 msgstr "Покращення документації"
 
-#: ../src/uisupport/aboutdata.cpp:176 ../src/uisupport/aboutdata.cpp:195
+#: ../src/uisupport/aboutdata.cpp:245 ../src/uisupport/aboutdata.cpp:257
 msgctxt "AboutData|"
 msgid "Various improvements"
 msgstr "Різноманітні покращення"
 
-#: ../src/uisupport/aboutdata.cpp:177 ../src/uisupport/aboutdata.cpp:289
-msgctxt "AboutData|"
-msgid "Brazilian translation"
-msgstr ""
-
-#: ../src/uisupport/aboutdata.cpp:178 ../src/uisupport/aboutdata.cpp:253
-msgctxt "AboutData|"
-msgid "Slovenian translation"
-msgstr "Переклад словенською"
-
-#: ../src/uisupport/aboutdata.cpp:180 ../src/uisupport/aboutdata.cpp:312
-msgctxt "AboutData|"
-msgid "Romanian translation"
-msgstr "Переклад румунською"
-
-#: ../src/uisupport/aboutdata.cpp:181
-msgctxt "AboutData|"
-msgid "Punjabi translation"
-msgstr ""
-
-#: ../src/uisupport/aboutdata.cpp:182 ../src/uisupport/aboutdata.cpp:245
-#: ../src/uisupport/aboutdata.cpp:261 ../src/uisupport/aboutdata.cpp:262
-msgctxt "AboutData|"
-msgid "Finnish translation"
-msgstr "Переклад фінською"
-
-#: ../src/uisupport/aboutdata.cpp:183
+#: ../src/uisupport/aboutdata.cpp:247
 msgctxt "AboutData|"
 msgid "Message indicator support"
 msgstr "Підтримка індикатора повідомлень"
 
-#: ../src/uisupport/aboutdata.cpp:185 ../src/uisupport/aboutdata.cpp:186
-#: ../src/uisupport/aboutdata.cpp:338
+#: ../src/uisupport/aboutdata.cpp:249 ../src/uisupport/aboutdata.cpp:250
+#: ../src/uisupport/aboutdata.cpp:348
 msgctxt "AboutData|"
 msgid "Build system fix"
 msgstr "Виправлення системи збирання"
 
-#: ../src/uisupport/aboutdata.cpp:187
+#: ../src/uisupport/aboutdata.cpp:251
 msgctxt "AboutData|"
 msgid "Windows build system fixes"
 msgstr "Виправлення системи збирання у Windows"
 
-#: ../src/uisupport/aboutdata.cpp:188
+#: ../src/uisupport/aboutdata.cpp:252
 msgctxt "AboutData|"
 msgid "AppData metadata, LDAP support"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:189
+#: ../src/uisupport/aboutdata.cpp:253
 msgctxt "AboutData|"
 msgid "Nicer tooltips, spell check and other improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:190
+#: ../src/uisupport/aboutdata.cpp:254
 msgctxt "AboutData|"
 msgid "Crash fixes"
 msgstr "Виправлення аварійних завершень роботи"
 
-#: ../src/uisupport/aboutdata.cpp:191 ../src/uisupport/aboutdata.cpp:216
-#: ../src/uisupport/aboutdata.cpp:301
-msgctxt "AboutData|"
-msgid "French translation"
-msgstr "Переклад французькою"
-
-#: ../src/uisupport/aboutdata.cpp:192
-msgctxt "AboutData|"
-msgid "Occitan translation"
-msgstr ""
-
-#: ../src/uisupport/aboutdata.cpp:193
+#: ../src/uisupport/aboutdata.cpp:255
 msgctxt "AboutData|"
 msgid "Usability review"
 msgstr "Робота над удосконаленням зручності користування"
 
-#: ../src/uisupport/aboutdata.cpp:194
+#: ../src/uisupport/aboutdata.cpp:256
 msgctxt "AboutData|"
 msgid "SASL support"
 msgstr "Підтримка SASL"
 
-#: ../src/uisupport/aboutdata.cpp:196 ../src/uisupport/aboutdata.cpp:197
-#: ../src/uisupport/aboutdata.cpp:202
+#: ../src/uisupport/aboutdata.cpp:258 ../src/uisupport/aboutdata.cpp:259
+#: ../src/uisupport/aboutdata.cpp:261
 msgctxt "AboutData|"
 msgid "Various fixes and improvements"
 msgstr "Різноманітні виправлення та покращення"
 
-#: ../src/uisupport/aboutdata.cpp:198
+#: ../src/uisupport/aboutdata.cpp:260
 msgctxt "AboutData|"
 msgid "Settings fixes"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:199 ../src/uisupport/aboutdata.cpp:282
-msgctxt "AboutData|"
-msgid "Galician translation"
-msgstr "Переклад галісійською"
-
-#: ../src/uisupport/aboutdata.cpp:200 ../src/uisupport/aboutdata.cpp:330
-msgctxt "AboutData|"
-msgid "Esperanto translation"
-msgstr "Переклад есперанто"
-
-#: ../src/uisupport/aboutdata.cpp:201
-msgctxt "AboutData|"
-msgid "Japanese translation"
-msgstr "Переклад японською"
-
-#: ../src/uisupport/aboutdata.cpp:203 ../src/uisupport/aboutdata.cpp:286
+#: ../src/uisupport/aboutdata.cpp:262 ../src/uisupport/aboutdata.cpp:317
 msgctxt "AboutData|"
 msgid "Gentoo maintainer"
 msgstr "Супровідник у Gentoo"
 
-#: ../src/uisupport/aboutdata.cpp:204 ../src/uisupport/aboutdata.cpp:220
-#: ../src/uisupport/aboutdata.cpp:333
+#: ../src/uisupport/aboutdata.cpp:263 ../src/uisupport/aboutdata.cpp:274
+#: ../src/uisupport/aboutdata.cpp:346
 msgctxt "AboutData|"
 msgid "Certificate handling improvements"
 msgstr "Покращення у системі обробки сертифікатів"
 
-#: ../src/uisupport/aboutdata.cpp:206
+#: ../src/uisupport/aboutdata.cpp:265
 msgctxt "AboutData|"
 msgid "Early beta tester and bughunter (on Vista™!)"
 msgstr "Тестування та пошук вад (у Vista™!)"
 
-#: ../src/uisupport/aboutdata.cpp:207
+#: ../src/uisupport/aboutdata.cpp:266
 msgctxt "AboutData|"
 msgid "Translation system fixes"
 msgstr "Виправлення системи перекладу"
 
-#: ../src/uisupport/aboutdata.cpp:209
+#: ../src/uisupport/aboutdata.cpp:268
 msgctxt "AboutData|"
 msgid "OSX Notification Center support"
 msgstr "Підтримка Центру сповіщень OSX"
 
-#: ../src/uisupport/aboutdata.cpp:210 ../src/uisupport/aboutdata.cpp:227
-#: ../src/uisupport/aboutdata.cpp:337 ../src/uisupport/aboutdata.cpp:344
-msgctxt "AboutData|"
-msgid "Turkish translation"
-msgstr "Переклад турецькою"
-
-#: ../src/uisupport/aboutdata.cpp:211 ../src/uisupport/aboutdata.cpp:279
+#: ../src/uisupport/aboutdata.cpp:269 ../src/uisupport/aboutdata.cpp:312
 msgctxt "AboutData|"
 msgid "Mac fixes"
 msgstr "Виправлення у Mac"
 
-#: ../src/uisupport/aboutdata.cpp:212
+#: ../src/uisupport/aboutdata.cpp:270
 msgctxt "AboutData|"
 msgid "D-Bus notifications"
 msgstr "Сповіщення D-Bus"
 
-#: ../src/uisupport/aboutdata.cpp:213
-msgctxt "AboutData|"
-msgid "Polish translation"
-msgstr "Переклад польською"
-
-#: ../src/uisupport/aboutdata.cpp:214 ../src/uisupport/aboutdata.cpp:302
+#: ../src/uisupport/aboutdata.cpp:271 ../src/uisupport/aboutdata.cpp:328
 msgctxt "AboutData|"
 msgid "Build system improvements"
 msgstr "Покращення у системі збирання"
 
-#: ../src/uisupport/aboutdata.cpp:215
+#: ../src/uisupport/aboutdata.cpp:272
 msgctxt "AboutData|"
 msgid "Formatting support and other input line improvements, many other fixes"
 msgstr "Підтримка форматування та інші покращення у системі введення повідомлень, багато інших виправлень"
 
-#: ../src/uisupport/aboutdata.cpp:217
+#: ../src/uisupport/aboutdata.cpp:273
 msgctxt "AboutData|"
 msgid "BluesTheme stylesheet"
 msgstr "Таблиця стилів теми Blues"
 
-#: ../src/uisupport/aboutdata.cpp:218 ../src/uisupport/aboutdata.cpp:267
-#: ../src/uisupport/aboutdata.cpp:313 ../src/uisupport/aboutdata.cpp:334
-msgctxt "AboutData|"
-msgid "Russian translation"
-msgstr "Переклад російською"
-
-#: ../src/uisupport/aboutdata.cpp:219 ../src/uisupport/aboutdata.cpp:272
-msgctxt "AboutData|"
-msgid "Italian translation"
-msgstr "Переклад італійською"
-
-#: ../src/uisupport/aboutdata.cpp:221 ../src/uisupport/aboutdata.cpp:257
-#: ../src/uisupport/aboutdata.cpp:268 ../src/uisupport/aboutdata.cpp:273
-#: ../src/uisupport/aboutdata.cpp:276 ../src/uisupport/aboutdata.cpp:331
-msgctxt "AboutData|"
-msgid "German translation"
-msgstr "Переклад німецькою"
-
-#: ../src/uisupport/aboutdata.cpp:222
+#: ../src/uisupport/aboutdata.cpp:275
 msgctxt "AboutData|"
 msgid "Sanitize topic handling, twitch.tv support"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:223
-msgctxt "AboutData|"
-msgid "Norwegian translation"
-msgstr "Переклад норвезькою"
-
-#: ../src/uisupport/aboutdata.cpp:224
-msgctxt "AboutData|"
-msgid "Hungarian translation"
-msgstr "Переклад угорською"
-
-#: ../src/uisupport/aboutdata.cpp:225
+#: ../src/uisupport/aboutdata.cpp:276
 msgctxt "AboutData|"
 msgid "IRC parser improvements"
 msgstr "Покращення у засобі обробки даних IRC"
 
-#: ../src/uisupport/aboutdata.cpp:228
+#: ../src/uisupport/aboutdata.cpp:278
 msgctxt "AboutData|"
 msgid "Windows build support and Appveyor maintenance, snorenotify backend"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:229
+#: ../src/uisupport/aboutdata.cpp:279
 msgctxt "AboutData|"
 msgid "Initial Qt5 support"
 msgstr "Початкова підтримка Qt5"
 
-#: ../src/uisupport/aboutdata.cpp:230
+#: ../src/uisupport/aboutdata.cpp:280
 msgctxt "AboutData|"
 msgid "{Ku|U}buntu packager, motivator, promoter"
 msgstr "Покувальник для {Ku|U}buntu, мотиватор, пропагандист"
 
-#: ../src/uisupport/aboutdata.cpp:231
+#: ../src/uisupport/aboutdata.cpp:281
 msgctxt "AboutData|"
 msgid "Various features and improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:232 ../src/uisupport/aboutdata.cpp:233
-#: ../src/uisupport/aboutdata.cpp:244 ../src/uisupport/aboutdata.cpp:251
-#: ../src/uisupport/aboutdata.cpp:256 ../src/uisupport/aboutdata.cpp:275
-#: ../src/uisupport/aboutdata.cpp:293 ../src/uisupport/aboutdata.cpp:307
+#: ../src/uisupport/aboutdata.cpp:282 ../src/uisupport/aboutdata.cpp:283
+#: ../src/uisupport/aboutdata.cpp:292 ../src/uisupport/aboutdata.cpp:296
+#: ../src/uisupport/aboutdata.cpp:299 ../src/uisupport/aboutdata.cpp:309
+#: ../src/uisupport/aboutdata.cpp:322 ../src/uisupport/aboutdata.cpp:333
 msgctxt "AboutData|"
 msgid "Various fixes"
 msgstr "Різноманітні виправлення"
 
-#: ../src/uisupport/aboutdata.cpp:234 ../src/uisupport/aboutdata.cpp:238
-#: ../src/uisupport/aboutdata.cpp:299 ../src/uisupport/aboutdata.cpp:304
-#: ../src/uisupport/aboutdata.cpp:316
+#: ../src/uisupport/aboutdata.cpp:284 ../src/uisupport/aboutdata.cpp:287
+#: ../src/uisupport/aboutdata.cpp:326 ../src/uisupport/aboutdata.cpp:330
+#: ../src/uisupport/aboutdata.cpp:336 ../src/uisupport/aboutdata.cpp:338
 msgctxt "AboutData|"
 msgid "Bugfixes"
 msgstr "Виправлення вад"
 
-#: ../src/uisupport/aboutdata.cpp:236 ../src/uisupport/aboutdata.cpp:332
-#: ../src/uisupport/aboutdata.cpp:335
-msgctxt "AboutData|"
-msgid "Czech translation"
-msgstr "Переклад чеською"
-
-#: ../src/uisupport/aboutdata.cpp:237
+#: ../src/uisupport/aboutdata.cpp:286
 msgctxt "AboutData|"
 msgid "Python improvements"
 msgstr "Покращення у Python"
 
-#: ../src/uisupport/aboutdata.cpp:239
+#: ../src/uisupport/aboutdata.cpp:288
 msgctxt "AboutData|"
-msgid "Proxy improvements, Spanish translation"
+msgid "Proxy improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:240
+#: ../src/uisupport/aboutdata.cpp:289
 msgctxt "AboutData|"
 msgid "Postgres improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:241
+#: ../src/uisupport/aboutdata.cpp:290
 msgctxt "AboutData|"
 msgid "Postgres migration fixes"
 msgstr "Виправлення перенесення даних до Postgres"
 
-#: ../src/uisupport/aboutdata.cpp:242 ../src/uisupport/aboutdata.cpp:246
-#: ../src/uisupport/aboutdata.cpp:290
-msgctxt "AboutData|"
-msgid "Danish translation"
-msgstr "Переклад данською"
-
-#: ../src/uisupport/aboutdata.cpp:243
+#: ../src/uisupport/aboutdata.cpp:291
 msgctxt "AboutData|"
 msgid "Context menu fixes"
 msgstr "Виправлення контекстного меню"
 
-#: ../src/uisupport/aboutdata.cpp:247
+#: ../src/uisupport/aboutdata.cpp:293
 msgctxt "AboutData|"
 msgid "Many fixes and improvements, bug triaging"
 msgstr "Багато виправлень та покращень, визначення причин вад"
 
-#: ../src/uisupport/aboutdata.cpp:248
+#: ../src/uisupport/aboutdata.cpp:294
 msgctxt "AboutData|"
 msgid "Original \"All-Seeing Eye\" logo"
 msgstr "Початкова версія логотипу «Всевидяче око»"
 
-#: ../src/uisupport/aboutdata.cpp:249
+#: ../src/uisupport/aboutdata.cpp:295
 msgctxt "AboutData|"
 msgid "Project founder, various improvements"
 msgstr "Засновник проекту, різноманітні покращення"
 
-#: ../src/uisupport/aboutdata.cpp:252
-msgctxt "AboutData|"
-msgid "Serbian translation"
-msgstr "Переклад сербською"
-
-#: ../src/uisupport/aboutdata.cpp:254
+#: ../src/uisupport/aboutdata.cpp:297
 msgctxt "AboutData|"
 msgid ""
 "Tireless tester, {Ku|U}buntu tester and lobbyist, liters of delicious "
 "Finnish alcohol"
 msgstr "Невтомний тестувальник, тестування та підтримка у {Ku|U}buntu, літри смачного фінського алкоголю"
 
-#: ../src/uisupport/aboutdata.cpp:255
+#: ../src/uisupport/aboutdata.cpp:298
 msgctxt "AboutData|"
 msgid "Qt5 porting help, Travis CI setup"
 msgstr "Допомога у портуванні на Qt5, налаштування Travis CI"
 
-#: ../src/uisupport/aboutdata.cpp:258
+#: ../src/uisupport/aboutdata.cpp:300
 msgctxt "AboutData|"
 msgid "Buffer merge improvements"
 msgstr "Покращення у об’єднанні у буфері"
 
-#: ../src/uisupport/aboutdata.cpp:260 ../src/uisupport/aboutdata.cpp:317
-#: ../src/uisupport/aboutdata.cpp:318 ../src/uisupport/aboutdata.cpp:325
-#: ../src/uisupport/aboutdata.cpp:326
-msgctxt "AboutData|"
-msgid "Greek translation"
-msgstr "Переклад грецькою"
-
-#: ../src/uisupport/aboutdata.cpp:263 ../src/uisupport/aboutdata.cpp:270
-#: ../src/uisupport/aboutdata.cpp:306 ../src/uisupport/aboutdata.cpp:336
+#: ../src/uisupport/aboutdata.cpp:302 ../src/uisupport/aboutdata.cpp:306
+#: ../src/uisupport/aboutdata.cpp:332 ../src/uisupport/aboutdata.cpp:347
 msgctxt "AboutData|"
 msgid "Improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:264
+#: ../src/uisupport/aboutdata.cpp:303
 msgctxt "AboutData|"
 msgid "OSX improvements"
 msgstr "Покращення у OSX"
 
-#: ../src/uisupport/aboutdata.cpp:265
-msgctxt "AboutData|"
-msgid "Lithuanian translation"
-msgstr "Переклад литовською"
-
-#: ../src/uisupport/aboutdata.cpp:266
+#: ../src/uisupport/aboutdata.cpp:304
 msgctxt "AboutData|"
 msgid "Documentation fixes"
 msgstr "Виправлення у документації"
 
-#: ../src/uisupport/aboutdata.cpp:269
+#: ../src/uisupport/aboutdata.cpp:305
 msgctxt "AboutData|"
 msgid "IRC network list updates"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:271
+#: ../src/uisupport/aboutdata.cpp:307
 msgctxt "AboutData|"
 msgid "Ideas, hacking, initial motivation"
 msgstr "Ідеї, участь у розробці, початкова мотивація"
 
-#: ../src/uisupport/aboutdata.cpp:274
+#: ../src/uisupport/aboutdata.cpp:308
 msgctxt "AboutData|"
 msgid "Many fixes and improvements, Sonnet support, QuasselDroid"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:278
-msgctxt "AboutData|"
-msgid "German translation, fixes"
-msgstr "Переклад німецькою, виправлення"
-
-#: ../src/uisupport/aboutdata.cpp:280
+#: ../src/uisupport/aboutdata.cpp:313
 msgctxt "AboutData|"
 msgid "Many fixes and improvements; Ubuntu PPAs"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:281
+#: ../src/uisupport/aboutdata.cpp:314
 msgctxt "AboutData|"
 msgid "SQL improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:284
+#: ../src/uisupport/aboutdata.cpp:315
 msgctxt "AboutData|"
 msgid "Wayland fixes"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:285
+#: ../src/uisupport/aboutdata.cpp:316
 msgctxt "AboutData|"
 msgid "Tons of Oxygen icons including the Quassel logo"
 msgstr "Безліч піктограм Oxygen, зокрема логотип Quassel"
 
-#: ../src/uisupport/aboutdata.cpp:287
+#: ../src/uisupport/aboutdata.cpp:318
 msgctxt "AboutData|"
 msgid "Initial design and main window layout"
 msgstr "Початковий дизайн та компонування головного вікна"
 
-#: ../src/uisupport/aboutdata.cpp:288
-msgctxt "AboutData|"
-msgid "Early beta tester and bughunter"
-msgstr "Тестування та пошук вад"
-
-#: ../src/uisupport/aboutdata.cpp:291
+#: ../src/uisupport/aboutdata.cpp:320
 msgctxt "AboutData|"
 msgid "Linewrap for input line"
 msgstr "Перенесення рядків у рядку введення повідомлення"
 
-#: ../src/uisupport/aboutdata.cpp:292
+#: ../src/uisupport/aboutdata.cpp:321
 msgctxt "AboutData|"
 msgid "Performance improvements and cleanups"
 msgstr "Покращення швидкодії та чищення коду"
 
-#: ../src/uisupport/aboutdata.cpp:294
+#: ../src/uisupport/aboutdata.cpp:323
 msgctxt "AboutData|"
 msgid "/print command"
 msgstr "Команда /print"
 
-#: ../src/uisupport/aboutdata.cpp:295
+#: ../src/uisupport/aboutdata.cpp:324
 msgctxt "AboutData|"
 msgid "Performance improvements"
 msgstr "Покращення швидкодії"
 
-#: ../src/uisupport/aboutdata.cpp:297
+#: ../src/uisupport/aboutdata.cpp:325
 msgctxt "AboutData|"
 msgid "CMake fixes"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:298
-msgctxt "AboutData|"
-msgid "Hindi and Marathi translations"
-msgstr ""
-
-#: ../src/uisupport/aboutdata.cpp:303
+#: ../src/uisupport/aboutdata.cpp:329
 msgctxt "AboutData|"
 msgid ""
 "Windows build support, automated OSX builds in Travis, various improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:305
+#: ../src/uisupport/aboutdata.cpp:331
 msgctxt "AboutData|"
 msgid "Emacs keybindings"
 msgstr "Клавіатурні скорочення Emacs"
 
-#: ../src/uisupport/aboutdata.cpp:308
+#: ../src/uisupport/aboutdata.cpp:334
 msgctxt "AboutData|"
 msgid "Highlight configuration improvements"
 msgstr "Покращення у налаштуваннях підсвічування"
 
-#: ../src/uisupport/aboutdata.cpp:309
+#: ../src/uisupport/aboutdata.cpp:335
 msgctxt "AboutData|"
 msgid "Debian/Kubuntu packager, (packaging/build system) bughunter"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:310
-msgctxt "AboutData|"
-msgid "Bugfixes, German translation"
-msgstr ""
-
-#: ../src/uisupport/aboutdata.cpp:311
+#: ../src/uisupport/aboutdata.cpp:337
 msgctxt "AboutData|"
 msgid "Audio backend improvements"
 msgstr "Покращення у модулі роботи зі звуком"
 
-#: ../src/uisupport/aboutdata.cpp:314
-msgctxt "AboutData|"
-msgid "Chinese translation"
-msgstr ""
-
-#: ../src/uisupport/aboutdata.cpp:315
-msgctxt "AboutData|"
-msgid "Dutch translation"
-msgstr "Переклад голландською"
-
-#: ../src/uisupport/aboutdata.cpp:320 ../src/uisupport/aboutdata.cpp:323
-msgctxt "AboutData|"
-msgid "Korean translation"
-msgstr "Переклад корейською"
-
-#: ../src/uisupport/aboutdata.cpp:322
+#: ../src/uisupport/aboutdata.cpp:341
 msgctxt "AboutData|"
 msgid "Alias improvements"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:324
+#: ../src/uisupport/aboutdata.cpp:342
 msgctxt "AboutData|"
-msgid "Norwegian translation, documentation"
-msgstr "Переклад норвезькою, документація"
+msgid "Documentation"
+msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:327
+#: ../src/uisupport/aboutdata.cpp:343
 msgctxt "AboutData|"
 msgid "Former Windows builder"
 msgstr "Колишній збиральник пакунків для Windows"
 
-#: ../src/uisupport/aboutdata.cpp:328
+#: ../src/uisupport/aboutdata.cpp:344
 msgctxt "AboutData|"
 msgid "Fixes, Debian packaging"
 msgstr "Виправлення, пакування для Debian"
 
-#: ../src/uisupport/aboutdata.cpp:329
+#: ../src/uisupport/aboutdata.cpp:345
 msgctxt "AboutData|"
 msgid "Fixes and feedback"
 msgstr "Виправлення і відгуки"
 
-#: ../src/uisupport/aboutdata.cpp:340
+#: ../src/uisupport/aboutdata.cpp:350
 msgctxt "AboutData|"
 msgid "Logger fixes"
 msgstr ""
 
-#: ../src/uisupport/aboutdata.cpp:341
+#: ../src/uisupport/aboutdata.cpp:351
 msgctxt "AboutData|"
 msgid "Network detection improvements"
 msgstr "Покращення у засобі виявлення мережі"
 
-#: ../src/uisupport/aboutdata.cpp:342
+#: ../src/uisupport/aboutdata.cpp:361
+#, qt-format
 msgctxt "AboutData|"
-msgid "Ukrainian translation"
-msgstr "Переклад українською"
-
-#: ../src/uisupport/aboutdata.cpp:343
-msgctxt "AboutData|"
-msgid "Portuguese translation"
-msgstr "Переклад португальською"
+msgid "%1 translation"
+msgstr ""
 
 #: ../src/qtui/aboutdlg.ui:17
 msgctxt "AboutDlg|"
@@ -679,22 +515,27 @@ msgstr "У&часники розробки"
 
 #: ../src/qtui/aboutdlg.ui:172
 msgctxt "AboutDlg|"
+msgid "Trans&lators"
+msgstr ""
+
+#: ../src/qtui/aboutdlg.ui:192
+msgctxt "AboutDlg|"
 msgid "&Thanks To"
 msgstr "&Подяки"
 
-#: ../src/qtui/aboutdlg.cpp:44
+#: ../src/qtui/aboutdlg.cpp:46
 msgctxt "AboutDlg|"
 msgid "Unknown date"
 msgstr ""
 
-#: ../src/qtui/aboutdlg.cpp:49
+#: ../src/qtui/aboutdlg.cpp:51
 #, qt-format
 msgctxt "AboutDlg|"
 msgid ""
 "<b>Version:</b> %1<br><b>Version date:</b> %2<br><b>Protocol version:</b> %3"
 msgstr ""
 
-#: ../src/qtui/aboutdlg.cpp:65
+#: ../src/qtui/aboutdlg.cpp:68
 #, qt-format
 msgctxt "AboutDlg|"
 msgid ""
@@ -716,46 +557,67 @@ msgid ""
 "report bugs."
 msgstr ""
 
-#: ../src/qtui/aboutdlg.cpp:85
+#: ../src/qtui/aboutdlg.cpp:88
 msgctxt "AboutDlg|"
 msgid "Quassel IRC is mainly developed by:"
 msgstr "Основними розробниками Quassel IRC є:"
 
-#: ../src/qtui/aboutdlg.cpp:98
+#: ../src/qtui/aboutdlg.cpp:101
 msgctxt "AboutDlg|"
 msgid ""
 "We would like to thank the following contributors (in alphabetical order) "
 "and everybody we forgot to mention here:"
 msgstr "Ми дуже вдячні переліченим нижче учасникам розробки (у порядку абетки), а також всім, кого ми забули згадати у цьому списку:"
 
-#: ../src/qtui/aboutdlg.cpp:104
+#: ../src/qtui/aboutdlg.cpp:107
 msgctxt "AboutDlg|"
 msgid ""
 "...and anybody else finding and reporting bugs, giving feedback, helping "
 "others and being part of the community!"
 msgstr "…та усім іншим, хто шукав вади та повідомляв про них, надавав відгуки, допомагав іншим та був частиною спільноти!"
 
-#: ../src/qtui/aboutdlg.cpp:110
+#: ../src/qtui/aboutdlg.cpp:120
 msgctxt "AboutDlg|"
-msgid "Special thanks goes to:"
+msgid ""
+"Quassel IRC is translated by volunteers on <a "
+"href=\"https://app.transifex.com/quassel/quassel/\">Transifex</a>."
 msgstr ""
 
-#: ../src/qtui/aboutdlg.cpp:116
+#: ../src/qtui/aboutdlg.cpp:123
 msgctxt "AboutDlg|"
-msgid "for the original Quassel logo - The All-Seeing Eye"
-msgstr ""
-
-#: ../src/qtui/aboutdlg.cpp:122
-msgctxt "AboutDlg|"
-msgid "for the Oxygen Quassel logo"
+msgid ""
+"Quassel IRC has been translated by the following contributors (grouped by "
+"language):"
 msgstr ""
 
 #: ../src/qtui/aboutdlg.cpp:128
 msgctxt "AboutDlg|"
+msgid ""
+"Want to help translate Quassel IRC into your language? Join us on <a "
+"href=\"https://app.transifex.com/quassel/quassel/\">Transifex</a>!"
+msgstr ""
+
+#: ../src/qtui/aboutdlg.cpp:135
+msgctxt "AboutDlg|"
+msgid "Special thanks goes to:"
+msgstr ""
+
+#: ../src/qtui/aboutdlg.cpp:141
+msgctxt "AboutDlg|"
+msgid "for the original Quassel logo - The All-Seeing Eye"
+msgstr ""
+
+#: ../src/qtui/aboutdlg.cpp:147
+msgctxt "AboutDlg|"
+msgid "for the Oxygen Quassel logo"
+msgstr ""
+
+#: ../src/qtui/aboutdlg.cpp:153
+msgctxt "AboutDlg|"
 msgid "for the amazing Breeze and Oxygen icon themes"
 msgstr ""
 
-#: ../src/qtui/aboutdlg.cpp:134
+#: ../src/qtui/aboutdlg.cpp:159
 msgctxt "AboutDlg|"
 msgid ""
 "for creating an awesome framework, and for sponsoring development with "
@@ -3225,43 +3087,43 @@ msgctxt "CoreConnectDlg|"
 msgid "Connect to Core"
 msgstr "З’єднатися з ядром"
 
-#: ../src/client/coreconnection.cpp:173
+#: ../src/client/coreconnection.cpp:174
 msgctxt "CoreConnection|"
 msgid "Network is down"
 msgstr "Мережу вимкнено"
 
-#: ../src/client/coreconnection.cpp:256
+#: ../src/client/coreconnection.cpp:257
 msgctxt "CoreConnection|"
 msgid "Disconnected"
 msgstr "Роз'єднано"
 
-#: ../src/client/coreconnection.cpp:290
+#: ../src/client/coreconnection.cpp:291
 msgctxt "CoreConnection|"
 msgid "Disconnected from core."
 msgstr "Від’єднано від ядра."
 
-#: ../src/client/coreconnection.cpp:366
+#: ../src/client/coreconnection.cpp:367
 msgctxt "CoreConnection|"
 msgid "Initializing..."
 msgstr ""
 
-#: ../src/client/coreconnection.cpp:421
+#: ../src/client/coreconnection.cpp:422
 msgctxt "CoreConnection|"
 msgid "Receiving session state"
 msgstr "Отримання стану сеансу"
 
-#: ../src/client/coreconnection.cpp:423
+#: ../src/client/coreconnection.cpp:424
 #, qt-format
 msgctxt "CoreConnection|"
 msgid "Synchronizing to %1..."
 msgstr "Синхронізація з %1…"
 
-#: ../src/client/coreconnection.cpp:453
+#: ../src/client/coreconnection.cpp:454
 msgctxt "CoreConnection|"
 msgid "Receiving network states"
 msgstr "Отримання мережевих станів"
 
-#: ../src/client/coreconnection.cpp:504
+#: ../src/client/coreconnection.cpp:505
 #, qt-format
 msgctxt "CoreConnection|"
 msgid "Synchronized to %1"
@@ -3279,8 +3141,8 @@ msgstr "Визначення стану у мережі"
 
 #: ../src/qtui/settingspages/coreconnectionsettingspage.ui:26
 msgctxt "CoreConnectionSettingsPage|"
-msgid "Rely on Qt's network configuration manager to detect if we're online"
-msgstr "Покладатися на засіб керування налаштуваннями мережі Qt для визначення, чи встановлено з’єднання"
+msgid "Rely on Qt's network information backend to detect if we're online"
+msgstr ""
 
 #: ../src/qtui/settingspages/coreconnectionsettingspage.ui:29
 msgctxt "CoreConnectionSettingsPage|"
@@ -3719,35 +3581,35 @@ msgid ""
 "connected clients."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:299
+#: ../src/core/corenetwork.cpp:309
 msgctxt "CoreNetwork|"
 msgid "Connection failed. Cycling to next server..."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:311 ../src/core/corenetwork.cpp:316
+#: ../src/core/corenetwork.cpp:321 ../src/core/corenetwork.cpp:326
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Connecting to %1:%2..."
 msgstr "З’єднання з %1:%2…"
 
-#: ../src/core/corenetwork.cpp:384
+#: ../src/core/corenetwork.cpp:394
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Disconnecting. (%1)"
 msgstr "Роз'єднання. (%1)"
 
-#: ../src/core/corenetwork.cpp:384
+#: ../src/core/corenetwork.cpp:394
 msgctxt "CoreNetwork|"
 msgid "Core Shutdown"
 msgstr "Завершення роботи ядра"
 
-#: ../src/core/corenetwork.cpp:626
+#: ../src/core/corenetwork.cpp:622
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Could not connect to %1 (%2)"
 msgstr "Не вдалося встановити з’єднання з %1 (%2)"
 
-#: ../src/core/corenetwork.cpp:632
+#: ../src/core/corenetwork.cpp:628
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Connection failure: %1"
@@ -3758,84 +3620,84 @@ msgctxt "CoreNetwork|"
 msgid "Requesting capability list..."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1215
+#: ../src/core/corenetwork.cpp:1218
 msgctxt "CoreNetwork|"
 msgid "SASL EXTERNAL authentication not supported"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1231
+#: ../src/core/corenetwork.cpp:1234
 msgctxt "CoreNetwork|"
 msgid "SASL PLAIN authentication not supported"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1343
+#: ../src/core/corenetwork.cpp:1346
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Could not negotiate some capabilities, retrying individually (%1)..."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1379
+#: ../src/core/corenetwork.cpp:1382
 msgctxt "CoreNetwork|"
 msgid "No capabilities available"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1385
+#: ../src/core/corenetwork.cpp:1388
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid ""
 "None of the capabilities provided by the server are supported (found: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1393
+#: ../src/core/corenetwork.cpp:1396
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid ""
 "No additional capabilities are supported (found: %1; currently enabled: %2)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1410 ../src/core/corenetwork.cpp:1433
+#: ../src/core/corenetwork.cpp:1413 ../src/core/corenetwork.cpp:1436
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Quassel is configured to ignore some capabilities (skipped: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1424
+#: ../src/core/corenetwork.cpp:1427
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Ready to negotiate (found: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1446
+#: ../src/core/corenetwork.cpp:1449
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Negotiating capabilities (requesting: %1)..."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1466
+#: ../src/core/corenetwork.cpp:1469
 msgctxt "CoreNetwork|"
 msgid "SASL authentication currently not supported by server"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1474
+#: ../src/core/corenetwork.cpp:1477
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Capability negotiation finished (enabled: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1608
+#: ../src/core/corenetwork.cpp:1615
 msgctxt "CoreNetwork|"
 msgid ""
 "Encrypted connection couldn't be verified, disconnecting since verification "
 "is required"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1612 ../src/core/corenetwork.cpp:1631
+#: ../src/core/corenetwork.cpp:1619 ../src/core/corenetwork.cpp:1638
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid " (Reason: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1627
+#: ../src/core/corenetwork.cpp:1634
 msgctxt "CoreNetwork|"
 msgid ""
 "Encrypted connection couldn't be verified, continuing since verification is "
@@ -6058,12 +5920,12 @@ msgctxt "ItemViewSettingsPage|"
 msgid "Other activity"
 msgstr "Інші дії"
 
-#: ../src/qtui/knotificationbackend.cpp:71
+#: ../src/qtui/knotificationbackend.cpp:72
 msgctxt "KNotificationBackend|"
 msgid "View"
 msgstr ""
 
-#: ../src/qtui/knotificationbackend.cpp:130
+#: ../src/qtui/knotificationbackend.cpp:122
 #, qt-format
 msgctxt "KNotificationBackend|"
 msgid "%n pending highlight(s)"
@@ -6231,503 +6093,503 @@ msgctxt "MainPage|"
 msgid "Connect to Core..."
 msgstr "З’єднатися із ядром…"
 
-#: ../src/qtui/mainwin.cpp:351
+#: ../src/qtui/mainwin.cpp:349
 msgctxt "MainWin|"
 msgid "General"
 msgstr "Загальне"
 
-#: ../src/qtui/mainwin.cpp:355
+#: ../src/qtui/mainwin.cpp:353
 msgctxt "MainWin|"
 msgid "&Connect to Core..."
 msgstr "&З’єднатися з ядром…"
 
-#: ../src/qtui/mainwin.cpp:357
+#: ../src/qtui/mainwin.cpp:355
 msgctxt "MainWin|"
 msgid "&Disconnect from Core"
 msgstr "&Від’єднатися від ядра"
 
-#: ../src/qtui/mainwin.cpp:358
+#: ../src/qtui/mainwin.cpp:356
 msgctxt "MainWin|"
 msgid "Change &Password..."
 msgstr "Змінити &пароль…"
 
-#: ../src/qtui/mainwin.cpp:359
+#: ../src/qtui/mainwin.cpp:357
 msgctxt "MainWin|"
 msgid "Core &Info..."
 msgstr "Ві&домості щодо ядра…"
 
-#: ../src/qtui/mainwin.cpp:361
+#: ../src/qtui/mainwin.cpp:359
 msgctxt "MainWin|"
 msgid "Configure &Networks..."
 msgstr "Налаштувати &мережі…"
 
-#: ../src/qtui/mainwin.cpp:362
+#: ../src/qtui/mainwin.cpp:360
 msgctxt "MainWin|"
 msgid "&Quit"
 msgstr "Ви&йти"
 
-#: ../src/qtui/mainwin.cpp:365
+#: ../src/qtui/mainwin.cpp:363
 msgctxt "MainWin|"
 msgid "&Configure Chat Lists..."
 msgstr "&Налаштувати списки балачки…"
 
-#: ../src/qtui/mainwin.cpp:367
+#: ../src/qtui/mainwin.cpp:365
 msgctxt "MainWin|"
 msgid "Show &Search Bar"
 msgstr "Показувати &смужку пошуку"
 
-#: ../src/qtui/mainwin.cpp:368
+#: ../src/qtui/mainwin.cpp:366
 msgctxt "MainWin|"
 msgid "Show Away Log"
 msgstr "Показувати журнал відсутності"
 
-#: ../src/qtui/mainwin.cpp:369
+#: ../src/qtui/mainwin.cpp:367
 msgctxt "MainWin|"
 msgid "Show &Menubar"
 msgstr "Показувати смужку &меню"
 
-#: ../src/qtui/mainwin.cpp:370
+#: ../src/qtui/mainwin.cpp:368
 msgctxt "MainWin|"
 msgid "Show Status &Bar"
 msgstr "Показувати п&анель стану"
 
-#: ../src/qtui/mainwin.cpp:372
+#: ../src/qtui/mainwin.cpp:370
 msgctxt "MainWin|"
 msgid "&Lock Layout"
 msgstr "За&блокувати компонування"
 
-#: ../src/qtui/mainwin.cpp:384
+#: ../src/qtui/mainwin.cpp:378
 msgctxt "MainWin|"
 msgid "&Full Screen Mode"
 msgstr "П&овноекранний режим"
 
-#: ../src/qtui/mainwin.cpp:395
+#: ../src/qtui/mainwin.cpp:389
 msgctxt "MainWin|"
 msgid "Configure &Shortcuts..."
 msgstr "Налаштувати &скорочення..."
 
-#: ../src/qtui/mainwin.cpp:398
+#: ../src/qtui/mainwin.cpp:392
 msgctxt "MainWin|"
 msgid "&Configure Quassel..."
 msgstr "&Налаштувати Quassel…"
 
-#: ../src/qtui/mainwin.cpp:402
+#: ../src/qtui/mainwin.cpp:396
 msgctxt "MainWin|"
 msgid "&About Quassel"
 msgstr "&Про Quassel"
 
-#: ../src/qtui/mainwin.cpp:404
+#: ../src/qtui/mainwin.cpp:398
 msgctxt "MainWin|"
 msgid "About &Qt"
 msgstr "Про &бібліотеку Qt"
 
-#: ../src/qtui/mainwin.cpp:408
+#: ../src/qtui/mainwin.cpp:402
 msgctxt "MainWin|"
 msgid "Debug &NetworkModel"
 msgstr "Діа&гностика NetworkModel"
 
-#: ../src/qtui/mainwin.cpp:410
+#: ../src/qtui/mainwin.cpp:404
 msgctxt "MainWin|"
 msgid "Debug &BufferViewOverlay"
 msgstr "Ді&агностика BufferViewOverlay"
 
-#: ../src/qtui/mainwin.cpp:412
+#: ../src/qtui/mainwin.cpp:406
 msgctxt "MainWin|"
 msgid "Debug &MessageModel"
 msgstr "&Діагностика MessageModel"
 
-#: ../src/qtui/mainwin.cpp:413
+#: ../src/qtui/mainwin.cpp:407
 msgctxt "MainWin|"
 msgid "Debug &HotList"
 msgstr "Діаг&ностика HotList"
 
-#: ../src/qtui/mainwin.cpp:414
+#: ../src/qtui/mainwin.cpp:408
 msgctxt "MainWin|"
 msgid "Debug &Log"
 msgstr "Діагностика &журналу"
 
-#: ../src/qtui/mainwin.cpp:416
+#: ../src/qtui/mainwin.cpp:410
 msgctxt "MainWin|"
 msgid "Show &Resource Tree"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:419
+#: ../src/qtui/mainwin.cpp:413
 msgctxt "MainWin|"
 msgid "Reload Stylesheet"
 msgstr "Перезавантажити таблицю стилів"
 
-#: ../src/qtui/mainwin.cpp:426
+#: ../src/qtui/mainwin.cpp:420
 msgctxt "MainWin|"
 msgid "Hide Current Buffer"
 msgstr "Приховати поточний буфер"
 
-#: ../src/qtui/mainwin.cpp:429
+#: ../src/qtui/mainwin.cpp:423
 msgctxt "MainWin|"
 msgid "Text formatting"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:434
+#: ../src/qtui/mainwin.cpp:428
 msgctxt "MainWin|"
 msgid "Apply foreground color"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:441
+#: ../src/qtui/mainwin.cpp:435
 msgctxt "MainWin|"
 msgid "Apply background color"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:448
+#: ../src/qtui/mainwin.cpp:442
 msgctxt "MainWin|"
 msgid "Clear formatting"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:454
+#: ../src/qtui/mainwin.cpp:448
 msgctxt "MainWin|"
 msgid "Toggle bold"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:456
+#: ../src/qtui/mainwin.cpp:450
 msgctxt "MainWin|"
 msgid "Toggle italics"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:459
+#: ../src/qtui/mainwin.cpp:453
 msgctxt "MainWin|"
 msgid "Toggle underline"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:466
+#: ../src/qtui/mainwin.cpp:460
 msgctxt "MainWin|"
 msgid "Toggle strikethrough"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:473
+#: ../src/qtui/mainwin.cpp:467
 msgctxt "MainWin|"
 msgid "Navigation"
 msgstr "Навігація"
 
-#: ../src/qtui/mainwin.cpp:477
+#: ../src/qtui/mainwin.cpp:471
 msgctxt "MainWin|"
 msgid "Jump to hot chat"
 msgstr "перехід до активної балачки"
 
-#: ../src/qtui/mainwin.cpp:479
+#: ../src/qtui/mainwin.cpp:473
 msgctxt "MainWin|"
 msgid "Activate the buffer search"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:491
+#: ../src/qtui/mainwin.cpp:485
 msgctxt "MainWin|"
 msgid "Set Quick Access #0"
 msgstr "Встановити пришвидшений доступ №0"
 
-#: ../src/qtui/mainwin.cpp:494
+#: ../src/qtui/mainwin.cpp:488
 msgctxt "MainWin|"
 msgid "Set Quick Access #1"
 msgstr "Встановити пришвидшений доступ №1"
 
-#: ../src/qtui/mainwin.cpp:497
+#: ../src/qtui/mainwin.cpp:491
 msgctxt "MainWin|"
 msgid "Set Quick Access #2"
 msgstr "Встановити пришвидшений доступ №2"
 
-#: ../src/qtui/mainwin.cpp:500
+#: ../src/qtui/mainwin.cpp:494
 msgctxt "MainWin|"
 msgid "Set Quick Access #3"
 msgstr "Встановити пришвидшений доступ №3"
 
-#: ../src/qtui/mainwin.cpp:503
+#: ../src/qtui/mainwin.cpp:497
 msgctxt "MainWin|"
 msgid "Set Quick Access #4"
 msgstr "Встановити пришвидшений доступ №4"
 
-#: ../src/qtui/mainwin.cpp:506
+#: ../src/qtui/mainwin.cpp:500
 msgctxt "MainWin|"
 msgid "Set Quick Access #5"
 msgstr "Встановити пришвидшений доступ №5"
 
-#: ../src/qtui/mainwin.cpp:509
+#: ../src/qtui/mainwin.cpp:503
 msgctxt "MainWin|"
 msgid "Set Quick Access #6"
 msgstr "Встановити пришвидшений доступ №6"
 
-#: ../src/qtui/mainwin.cpp:512
+#: ../src/qtui/mainwin.cpp:506
 msgctxt "MainWin|"
 msgid "Set Quick Access #7"
 msgstr "Встановити пришвидшений доступ №7"
 
-#: ../src/qtui/mainwin.cpp:515
+#: ../src/qtui/mainwin.cpp:509
 msgctxt "MainWin|"
 msgid "Set Quick Access #8"
 msgstr "Встановити пришвидшений доступ №8"
 
-#: ../src/qtui/mainwin.cpp:518
+#: ../src/qtui/mainwin.cpp:512
 msgctxt "MainWin|"
 msgid "Set Quick Access #9"
 msgstr "Встановити пришвидшений доступ №9"
 
-#: ../src/qtui/mainwin.cpp:521
+#: ../src/qtui/mainwin.cpp:515
 msgctxt "MainWin|"
 msgid "Quick Access #0"
 msgstr "Пришвидшений доступ №0"
 
-#: ../src/qtui/mainwin.cpp:523
+#: ../src/qtui/mainwin.cpp:517
 msgctxt "MainWin|"
 msgid "Quick Access #1"
 msgstr "Пришвидшений доступ №1"
 
-#: ../src/qtui/mainwin.cpp:525
+#: ../src/qtui/mainwin.cpp:519
 msgctxt "MainWin|"
 msgid "Quick Access #2"
 msgstr "Пришвидшений доступ №2"
 
-#: ../src/qtui/mainwin.cpp:527
+#: ../src/qtui/mainwin.cpp:521
 msgctxt "MainWin|"
 msgid "Quick Access #3"
 msgstr "Пришвидшений доступ №3"
 
-#: ../src/qtui/mainwin.cpp:529
+#: ../src/qtui/mainwin.cpp:523
 msgctxt "MainWin|"
 msgid "Quick Access #4"
 msgstr "Пришвидшений доступ №4"
 
-#: ../src/qtui/mainwin.cpp:531
+#: ../src/qtui/mainwin.cpp:525
 msgctxt "MainWin|"
 msgid "Quick Access #5"
 msgstr "Пришвидшений доступ №5"
 
-#: ../src/qtui/mainwin.cpp:533
+#: ../src/qtui/mainwin.cpp:527
 msgctxt "MainWin|"
 msgid "Quick Access #6"
 msgstr "Пришвидшений доступ №6"
 
-#: ../src/qtui/mainwin.cpp:535
+#: ../src/qtui/mainwin.cpp:529
 msgctxt "MainWin|"
 msgid "Quick Access #7"
 msgstr "Пришвидшений доступ №7"
 
-#: ../src/qtui/mainwin.cpp:537
+#: ../src/qtui/mainwin.cpp:531
 msgctxt "MainWin|"
 msgid "Quick Access #8"
 msgstr "Пришвидшений доступ №8"
 
-#: ../src/qtui/mainwin.cpp:539
+#: ../src/qtui/mainwin.cpp:533
 msgctxt "MainWin|"
 msgid "Quick Access #9"
 msgstr "Пришвидшений доступ №9"
 
-#: ../src/qtui/mainwin.cpp:545
+#: ../src/qtui/mainwin.cpp:539
 msgctxt "MainWin|"
 msgid "Activate Next Chat List"
 msgstr "Активувати наступний список балачки"
 
-#: ../src/qtui/mainwin.cpp:552
+#: ../src/qtui/mainwin.cpp:546
 msgctxt "MainWin|"
 msgid "Activate Previous Chat List"
 msgstr "Активувати попередній список балачки"
 
-#: ../src/qtui/mainwin.cpp:559
+#: ../src/qtui/mainwin.cpp:553
 msgctxt "MainWin|"
 msgid "Go to Next Chat"
 msgstr "Перейти до наступної балачки"
 
-#: ../src/qtui/mainwin.cpp:566
+#: ../src/qtui/mainwin.cpp:560
 msgctxt "MainWin|"
 msgid "Go to Previous Chat"
 msgstr "Перейти до попередньої балачки"
 
-#: ../src/qtui/mainwin.cpp:577
+#: ../src/qtui/mainwin.cpp:571
 msgctxt "MainWin|"
 msgid "&File"
 msgstr "&Файл"
 
-#: ../src/qtui/mainwin.cpp:592
+#: ../src/qtui/mainwin.cpp:586
 msgctxt "MainWin|"
 msgid "&Networks"
 msgstr "&Мережі"
 
-#: ../src/qtui/mainwin.cpp:598
+#: ../src/qtui/mainwin.cpp:592
 msgctxt "MainWin|"
 msgid "&View"
 msgstr "П&ерегляд"
 
-#: ../src/qtui/mainwin.cpp:599
+#: ../src/qtui/mainwin.cpp:593
 msgctxt "MainWin|"
 msgid "&Chat Lists"
 msgstr "&Списки балачки"
 
-#: ../src/qtui/mainwin.cpp:601
+#: ../src/qtui/mainwin.cpp:595
 msgctxt "MainWin|"
 msgid "&Toolbars"
 msgstr "&Панелі"
 
-#: ../src/qtui/mainwin.cpp:615
+#: ../src/qtui/mainwin.cpp:609
 msgctxt "MainWin|"
 msgid "&Settings"
 msgstr "П&араметри"
 
-#: ../src/qtui/mainwin.cpp:629
+#: ../src/qtui/mainwin.cpp:618
 msgctxt "MainWin|"
 msgid "&Help"
 msgstr "&Довідка"
 
-#: ../src/qtui/mainwin.cpp:642
+#: ../src/qtui/mainwin.cpp:627
 msgctxt "MainWin|"
 msgid "Debug"
 msgstr "Зневадження"
 
-#: ../src/qtui/mainwin.cpp:810
+#: ../src/qtui/mainwin.cpp:795
 msgctxt "MainWin|"
 msgid "Feature Not Supported"
 msgstr "Підтримки можливості не передбачено"
 
-#: ../src/qtui/mainwin.cpp:811
+#: ../src/qtui/mainwin.cpp:796
 msgctxt "MainWin|"
 msgid "<b>Your Quassel Core does not support this feature</b>"
 msgstr "<b>У ядрі вашого Quassel не передбачено підтримки цієї можливості</b>"
 
-#: ../src/qtui/mainwin.cpp:813
+#: ../src/qtui/mainwin.cpp:798
 msgctxt "MainWin|"
 msgid ""
 "You need a Quassel Core v0.12.0 or newer in order to be able to remotely "
 "change your password."
 msgstr "Щоб мати змогу віддалено змінювати ваш пароль, вам слід встановити ядро Quassel версії 0.12.0 або новіше."
 
-#: ../src/qtui/mainwin.cpp:822
+#: ../src/qtui/mainwin.cpp:807
 msgctxt "MainWin|"
 msgid "Upgrading..."
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:823
+#: ../src/qtui/mainwin.cpp:808
 msgctxt "MainWin|"
 msgid "Your database is being upgraded"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:827
+#: ../src/qtui/mainwin.cpp:812
 msgctxt "MainWin|"
 msgid ""
 "In order to support new features, we need to make changes to your backlog "
 "database. This may take a long while."
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:828
+#: ../src/qtui/mainwin.cpp:813
 msgctxt "MainWin|"
 msgid "Do not exit Quassel until the upgrade is complete!"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:843
+#: ../src/qtui/mainwin.cpp:828
 msgctxt "MainWin|"
 msgid "Fatal error"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:844
+#: ../src/qtui/mainwin.cpp:829
 msgctxt "MainWin|"
 msgid "Quassel encountered a fatal error and is terminated."
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:846
+#: ../src/qtui/mainwin.cpp:831
 msgctxt "MainWin|"
 msgid "Reason:<em>"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:960
+#: ../src/qtui/mainwin.cpp:945
 msgctxt "MainWin|"
 msgid "Nicks"
 msgstr "Псевдоніми"
 
-#: ../src/qtui/mainwin.cpp:970
+#: ../src/qtui/mainwin.cpp:955
 msgctxt "MainWin|"
 msgid "Show Nick List"
 msgstr "Показувати список псевдонімів"
 
-#: ../src/qtui/mainwin.cpp:984
+#: ../src/qtui/mainwin.cpp:969
 msgctxt "MainWin|"
 msgid "Chat Monitor"
 msgstr "Спостереження за балачкою"
 
-#: ../src/qtui/mainwin.cpp:995
+#: ../src/qtui/mainwin.cpp:980
 msgctxt "MainWin|"
 msgid "Show Chat Monitor"
 msgstr "Показувати панель спостереження за балачкою"
 
-#: ../src/qtui/mainwin.cpp:1000
+#: ../src/qtui/mainwin.cpp:985
 msgctxt "MainWin|"
 msgid "Inputline"
 msgstr "Рядок введення"
 
-#: ../src/qtui/mainwin.cpp:1009
+#: ../src/qtui/mainwin.cpp:994
 msgctxt "MainWin|"
 msgid "Show Input Line"
 msgstr "Показувати рядок введення"
 
-#: ../src/qtui/mainwin.cpp:1019
+#: ../src/qtui/mainwin.cpp:1004
 msgctxt "MainWin|"
 msgid "Topic"
 msgstr "Тема"
 
-#: ../src/qtui/mainwin.cpp:1033
+#: ../src/qtui/mainwin.cpp:1018
 msgctxt "MainWin|"
 msgid "Show Topic Line"
 msgstr "Показувати рядок теми"
 
-#: ../src/qtui/mainwin.cpp:1038
+#: ../src/qtui/mainwin.cpp:1023
 msgctxt "MainWin|"
 msgid "Transfers"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:1049
+#: ../src/qtui/mainwin.cpp:1034
 msgctxt "MainWin|"
 msgid "Show File Transfers"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:1144
+#: ../src/qtui/mainwin.cpp:1129
 msgctxt "MainWin|"
 msgid "Main Toolbar"
 msgstr "Головна панель"
 
-#: ../src/qtui/mainwin.cpp:1164
+#: ../src/qtui/mainwin.cpp:1149
 msgctxt "MainWin|"
 msgid "Nick Toolbar"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:1245
+#: ../src/qtui/mainwin.cpp:1230
 msgctxt "MainWin|"
 msgid "Connected to core."
 msgstr "З’єднано з ядром."
 
-#: ../src/qtui/mainwin.cpp:1341
+#: ../src/qtui/mainwin.cpp:1326
 msgctxt "MainWin|"
 msgid "Not connected to core."
 msgstr "Не з’єднано з ядром."
 
-#: ../src/qtui/mainwin.cpp:1359 ../src/qtui/mainwin.cpp:1370
+#: ../src/qtui/mainwin.cpp:1344 ../src/qtui/mainwin.cpp:1355
 msgctxt "MainWin|"
 msgid "Unencrypted Connection"
 msgstr "Нешифроване з’єднання"
 
-#: ../src/qtui/mainwin.cpp:1360
+#: ../src/qtui/mainwin.cpp:1345
 msgctxt "MainWin|"
 msgid "<b>Your client does not support SSL encryption</b>"
 msgstr "<b>У вашій клієнтській програмі не передбачено підтримки шифрування SSL</b>"
 
-#: ../src/qtui/mainwin.cpp:1362 ../src/qtui/mainwin.cpp:1373
+#: ../src/qtui/mainwin.cpp:1347 ../src/qtui/mainwin.cpp:1358
 msgctxt "MainWin|"
 msgid ""
 "Sensitive data, like passwords, will be transmitted unencrypted to your "
 "Quassel core."
 msgstr "Конфіденційні дані, зокрема паролі, буде передано незашифрованими вашому ядру Quassel."
 
-#: ../src/qtui/mainwin.cpp:1371
+#: ../src/qtui/mainwin.cpp:1356
 msgctxt "MainWin|"
 msgid "<b>Your core does not support SSL encryption</b>"
 msgstr "<b>У вашому ядрі не передбачено підтримки шифрування SSL</b>"
 
-#: ../src/qtui/mainwin.cpp:1388 ../src/qtui/mainwin.cpp:1408
+#: ../src/qtui/mainwin.cpp:1373 ../src/qtui/mainwin.cpp:1393
 msgctxt "MainWin|"
 msgid "Untrusted Security Certificate"
 msgstr "Ненадійний сертифікат безпеки"
 
-#: ../src/qtui/mainwin.cpp:1389
+#: ../src/qtui/mainwin.cpp:1374
 #, qt-format
 msgctxt "MainWin|"
 msgid ""
@@ -6735,43 +6597,43 @@ msgid ""
 "following reasons:</b>"
 msgstr "<b>Сертифікат SSL наданий ядром %1 є ненадійним з таких причин:</b>"
 
-#: ../src/qtui/mainwin.cpp:1392
+#: ../src/qtui/mainwin.cpp:1377
 msgctxt "MainWin|"
 msgid "Continue"
 msgstr "Продовжити"
 
-#: ../src/qtui/mainwin.cpp:1393
+#: ../src/qtui/mainwin.cpp:1378
 msgctxt "MainWin|"
 msgid "Show Certificate"
 msgstr "Показати сертифікат"
 
-#: ../src/qtui/mainwin.cpp:1409
+#: ../src/qtui/mainwin.cpp:1394
 msgctxt "MainWin|"
 msgid ""
 "Would you like to accept this certificate forever without being prompted?"
 msgstr "Хочете прийняти сертифікат назавжди без попереджень?"
 
-#: ../src/qtui/mainwin.cpp:1411
+#: ../src/qtui/mainwin.cpp:1396
 msgctxt "MainWin|"
 msgid "Current Session Only"
 msgstr "Тільки на поточний сеанс"
 
-#: ../src/qtui/mainwin.cpp:1412
+#: ../src/qtui/mainwin.cpp:1397
 msgctxt "MainWin|"
 msgid "Forever"
 msgstr "Завжди"
 
-#: ../src/qtui/mainwin.cpp:1420
+#: ../src/qtui/mainwin.cpp:1405
 msgctxt "MainWin|"
 msgid "Core Connection Error"
 msgstr "Помилка з’єднання з ядром"
 
-#: ../src/qtui/mainwin.cpp:1450 ../src/qtui/mainwin.cpp:1451
+#: ../src/qtui/mainwin.cpp:1435 ../src/qtui/mainwin.cpp:1436
 msgctxt "MainWin|"
 msgid "No network selected"
 msgstr ""
 
-#: ../src/qtui/mainwin.cpp:1453
+#: ../src/qtui/mainwin.cpp:1438
 msgctxt "MainWin|"
 msgid "Select a network before trying to view the channel list."
 msgstr ""
@@ -6835,12 +6697,12 @@ msgctxt "MsgProcessorStatusWidget|"
 msgid "Receiving Backlog"
 msgstr "Отримання журналу"
 
-#: ../src/uisupport/multilineedit.cpp:103
+#: ../src/uisupport/multilineedit.cpp:104
 msgctxt "MultiLineEdit|"
 msgid "Auto Spell Check"
 msgstr ""
 
-#: ../src/uisupport/multilineedit.cpp:732
+#: ../src/uisupport/multilineedit.cpp:733
 #, qt-format
 msgctxt "MultiLineEdit|"
 msgid "Do you really want to paste %n line(s)?"
@@ -6850,7 +6712,7 @@ msgstr[1] "Справді бажаєте вставити %n рядки?"
 msgstr[2] "Справді бажаєте вставити %n рядків?"
 msgstr[3] "Справді бажаєте вставити %n рядків?"
 
-#: ../src/uisupport/multilineedit.cpp:741
+#: ../src/uisupport/multilineedit.cpp:742
 msgctxt "MultiLineEdit|"
 msgid "Paste Protection"
 msgstr "Захист від вставки"
@@ -7721,37 +7583,37 @@ msgid ""
 "you entered your old password correctly!"
 msgstr "Під час спроби змінити ваш пароль ядро повідомило про помилку. Переконайтеся, що вами правильно введено старий пароль!"
 
-#: ../src/core/postgresqlstorage.cpp:62
+#: ../src/core/postgresqlstorage.cpp:63
 msgctxt "PostgreSqlStorage|"
 msgid "PostgreSQL driver plugin not available for Qt. Installed drivers:"
 msgstr ""
 
-#: ../src/core/postgresqlstorage.cpp:82
+#: ../src/core/postgresqlstorage.cpp:83
 msgctxt "PostgreSqlStorage|"
 msgid "PostgreSQL Turbo Bomber HD!"
 msgstr "PostgreSQL Turbo Bomber HD!"
 
-#: ../src/core/postgresqlstorage.cpp:88
+#: ../src/core/postgresqlstorage.cpp:89
 msgctxt "PostgreSqlStorage|"
 msgid "Username"
 msgstr ""
 
-#: ../src/core/postgresqlstorage.cpp:88
+#: ../src/core/postgresqlstorage.cpp:89
 msgctxt "PostgreSqlStorage|"
 msgid "Password"
 msgstr ""
 
-#: ../src/core/postgresqlstorage.cpp:88
+#: ../src/core/postgresqlstorage.cpp:89
 msgctxt "PostgreSqlStorage|"
 msgid "Hostname"
 msgstr ""
 
-#: ../src/core/postgresqlstorage.cpp:89
+#: ../src/core/postgresqlstorage.cpp:90
 msgctxt "PostgreSqlStorage|"
 msgid "Port"
 msgstr ""
 
-#: ../src/core/postgresqlstorage.cpp:89
+#: ../src/core/postgresqlstorage.cpp:90
 msgctxt "PostgreSqlStorage|"
 msgid "Database"
 msgstr ""
@@ -7789,140 +7651,140 @@ msgid ""
 "wizard any time and use the settings dialog for more detailed changes."
 msgstr "Цей майстер допоможе вам налаштувати ваш типовий профіль та ваше з’єднання з мережею IRC.<br>Тут можна налаштувати лише основні параметри. Ви можете перервати роботу цього майстра на будь-якому кроці і скористатися діалоговим вікном параметрів програми для точнішого налаштування."
 
-#: ../src/uisupport/qssparser.cpp:167 ../src/uisupport/qssparser.cpp:222
-#: ../src/uisupport/qssparser.cpp:382
+#: ../src/uisupport/qssparser.cpp:164 ../src/uisupport/qssparser.cpp:219
+#: ../src/uisupport/qssparser.cpp:379
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid block declaration: %1"
 msgstr "Некоректне оголошення блоку: %1"
 
-#: ../src/uisupport/qssparser.cpp:186
+#: ../src/uisupport/qssparser.cpp:183
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid palette role assignment: %1"
 msgstr "Некоректне призначення ролі палітри: %1"
 
-#: ../src/uisupport/qssparser.cpp:205
+#: ../src/uisupport/qssparser.cpp:202
 #, qt-format
 msgctxt "QssParser|"
 msgid "Unknown palette role name: %1"
 msgstr "Невідома назва ролі палітри: %1"
 
-#: ../src/uisupport/qssparser.cpp:249
+#: ../src/uisupport/qssparser.cpp:246
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid subelement name in %1"
 msgstr "Некоректна назва піделемента у %1"
 
-#: ../src/uisupport/qssparser.cpp:293
+#: ../src/uisupport/qssparser.cpp:290
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid message type in %1"
 msgstr "Некоректний тип повідомлення у %1"
 
-#: ../src/uisupport/qssparser.cpp:303
+#: ../src/uisupport/qssparser.cpp:300
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid condition %1"
 msgstr "Некоректна умова %1"
 
-#: ../src/uisupport/qssparser.cpp:316
+#: ../src/uisupport/qssparser.cpp:313
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid message label: %1"
 msgstr "Некоректна мітка повідомлення: %1"
 
-#: ../src/uisupport/qssparser.cpp:327
+#: ../src/uisupport/qssparser.cpp:324
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid senderhash specification: %1"
 msgstr "Некоректне визначення хешу відправника: %1"
 
-#: ../src/uisupport/qssparser.cpp:331
+#: ../src/uisupport/qssparser.cpp:328
 msgctxt "QssParser|"
 msgid "Senderhash can be at most \"0x0f\"!"
 msgstr "Хеш відправника не може перевищувати \"0x0f\"!"
 
-#: ../src/uisupport/qssparser.cpp:347
+#: ../src/uisupport/qssparser.cpp:344
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid format name: %1"
 msgstr "Некоректна назва формату: %1"
 
-#: ../src/uisupport/qssparser.cpp:355
+#: ../src/uisupport/qssparser.cpp:352
 #, qt-format
 msgctxt "QssParser|"
 msgid "Illegal IRC color specification (must be between 00 and 0f): %1"
 msgstr "Помилкове визначення кольору IRC (має бути значення від 00 до 0f): %1"
 
-#: ../src/uisupport/qssparser.cpp:364
+#: ../src/uisupport/qssparser.cpp:361
 #, qt-format
 msgctxt "QssParser|"
 msgid "Unhandled condition: %1"
 msgstr "Непридатна до обробки умова: %1"
 
-#: ../src/uisupport/qssparser.cpp:398
+#: ../src/uisupport/qssparser.cpp:395
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid proplist %1"
 msgstr "Некоректний список властивостей %1"
 
-#: ../src/uisupport/qssparser.cpp:417
+#: ../src/uisupport/qssparser.cpp:414
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid chatlist item type %1"
 msgstr "Некоректний тип елемента списку балачки %1"
 
-#: ../src/uisupport/qssparser.cpp:433
+#: ../src/uisupport/qssparser.cpp:430
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid chatlist state %1"
 msgstr "Некоректний стан списку балачки %1"
 
-#: ../src/uisupport/qssparser.cpp:462
+#: ../src/uisupport/qssparser.cpp:459
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid property declaration: %1"
 msgstr "Некоректне оголошення властивості: %1"
 
-#: ../src/uisupport/qssparser.cpp:500
+#: ../src/uisupport/qssparser.cpp:497
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid font property: %1"
 msgstr "Некоректна властивість шрифта: %1"
 
-#: ../src/uisupport/qssparser.cpp:506
+#: ../src/uisupport/qssparser.cpp:503
 #, qt-format
 msgctxt "QssParser|"
 msgid "Unknown ChatLine property: %1"
 msgstr "Невідома властивість ChatLine: %1"
 
-#: ../src/uisupport/qssparser.cpp:525
+#: ../src/uisupport/qssparser.cpp:522
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid boolean value: %1"
 msgstr ""
 
-#: ../src/uisupport/qssparser.cpp:562
+#: ../src/uisupport/qssparser.cpp:559
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid palette color role specification: %1"
 msgstr "Некоректне визначення ролі кольору палітри: %1"
 
-#: ../src/uisupport/qssparser.cpp:569
+#: ../src/uisupport/qssparser.cpp:566
 #, qt-format
 msgctxt "QssParser|"
 msgid "Unknown palette color role: %1"
 msgstr "Невідома роль кольору у палітрі: %1"
 
-#: ../src/uisupport/qssparser.cpp:577 ../src/uisupport/qssparser.cpp:601
+#: ../src/uisupport/qssparser.cpp:575 ../src/uisupport/qssparser.cpp:600
 #: ../src/uisupport/qssparser.cpp:624
 #, qt-format
 msgctxt "QssParser|"
 msgid "Invalid gradient declaration: %1"
 msgstr "Некоректне визначення градієнта: %1"
 
-#: ../src/uisupport/qssparser.cpp:586 ../src/uisupport/qssparser.cpp:609
+#: ../src/uisupport/qssparser.cpp:584 ../src/uisupport/qssparser.cpp:608
 #: ../src/uisupport/qssparser.cpp:634
 #, qt-format
 msgctxt "QssParser|"
@@ -7953,7 +7815,7 @@ msgctxt "QssParser|"
 msgid "Invalid font size specification: %1"
 msgstr "Некоректне визначення розмірів шрифту: %1"
 
-#: ../src/qtui/qtmultimedianotificationbackend.cpp:161
+#: ../src/qtui/qtmultimedianotificationbackend.cpp:163
 msgctxt "QtMultimediaNotificationBackend::ConfigWidget|"
 msgid "Select Audio File"
 msgstr "Вибір звукового файла"
@@ -8302,27 +8164,27 @@ msgctxt "Quassel|"
 msgid "Quassel IRC is a modern, distributed IRC client."
 msgstr "Quassel IRC — це сучасний, розподілений клієнт IRC"
 
-#: ../src/common/util.cpp:182
+#: ../src/common/util.cpp:181
 msgctxt "Quassel::secondsToString()|"
 msgid "year"
 msgstr "рік"
 
-#: ../src/common/util.cpp:184
+#: ../src/common/util.cpp:183
 msgctxt "Quassel::secondsToString()|"
 msgid "day"
 msgstr "день"
 
-#: ../src/common/util.cpp:185
+#: ../src/common/util.cpp:184
 msgctxt "Quassel::secondsToString()|"
 msgid "h"
 msgstr "г"
 
-#: ../src/common/util.cpp:186
+#: ../src/common/util.cpp:185
 msgctxt "Quassel::secondsToString()|"
 msgid "min"
 msgstr "хв"
 
-#: ../src/common/util.cpp:187
+#: ../src/common/util.cpp:186
 msgctxt "Quassel::secondsToString()|"
 msgid "sec"
 msgstr "с"
