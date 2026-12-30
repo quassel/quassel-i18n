@@ -491,15 +491,6 @@ msgctxt "AboutDlg|"
 msgid "About Quassel"
 msgstr "Informazioni su Quassel"
 
-#: ../src/qtui/aboutdlg.ui:59
-msgctxt "AboutDlg|"
-msgid ""
-"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
-"p, li { white-space: pre-wrap; }\n"
-"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:15pt; font-weight:600; font-style:normal;\">\n"
-"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Quassel IRC</p></body></html>"
-msgstr "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'DejaVu Sans'; font-size:15pt; font-weight:600; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Quassel IRC</p></body></html>"
-
 #: ../src/qtui/aboutdlg.ui:112
 msgctxt "AboutDlg|"
 msgid "&About"
@@ -1387,17 +1378,6 @@ msgctxt "ChannelListDlg|"
 msgid "Errors Occurred:"
 msgstr "Errori riscontrati:"
 
-#: ../src/qtui/channellistdlg.ui:132
-msgctxt "ChannelListDlg|"
-msgid ""
-"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
-"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
-"p, li { white-space: pre-wrap; }\n"
-"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-weight:400; font-style:normal;\">\n"
-"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Lucida Grande'; font-size:13pt;\">SUPER EVIL CATASTROPHIC ERROR!!11</span></p>\n"
-"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:13pt;\"></p></body></html>"
-msgstr "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Lucida Grande'; font-size:13pt;\">SUPER INFERNALE ERRORE CATASTROFICO!!11</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:13pt;\"></p></body></html>"
-
 #: ../src/qtui/settingspages/chatmonitorsettingspage.ui:14
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Form"
@@ -1411,85 +1391,81 @@ msgstr "Modalità operativa:"
 #: ../src/qtui/settingspages/chatmonitorsettingspage.ui:29
 msgctxt "ChatMonitorSettingsPage|"
 msgid ""
-"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
-"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
-"p, li { white-space: pre-wrap; }\n"
-"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:9pt; font-weight:400; font-style:normal;\">\n"
-"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-weight:600;\">Operation modes:</span></p>\n"
-"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-weight:600;\"><span style=\" font-weight:400; text-decoration: underline;\">Opt-In:</span> <span style=\" font-weight:400;\">Only buffers on the right side are shown in chatmonitor</span></p>\n"
-"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" text-decoration: underline;\">Opt-Out:</span> Buffers on the right side will be ignored in chatmonitor</p></body></html>"
-msgstr "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'DejaVu Sans'; font-size:9pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-weight:600;\">Modalità operative:</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-weight:600;\"><span style=\" font-weight:400; text-decoration: underline;\">Includi:</span> <span style=\" font-weight:400;\">solo il contenuto delle finestre sul lato destro verrà mostrato nel monitoraggio chat</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" text-decoration: underline;\">Escludi:</span> il contenuto delle finestre sul lato destro verrà ignorato nel monitoraggio chat</p></body></html>"
+"<p><b>Operation modes:</b></p>\n"
+"<p><u>Opt-In:</u> Only buffers on the right side are shown in chatmonitor</p>\n"
+"<p><u>Opt-Out:</u> Buffers on the right side will be ignored in chatmonitor</p>"
+msgstr ""
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:61
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:57
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Available:"
 msgstr "Disponibile:"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:88
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:84
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Move selected buffers to the left"
 msgstr "Sposta le finestre selezionate a sinistra"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:102
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:98
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Move selected buffers to the right"
 msgstr "Sposta le finestre selezionate a destra"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:133
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:129
 #: ../src/qtui/settingspages/chatmonitorsettingspage.cpp:282
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Show:"
 msgstr "Mostra:"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:147
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:143
 msgctxt "ChatMonitorSettingsPage|"
 msgid ""
 "Show highlights in chatmonitor even if the originating buffer is ignored"
 msgstr "Mostra le menzioni nel monitoraggio chat anche se questi sono originariamente ignorati"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:150
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:146
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Always show highlighted messages"
 msgstr "Mostra sempre i messaggi in cui c'è una menzione"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:157
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:153
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Show own messages"
 msgstr "Mostra i miei messaggi"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:182
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:178
 msgctxt "ChatMonitorSettingsPage|"
 msgid ""
 "Show own messages in chatmonitor even if the originating buffer is ignored"
 msgstr "Mostra i miei messaggi nel monitoraggio chat anche se questi sono originariamente ignorati"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:185
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:181
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Include ignored buffers"
 msgstr "Includi messaggi ignorati"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:196
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:192
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Display messages from backlog on reconnect"
 msgstr "Mostra messaggi dal registro storico alla riconnessione"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:199
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:195
 #: ../src/qtui/settingspages/chatmonitorsettingspage.cpp:298
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Show messages from backlog"
 msgstr "Mostra messaggi dal registro storico"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:212
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:208
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Details..."
 msgstr "Dettagli..."
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:239
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:235
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Include read messages from backlog on reconnect"
 msgstr "Includi messaggi letti dal registro storico alla riconnessione"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:242
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:238
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Include read messages"
 msgstr "Includi messaggi letti"

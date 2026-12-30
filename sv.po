@@ -289,7 +289,7 @@ msgstr "Pythonförbättringar"
 #: ../src/uisupport/aboutdata.cpp:288
 msgctxt "AboutData|"
 msgid "Proxy improvements"
-msgstr ""
+msgstr "Förbättringar av proxy"
 
 #: ../src/uisupport/aboutdata.cpp:289
 msgctxt "AboutData|"
@@ -357,7 +357,7 @@ msgstr "Dokumentationskorrigeringar"
 #: ../src/uisupport/aboutdata.cpp:305
 msgctxt "AboutData|"
 msgid "IRC network list updates"
-msgstr ""
+msgstr "Uppdaterade IRC-nätverkslistor"
 
 #: ../src/uisupport/aboutdata.cpp:307
 msgctxt "AboutData|"
@@ -377,12 +377,12 @@ msgstr "Många rättningar och förbättringar; Ubuntu-PPA:er"
 #: ../src/uisupport/aboutdata.cpp:314
 msgctxt "AboutData|"
 msgid "SQL improvements"
-msgstr ""
+msgstr "SQL-förbättringar"
 
 #: ../src/uisupport/aboutdata.cpp:315
 msgctxt "AboutData|"
 msgid "Wayland fixes"
-msgstr ""
+msgstr "Wayland-korrigeringar"
 
 #: ../src/uisupport/aboutdata.cpp:316
 msgctxt "AboutData|"
@@ -453,7 +453,7 @@ msgstr "Aliasförbättringar"
 #: ../src/uisupport/aboutdata.cpp:342
 msgctxt "AboutData|"
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentation"
 
 #: ../src/uisupport/aboutdata.cpp:343
 msgctxt "AboutData|"
@@ -484,21 +484,12 @@ msgstr "Förbättringar av nätverksidentifieringen"
 #, qt-format
 msgctxt "AboutData|"
 msgid "%1 translation"
-msgstr ""
+msgstr "Översättning för %1"
 
 #: ../src/qtui/aboutdlg.ui:17
 msgctxt "AboutDlg|"
 msgid "About Quassel"
 msgstr "Om Quassel"
-
-#: ../src/qtui/aboutdlg.ui:59
-msgctxt "AboutDlg|"
-msgid ""
-"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
-"p, li { white-space: pre-wrap; }\n"
-"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:15pt; font-weight:600; font-style:normal;\">\n"
-"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Quassel IRC</p></body></html>"
-msgstr "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'DejaVu Sans'; font-size:15pt; font-weight:600; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Quassel IRC</p></body></html>"
 
 #: ../src/qtui/aboutdlg.ui:112
 msgctxt "AboutDlg|"
@@ -518,7 +509,7 @@ msgstr "&Bidragsgivare"
 #: ../src/qtui/aboutdlg.ui:172
 msgctxt "AboutDlg|"
 msgid "Trans&lators"
-msgstr ""
+msgstr "Översä&ttare"
 
 #: ../src/qtui/aboutdlg.ui:192
 msgctxt "AboutDlg|"
@@ -557,7 +548,7 @@ msgid ""
 "icons/blob/master/COPYING\">LGPLv3</a>.<br><br>Please use <a "
 "href=\"https://bugs.quassel-irc.org\">https://bugs.quassel-irc.org</a> to "
 "report bugs."
-msgstr ""
+msgstr "<b>En modern, distribuerad IRC-klient</b><br><br>&copy;%1 av Quassel-projektet<br><a href=\"https://quassel-irc.org\">https://quassel-irc.org</a><br><a href=\"irc://irc.libera.chat/quassel\">#quassel</a> på <a href=\"https://libera.chat\">Libera Chat</a><br><br>Quassel IRC är dubbelt licensierat under <a href=\"https://www.gnu.org/licenses/gpl-2.0.txt\">GPLv2</a> och <a href=\"https://www.gnu.org/licenses/gpl-3.0.txt\">GPLv3</a>.<br><a href=\"https://api.kde.org/frameworks/breeze-icons/html\">Breeze-ikontemat</a> &copy; Uri Herrera med flera, licensierat under <a href=\"https://github.com/KDE/breeze-icons/blob/21ffd9b/COPYING-ICONS\">LGPLv3</a>.<br><a href=\"https://api.kde.org/frameworks/oxygen-icons5/html\">Oxygen-ikontemat</a> &copy; Nuno Pinheiro med flera, licensierat under <a href=\"https://github.com/KDE/oxygen-icons/blob/master/COPYING\">LGPLv3</a>.<br><br>Rapportera fel på <a href=\"https://bugs.quassel-irc.org\">https://bugs.quassel-irc.org</a>."
 
 #: ../src/qtui/aboutdlg.cpp:88
 msgctxt "AboutDlg|"
@@ -583,21 +574,21 @@ msgctxt "AboutDlg|"
 msgid ""
 "Quassel IRC is translated by volunteers on <a "
 "href=\"https://app.transifex.com/quassel/quassel/\">Transifex</a>."
-msgstr ""
+msgstr "Quassel IRC översätts av frivilliga på <a href=\"https://app.transifex.com/quassel/quassel/\">Transifex</a>."
 
 #: ../src/qtui/aboutdlg.cpp:123
 msgctxt "AboutDlg|"
 msgid ""
 "Quassel IRC has been translated by the following contributors (grouped by "
 "language):"
-msgstr ""
+msgstr "Quassel IRC har översatts av följande bidragsgivare (grupperade efter språk):"
 
 #: ../src/qtui/aboutdlg.cpp:128
 msgctxt "AboutDlg|"
 msgid ""
 "Want to help translate Quassel IRC into your language? Join us on <a "
 "href=\"https://app.transifex.com/quassel/quassel/\">Transifex</a>!"
-msgstr ""
+msgstr "Vill du hjälpa till att översätta Quassel IRC till ditt språk? Gå med på <a href=\"https://app.transifex.com/quassel/quassel/\">Transifex</a>!"
 
 #: ../src/qtui/aboutdlg.cpp:135
 msgctxt "AboutDlg|"
@@ -1387,17 +1378,6 @@ msgctxt "ChannelListDlg|"
 msgid "Errors Occurred:"
 msgstr "Fel har inträffat:"
 
-#: ../src/qtui/channellistdlg.ui:132
-msgctxt "ChannelListDlg|"
-msgid ""
-"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
-"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
-"p, li { white-space: pre-wrap; }\n"
-"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-weight:400; font-style:normal;\">\n"
-"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Lucida Grande'; font-size:13pt;\">SUPER EVIL CATASTROPHIC ERROR!!11</span></p>\n"
-"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:13pt;\"></p></body></html>"
-msgstr "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Lucida Grande'; font-size:13pt;\">SUPER KATASTROF FEL ARGHH!!11</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:13pt;\"></p></body></html>"
-
 #: ../src/qtui/settingspages/chatmonitorsettingspage.ui:14
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Form"
@@ -1411,85 +1391,81 @@ msgstr "Driftläge:"
 #: ../src/qtui/settingspages/chatmonitorsettingspage.ui:29
 msgctxt "ChatMonitorSettingsPage|"
 msgid ""
-"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
-"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
-"p, li { white-space: pre-wrap; }\n"
-"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:9pt; font-weight:400; font-style:normal;\">\n"
-"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-weight:600;\">Operation modes:</span></p>\n"
-"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-weight:600;\"><span style=\" font-weight:400; text-decoration: underline;\">Opt-In:</span> <span style=\" font-weight:400;\">Only buffers on the right side are shown in chatmonitor</span></p>\n"
-"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" text-decoration: underline;\">Opt-Out:</span> Buffers on the right side will be ignored in chatmonitor</p></body></html>"
-msgstr "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'DejaVu Sans'; font-size:9pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-weight:600;\">Funktionslägen:</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-weight:600;\"><span style=\" font-weight:400; text-decoration: underline;\">Opt-In:</span> <span style=\" font-weight:400;\">Endast buffertar på höger sida visas i chattmonitorn</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" text-decoration: underline;\">Opt-Out:</span> Buffertar på höger sida ignoreras i chattmonitorn</p></body></html>"
+"<p><b>Operation modes:</b></p>\n"
+"<p><u>Opt-In:</u> Only buffers on the right side are shown in chatmonitor</p>\n"
+"<p><u>Opt-Out:</u> Buffers on the right side will be ignored in chatmonitor</p>"
+msgstr ""
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:61
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:57
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Available:"
 msgstr "Tillgängliga:"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:88
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:84
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Move selected buffers to the left"
 msgstr "Flytta valda buffertar till vänster"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:102
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:98
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Move selected buffers to the right"
 msgstr "Flytta valda buffertar till höger"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:133
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:129
 #: ../src/qtui/settingspages/chatmonitorsettingspage.cpp:282
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Show:"
 msgstr "Visa:"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:147
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:143
 msgctxt "ChatMonitorSettingsPage|"
 msgid ""
 "Show highlights in chatmonitor even if the originating buffer is ignored"
 msgstr "Visa markeringar i chattövervakaren även om ursprungsbufferten ignoreras"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:150
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:146
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Always show highlighted messages"
 msgstr "Visa alltid markerade meddelanden"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:157
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:153
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Show own messages"
 msgstr "Visa egna meddelanden"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:182
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:178
 msgctxt "ChatMonitorSettingsPage|"
 msgid ""
 "Show own messages in chatmonitor even if the originating buffer is ignored"
 msgstr "Visa egna meddelanden i chattövervakaren även om ursprungsbufferten ignoreras"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:185
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:181
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Include ignored buffers"
 msgstr "Inkludera ignorerade buffertar"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:196
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:192
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Display messages from backlog on reconnect"
 msgstr "Visa meddelanden från historiken vid återanslutning"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:199
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:195
 #: ../src/qtui/settingspages/chatmonitorsettingspage.cpp:298
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Show messages from backlog"
 msgstr "Visa meddelanden från historiken"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:212
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:208
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Details..."
 msgstr "Detaljer..."
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:239
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:235
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Include read messages from backlog on reconnect"
 msgstr "Inkludera lästa meddelanden från historiken vid återanslutning"
 
-#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:242
+#: ../src/qtui/settingspages/chatmonitorsettingspage.ui:238
 msgctxt "ChatMonitorSettingsPage|"
 msgid "Include read messages"
 msgstr "Inkludera lästa meddelanden"
@@ -3144,7 +3120,7 @@ msgstr "Identifiering av nätverksstatus"
 #: ../src/qtui/settingspages/coreconnectionsettingspage.ui:26
 msgctxt "CoreConnectionSettingsPage|"
 msgid "Rely on Qt's network information backend to detect if we're online"
-msgstr ""
+msgstr "Använd Qt:s bakände för nätverksinformation för att avgöra om vi är anslutna"
 
 #: ../src/qtui/settingspages/coreconnectionsettingspage.ui:29
 msgctxt "CoreConnectionSettingsPage|"
@@ -3752,18 +3728,18 @@ msgstr "Kan inte tolka DH1080_INIT. Nyckelutbytet misslyckades."
 #, qt-format
 msgctxt "CoreSessionEventProcessor|"
 msgid "Your key (Cipher Mode %1) is set and messages will be encrypted."
-msgstr ""
+msgstr "Din nyckel (chifferläge %1) är inställd och meddelanden kommer att krypteras."
 
 #: ../src/core/coresessioneventprocessor.cpp:866
 msgctxt "CoreSessionEventProcessor|"
 msgid ""
 "We requested CBC mode but peer did not acknowledge CBC, using ECB mode."
-msgstr ""
+msgstr "Vi begärde CBC-läge men motparten bekräftade inte CBC. ECB-läge används."
 
 #: ../src/core/coresessioneventprocessor.cpp:875
 msgctxt "CoreSessionEventProcessor|"
 msgid "We requested ECB mode but peer overrides to CBC, using CBC mode."
-msgstr ""
+msgstr "Vi begärde ECB-läge men motparten ändrade det till CBC. CBC-läge används."
 
 #: ../src/core/coresessioneventprocessor.cpp:892
 msgctxt "CoreSessionEventProcessor|"
@@ -3928,7 +3904,7 @@ msgctxt "CoreUserInputHandler|"
 msgid ""
 "[usage] /keyx [-cbc] [<nick>] Initiates a DH1080 key exchange with the "
 "target."
-msgstr ""
+msgstr "[användning] /keyx [-cbc] [<nick>] Initierar ett DH1080-nyckelutbyte med målet."
 
 #: ../src/core/coreuserinputhandler.cpp:456
 msgctxt "CoreUserInputHandler|"
@@ -3994,7 +3970,7 @@ msgstr "[användning] /showkey <smeknamn|kanal> visar krypteringsnyckeln för sm
 #, qt-format
 msgctxt "CoreUserInputHandler|"
 msgid "The key for %1 is (Cipher Mode %2) %3"
-msgstr ""
+msgstr "Nyckeln för %1 är (chifferläge %2) %3"
 
 #: ../src/qtui/settingspages/createidentitydlg.ui:17
 msgctxt "CreateIdentityDlg|"
@@ -4420,7 +4396,7 @@ msgstr "Smeknamnet/kanalen är tillfälligt otillgänglig: %1"
 #, qt-format
 msgctxt "EventStringifier|"
 msgid "[Help] %1"
-msgstr ""
+msgstr "[Hjälp] %1"
 
 #: ../src/core/eventstringifier.cpp:832
 #, qt-format
@@ -7920,7 +7896,7 @@ msgstr "konto"
 #: ../src/common/quassel.cpp:324
 msgctxt "Quassel|"
 msgid "Force implicit TLS connection when connecting to the core"
-msgstr ""
+msgstr "Tvinga fram implicit TLS-anslutning vid anslutning till kärnan"
 
 #: ../src/common/quassel.cpp:331
 msgctxt "Quassel|"
@@ -8062,12 +8038,12 @@ msgstr "Ange sökvägen till SSL-nyckeln."
 #: ../src/common/quassel.cpp:354
 msgctxt "Quassel|"
 msgid "Require TLS for remote (non-loopback) client connections."
-msgstr ""
+msgstr "Kräv TLS för fjärranslutningar från klienter (ej loopback)."
 
 #: ../src/common/quassel.cpp:355
 msgctxt "Quassel|"
 msgid "Specify the path to the TLS certificate."
-msgstr ""
+msgstr "Ange sökvägen till TLS-certifikatet."
 
 #: ../src/common/quassel.cpp:357
 msgctxt "Quassel|"
@@ -8819,7 +8795,7 @@ msgctxt "SslServer|"
 msgid ""
 "--require-ssl/--require-tls is set, but no SSL/TLS certificate is available. Exiting.\n"
 "Please see https://quassel-irc.org/faq/cert to learn how to enable SSL/TLS support."
-msgstr ""
+msgstr "--require-ssl/--require-tls är inställt, men inget SSL/TLS-certifikat är tillgängligt. Avslutar.\nSe https://quassel-irc.org/faq/cert för information om hur du aktiverar SSL/TLS-stöd."
 
 #: ../src/client/networkmodel.h:170
 msgctxt "StatusBufferItem|"
