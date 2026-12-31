@@ -47,7 +47,7 @@ msgstr "Tidigare huvudutvecklare"
 #: ../src/uisupport/aboutdata.cpp:227
 msgctxt "AboutData|"
 msgid "Master of Translation, many fixes and enhancements, Travis support"
-msgstr "Ansvarig för översättningar, många rättningar och förbättringar, stöd för Travis"
+msgstr "Översättningsansvarig, många rättningar och förbättringar, stöd för Travis"
 
 #: ../src/uisupport/aboutdata.cpp:228
 msgctxt "AboutData|"
@@ -116,7 +116,7 @@ msgstr "Förbättringar av gränssnittet"
 #: ../src/uisupport/aboutdata.cpp:242
 msgctxt "AboutData|"
 msgid "Tray icon fix"
-msgstr "Rättning av ikonen i systembrickan"
+msgstr "Rättning av ikonen i systemfältet"
 
 #: ../src/uisupport/aboutdata.cpp:243
 msgctxt "AboutData|"
@@ -183,7 +183,7 @@ msgstr "Olika korrigeringar och förbättringar"
 #: ../src/uisupport/aboutdata.cpp:260
 msgctxt "AboutData|"
 msgid "Settings fixes"
-msgstr "Inställningskorrigeringar"
+msgstr "Rättningar av inställningarna"
 
 #: ../src/uisupport/aboutdata.cpp:262 ../src/uisupport/aboutdata.cpp:317
 msgctxt "AboutData|"
@@ -249,12 +249,12 @@ msgstr "Förbättringar av IRC-tolkaren"
 #: ../src/uisupport/aboutdata.cpp:278
 msgctxt "AboutData|"
 msgid "Windows build support and Appveyor maintenance, snorenotify backend"
-msgstr "Stöd för Windows-byggen och underhåll av AppVeyor, Snore-aviseringssystemet"
+msgstr "Stöd för byggen i Windows och underhåll av AppVeyor, bakände för SnoreNotify"
 
 #: ../src/uisupport/aboutdata.cpp:279
 msgctxt "AboutData|"
 msgid "Initial Qt5 support"
-msgstr "Ursprungligt stöd för Qt5"
+msgstr "Inledande stöd för Qt 5"
 
 #: ../src/uisupport/aboutdata.cpp:280
 msgctxt "AboutData|"
@@ -397,7 +397,7 @@ msgstr "Ursprunglig design och huvudfönstrets layout"
 #: ../src/uisupport/aboutdata.cpp:320
 msgctxt "AboutData|"
 msgid "Linewrap for input line"
-msgstr "Radbrytning för inmatningsraden"
+msgstr "Radbrytning på inmatningsraden"
 
 #: ../src/uisupport/aboutdata.cpp:321
 msgctxt "AboutData|"
@@ -428,17 +428,17 @@ msgstr "Stöd för Windows-byggen, automatiserade byggen för OS X i Travis och 
 #: ../src/uisupport/aboutdata.cpp:331
 msgctxt "AboutData|"
 msgid "Emacs keybindings"
-msgstr "Emacs-tangentbindningar"
+msgstr "Emacs-tangentgenvägar"
 
 #: ../src/uisupport/aboutdata.cpp:334
 msgctxt "AboutData|"
 msgid "Highlight configuration improvements"
-msgstr "Förbättringar av inställningarna för markering"
+msgstr "Förbättrade inställningar för textmarkering"
 
 #: ../src/uisupport/aboutdata.cpp:335
 msgctxt "AboutData|"
 msgid "Debian/Kubuntu packager, (packaging/build system) bughunter"
-msgstr "Debian/Kubuntu-paketerare, buggjägare för paketering/byggsystem"
+msgstr "Debian/Kubuntu-paketerare, felletare för paketerings- och byggsystemet"
 
 #: ../src/uisupport/aboutdata.cpp:337
 msgctxt "AboutData|"
@@ -458,7 +458,7 @@ msgstr "Dokumentation"
 #: ../src/uisupport/aboutdata.cpp:343
 msgctxt "AboutData|"
 msgid "Former Windows builder"
-msgstr "Tidigare Windows-byggare"
+msgstr "Tidigare ansvarig för Windows-byggen"
 
 #: ../src/uisupport/aboutdata.cpp:344
 msgctxt "AboutData|"
@@ -1394,7 +1394,7 @@ msgid ""
 "<p><b>Operation modes:</b></p>\n"
 "<p><u>Opt-In:</u> Only buffers on the right side are shown in chatmonitor</p>\n"
 "<p><u>Opt-Out:</u> Buffers on the right side will be ignored in chatmonitor</p>"
-msgstr ""
+msgstr "<p><b>Driftlägen:</b></p>\n<p><u>Opt-In:</u> Endast buffertar på höger sida visas i chattövervakaren</p>\n<p><u>Opt-Out:</u> Buffertar på höger sida ignoreras i chattövervakaren</p>"
 
 #: ../src/qtui/settingspages/chatmonitorsettingspage.ui:57
 msgctxt "ChatMonitorSettingsPage|"
@@ -3120,7 +3120,7 @@ msgstr "Identifiering av nätverksstatus"
 #: ../src/qtui/settingspages/coreconnectionsettingspage.ui:26
 msgctxt "CoreConnectionSettingsPage|"
 msgid "Rely on Qt's network information backend to detect if we're online"
-msgstr "Använd Qt:s bakände för nätverksinformation för att avgöra om vi är anslutna"
+msgstr "Använd Qt:s bakgrundsmodul för nätverksinformation för att avgöra om vi är anslutna"
 
 #: ../src/qtui/settingspages/coreconnectionsettingspage.ui:29
 msgctxt "CoreConnectionSettingsPage|"
@@ -3728,7 +3728,7 @@ msgstr "Kan inte tolka DH1080_INIT. Nyckelutbytet misslyckades."
 #, qt-format
 msgctxt "CoreSessionEventProcessor|"
 msgid "Your key (Cipher Mode %1) is set and messages will be encrypted."
-msgstr "Din nyckel (chifferläge %1) är inställd och meddelanden kommer att krypteras."
+msgstr "Din nyckel (chifferläge %1) är inställd och meddelanden krypteras."
 
 #: ../src/core/coresessioneventprocessor.cpp:866
 msgctxt "CoreSessionEventProcessor|"
@@ -8038,7 +8038,7 @@ msgstr "Ange sökvägen till SSL-nyckeln."
 #: ../src/common/quassel.cpp:354
 msgctxt "Quassel|"
 msgid "Require TLS for remote (non-loopback) client connections."
-msgstr "Kräv TLS för fjärranslutningar från klienter (ej loopback)."
+msgstr "Kräv TLS för fjärranslutningar från klienter utanför den lokala återkopplingsadressen."
 
 #: ../src/common/quassel.cpp:355
 msgctxt "Quassel|"
