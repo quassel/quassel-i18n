@@ -3600,84 +3600,84 @@ msgctxt "CoreNetwork|"
 msgid "Requesting capability list..."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1218
+#: ../src/core/corenetwork.cpp:1222
 msgctxt "CoreNetwork|"
 msgid "SASL EXTERNAL authentication not supported"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1234
+#: ../src/core/corenetwork.cpp:1238
 msgctxt "CoreNetwork|"
 msgid "SASL PLAIN authentication not supported"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1346
+#: ../src/core/corenetwork.cpp:1350
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Could not negotiate some capabilities, retrying individually (%1)..."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1382
+#: ../src/core/corenetwork.cpp:1386
 msgctxt "CoreNetwork|"
 msgid "No capabilities available"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1388
+#: ../src/core/corenetwork.cpp:1392
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid ""
 "None of the capabilities provided by the server are supported (found: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1396
+#: ../src/core/corenetwork.cpp:1400
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid ""
 "No additional capabilities are supported (found: %1; currently enabled: %2)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1413 ../src/core/corenetwork.cpp:1436
+#: ../src/core/corenetwork.cpp:1417 ../src/core/corenetwork.cpp:1440
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Quassel is configured to ignore some capabilities (skipped: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1427
+#: ../src/core/corenetwork.cpp:1431
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Ready to negotiate (found: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1449
+#: ../src/core/corenetwork.cpp:1453
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Negotiating capabilities (requesting: %1)..."
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1469
+#: ../src/core/corenetwork.cpp:1473
 msgctxt "CoreNetwork|"
 msgid "SASL authentication currently not supported by server"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1477
+#: ../src/core/corenetwork.cpp:1481
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid "Capability negotiation finished (enabled: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1615
+#: ../src/core/corenetwork.cpp:1619
 msgctxt "CoreNetwork|"
 msgid ""
 "Encrypted connection couldn't be verified, disconnecting since verification "
 "is required"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1619 ../src/core/corenetwork.cpp:1638
+#: ../src/core/corenetwork.cpp:1623 ../src/core/corenetwork.cpp:1642
 #, qt-format
 msgctxt "CoreNetwork|"
 msgid " (Reason: %1)"
 msgstr ""
 
-#: ../src/core/corenetwork.cpp:1634
+#: ../src/core/corenetwork.cpp:1638
 msgctxt "CoreNetwork|"
 msgid ""
 "Encrypted connection couldn't be verified, continuing since verification is "
