@@ -3678,7 +3678,7 @@ msgctxt "CoreNetwork|"
 msgid ""
 "Encrypted connection couldn't be verified, continuing since verification is "
 "not required"
-msgstr "Den krypterade anslutningen kunde inte verifieras; fortsätter eftersom verifiering inte krävs"
+msgstr "Den krypterade anslutningen kunde inte verifieras. Anslutningen fortsätter eftersom verifiering inte krävs."
 
 #: ../src/core/coresession.cpp:282
 msgctxt "CoreSession|"
@@ -5310,7 +5310,7 @@ msgid ""
 "<i>!#quassel*; !#foobar</i>\n"
 "<br />\n"
 "would match anything except for <i>#foobar</i> or any channel starting with <i>#quassel</i></p>"
-msgstr "<p><b>Omfattningsregel:</b></p>\n<p>En omfattningsregel är en semikolonseparerad lista med antingen <i>nätverksnamn</i> eller <i>kanalnamn</i>.</p>\n<p><i>Exempel:</i><br /><i>#quassel; #foo</i></p>"
+msgstr "<p><b>Omfattningsregel:</b></p>\n<p>En omfattningsregel är en semikolonseparerad lista med antingen <i>nätverks</i>- eller <i>kanal</i> namn.</p>\n<p><i>Exempel:</i>\n<br />\n<i>#quassel*; #foobar; !#quasseldroid</i>\n<br />\nskulle matcha <i>#foobar</i> och alla kanaler som börjar med <i>#quassel</i> utom <i>#quasseldroid</i>\n<br />\n<p>If only inverted names are specified, it will match anything utom what's specified (implicit wildcard).</p>\n<p><i>Exempel:</i>\n<br />\n<i>!#quassel*; !#foobar</i>\n<br />\nwould match anything utom <i>#foobar</i> eller alla kanaler som börjar med <i>#quassel</i></p>"
 
 #: ../src/qtui/settingspages/ignorelisteditdlg.ui:221
 msgctxt "IgnoreListEditDlg|"
@@ -7839,297 +7839,297 @@ msgctxt "QtUiApplication|"
 msgid "Could not load or upgrade client settings!"
 msgstr "Kunde inte läsa in eller uppgradera klientinställningarna!"
 
-#: ../src/common/quassel.cpp:309
+#: ../src/common/quassel.cpp:311
 msgctxt "Quassel|"
 msgid "Specify the directory holding the client configuration."
 msgstr "Ange katalogen som innehåller klientkonfigurationen."
 
-#: ../src/common/quassel.cpp:309 ../src/common/quassel.cpp:314
-#: ../src/common/quassel.cpp:352 ../src/common/quassel.cpp:353
-#: ../src/common/quassel.cpp:355 ../src/common/quassel.cpp:356
+#: ../src/common/quassel.cpp:311 ../src/common/quassel.cpp:316
+#: ../src/common/quassel.cpp:354 ../src/common/quassel.cpp:355
+#: ../src/common/quassel.cpp:357 ../src/common/quassel.cpp:358
 msgctxt "Quassel|"
 msgid "path"
 msgstr "sökväg"
 
-#: ../src/common/quassel.cpp:313
+#: ../src/common/quassel.cpp:315
 msgctxt "Quassel|"
 msgid ""
 "Specify the directory holding configuration files, the SQlite database and "
 "the SSL certificate."
 msgstr "Ange katalogen som innehåller konfigurationsfilerna, SQLite-databasen och SSL-certifikatet."
 
-#: ../src/common/quassel.cpp:320
+#: ../src/common/quassel.cpp:322
 msgctxt "Quassel|"
 msgid "Override the system icon theme ('breeze' is recommended)."
 msgstr "Åsidosätt systemets ikontema (\"breeze\" rekommenderas)."
 
-#: ../src/common/quassel.cpp:320
+#: ../src/common/quassel.cpp:322
 msgctxt "Quassel|"
 msgid "theme"
 msgstr "tema"
 
-#: ../src/common/quassel.cpp:321
+#: ../src/common/quassel.cpp:323
 msgctxt "Quassel|"
 msgid "Load a custom application stylesheet."
 msgstr "Läs in en anpassad programstilmall."
 
-#: ../src/common/quassel.cpp:321
+#: ../src/common/quassel.cpp:323
 msgctxt "Quassel|"
 msgid "file.qss"
 msgstr "file.qss"
 
-#: ../src/common/quassel.cpp:322
+#: ../src/common/quassel.cpp:324
 msgctxt "Quassel|"
 msgid "Start the client minimized to the system tray."
 msgstr "Starta klienten minimerad i systembrickan."
 
-#: ../src/common/quassel.cpp:323
+#: ../src/common/quassel.cpp:325
 msgctxt "Quassel|"
 msgid "Account id to connect to on startup."
 msgstr "Kontots id att ansluta till vid start."
 
-#: ../src/common/quassel.cpp:323
+#: ../src/common/quassel.cpp:325
 msgctxt "Quassel|"
 msgid "account"
 msgstr "konto"
 
-#: ../src/common/quassel.cpp:324
+#: ../src/common/quassel.cpp:326
 msgctxt "Quassel|"
 msgid "Force implicit TLS connection when connecting to the core"
 msgstr "Tvinga fram implicit TLS-anslutning vid anslutning till kärnan"
 
-#: ../src/common/quassel.cpp:331
+#: ../src/common/quassel.cpp:333
 msgctxt "Quassel|"
 msgid "The address(es) quasselcore will listen on."
 msgstr "Adresserna där quasselcore ska lyssna."
 
-#: ../src/common/quassel.cpp:331
+#: ../src/common/quassel.cpp:333
 msgctxt "Quassel|"
 msgid "<address>[,<address>[,...]]"
 msgstr "<address>[,<address>[,...]]"
 
-#: ../src/common/quassel.cpp:332
+#: ../src/common/quassel.cpp:334
 msgctxt "Quassel|"
 msgid "The port quasselcore will listen at."
 msgstr "Porten som quasselcore ska lyssna på."
 
-#: ../src/common/quassel.cpp:332 ../src/common/quassel.cpp:345
-#: ../src/common/quassel.cpp:358
+#: ../src/common/quassel.cpp:334 ../src/common/quassel.cpp:347
+#: ../src/common/quassel.cpp:360
 msgctxt "Quassel|"
 msgid "port"
 msgstr "port"
 
-#: ../src/common/quassel.cpp:333
+#: ../src/common/quassel.cpp:335
 msgctxt "Quassel|"
 msgid "Don't restore last core's state."
 msgstr "Återställ inte den senaste kärnans tillstånd."
 
-#: ../src/common/quassel.cpp:334
+#: ../src/common/quassel.cpp:336
 msgctxt "Quassel|"
 msgid "Load configuration from environment variables."
 msgstr "Läs in konfiguration från miljövariabler."
 
-#: ../src/common/quassel.cpp:335
+#: ../src/common/quassel.cpp:337
 msgctxt "Quassel|"
 msgid "Switch storage backend (migrating data if possible)."
 msgstr "Byt lagringssystem (migrera data om möjligt)."
 
-#: ../src/common/quassel.cpp:335
+#: ../src/common/quassel.cpp:337
 msgctxt "Quassel|"
 msgid "backendidentifier"
 msgstr "backendidentifier"
 
-#: ../src/common/quassel.cpp:336
+#: ../src/common/quassel.cpp:338
 msgctxt "Quassel|"
 msgid "Select authentication backend."
 msgstr "Välj autentiseringssystem."
 
-#: ../src/common/quassel.cpp:336
+#: ../src/common/quassel.cpp:338
 msgctxt "Quassel|"
 msgid "authidentifier"
 msgstr "authidentifier"
 
-#: ../src/common/quassel.cpp:337
+#: ../src/common/quassel.cpp:339
 msgctxt "Quassel|"
 msgid "Starts an interactive session to add a new core user."
 msgstr "Startar en interaktiv session för att lägga till en ny kärnanvändare."
 
-#: ../src/common/quassel.cpp:339
+#: ../src/common/quassel.cpp:341
 msgctxt "Quassel|"
 msgid ""
 "Starts an interactive session to change the password of the user identified "
 "by <username>."
 msgstr "Startar en interaktiv session för att ändra lösenordet för användaren som identifieras av <username>."
 
-#: ../src/common/quassel.cpp:340
+#: ../src/common/quassel.cpp:342
 msgctxt "Quassel|"
 msgid "username"
 msgstr "användarnamn"
 
-#: ../src/common/quassel.cpp:341
+#: ../src/common/quassel.cpp:343
 msgctxt "Quassel|"
 msgid ""
 "Use users' quasselcore username as ident reply. Ignores each user's "
 "configured ident setting."
 msgstr "Använd användarnas quasselcore-användarnamn som ident-svar. Ignorerar varje användares konfigurerade ident-inställning."
 
-#: ../src/common/quassel.cpp:342
+#: ../src/common/quassel.cpp:344
 msgctxt "Quassel|"
 msgid "Enable internal ident daemon."
 msgstr "Aktivera den interna ident-tjänsten."
 
-#: ../src/common/quassel.cpp:344
+#: ../src/common/quassel.cpp:346
 msgctxt "Quassel|"
 msgid ""
 "The port quasselcore will listen at for ident requests. Only meaningful with"
 " --ident-daemon."
 msgstr "Porten som quasselcore ska lyssna på för ident-begäranden. Meningsfull endast med --ident-daemon."
 
-#: ../src/common/quassel.cpp:347
+#: ../src/common/quassel.cpp:349
 msgctxt "Quassel|"
 msgid ""
 "The address(es) quasselcore will listen on for ident requests. Same format "
 "as --listen."
 msgstr "Adresserna där quasselcore ska lyssna efter ident-begäranden. Samma format som --listen."
 
-#: ../src/common/quassel.cpp:347 ../src/common/quassel.cpp:350
-#: ../src/common/quassel.cpp:359
+#: ../src/common/quassel.cpp:349 ../src/common/quassel.cpp:352
+#: ../src/common/quassel.cpp:361
 msgctxt "Quassel|"
 msgid "<address>[,...]"
 msgstr "<address>[,...]"
 
-#: ../src/common/quassel.cpp:348
+#: ../src/common/quassel.cpp:350
 msgctxt "Quassel|"
 msgid ""
 "Enable oidentd integration. In most cases you should also enable --strict-"
 "ident."
 msgstr "Aktivera oidentd-integrering. I de flesta fall bör du också aktivera --strict-ident."
 
-#: ../src/common/quassel.cpp:349
+#: ../src/common/quassel.cpp:351
 msgctxt "Quassel|"
 msgid "Set path to oidentd configuration file."
 msgstr "Ange sökvägen till oidentd-konfigurationsfilen."
 
-#: ../src/common/quassel.cpp:349
+#: ../src/common/quassel.cpp:351
 msgctxt "Quassel|"
 msgid "file"
 msgstr "fil"
 
-#: ../src/common/quassel.cpp:350
+#: ../src/common/quassel.cpp:352
 msgctxt "Quassel|"
 msgid "Set IP range from which proxy protocol definitions are allowed"
 msgstr "Ange IP-intervallet varifrån proxyprotokolldefinitioner tillåts"
 
-#: ../src/common/quassel.cpp:351
+#: ../src/common/quassel.cpp:353
 msgctxt "Quassel|"
 msgid "Require SSL for remote (non-loopback) client connections."
 msgstr "Kräv SSL för fjärrklientanslutningar (icke-loopback)."
 
-#: ../src/common/quassel.cpp:352
+#: ../src/common/quassel.cpp:354
 msgctxt "Quassel|"
 msgid "Specify the path to the SSL certificate."
 msgstr "Ange sökvägen till SSL-certifikatet."
 
-#: ../src/common/quassel.cpp:353 ../src/common/quassel.cpp:356
+#: ../src/common/quassel.cpp:355 ../src/common/quassel.cpp:358
 msgctxt "Quassel|"
 msgid "Specify the path to the SSL key."
 msgstr "Ange sökvägen till SSL-nyckeln."
 
-#: ../src/common/quassel.cpp:354
+#: ../src/common/quassel.cpp:356
 msgctxt "Quassel|"
 msgid "Require TLS for remote (non-loopback) client connections."
 msgstr "Kräv TLS för fjärranslutningar från klienter utanför den lokala återkopplingsadressen."
 
-#: ../src/common/quassel.cpp:355
+#: ../src/common/quassel.cpp:357
 msgctxt "Quassel|"
 msgid "Specify the path to the TLS certificate."
 msgstr "Ange sökvägen till TLS-certifikatet."
 
-#: ../src/common/quassel.cpp:357
+#: ../src/common/quassel.cpp:359
 msgctxt "Quassel|"
 msgid "Enable metrics API."
 msgstr "Aktivera API för mätvärden."
 
-#: ../src/common/quassel.cpp:358
+#: ../src/common/quassel.cpp:360
 msgctxt "Quassel|"
 msgid ""
 "The port quasselcore will listen at for metrics requests. Only meaningful "
 "with --metrics-daemon."
 msgstr "Porten där quasselcore ska lyssna efter mätvärdesförfrågningar. Används bara med --metrics-daemon."
 
-#: ../src/common/quassel.cpp:359
+#: ../src/common/quassel.cpp:361
 msgctxt "Quassel|"
 msgid ""
 "The address(es) quasselcore will listen on for metrics requests. Same format"
 " as --listen."
 msgstr "Adresserna där quasselcore ska lyssna efter mätvärdesförfrågningar. Samma format som --listen."
 
-#: ../src/common/quassel.cpp:365
+#: ../src/common/quassel.cpp:367
 msgctxt "Quassel|"
 msgid "Supports one of Debug|Info|Warning|Error; default is Info."
 msgstr "Stöder ett av Debug|Info|Warning|Error; standard är Info."
 
-#: ../src/common/quassel.cpp:365
+#: ../src/common/quassel.cpp:367
 msgctxt "Quassel|"
 msgid "level"
 msgstr "nivå"
 
-#: ../src/common/quassel.cpp:366
+#: ../src/common/quassel.cpp:368
 msgctxt "Quassel|"
 msgid "Log to a file."
 msgstr "Logga till en fil."
 
-#: ../src/common/quassel.cpp:368
+#: ../src/common/quassel.cpp:370
 msgctxt "Quassel|"
 msgid "Log to syslog."
 msgstr "Logga till syslog."
 
-#: ../src/common/quassel.cpp:373
+#: ../src/common/quassel.cpp:375
 msgctxt "Quassel|"
 msgid "Enable debug output."
 msgstr "Aktivera felsökningsutdata."
 
-#: ../src/common/quassel.cpp:376
+#: ../src/common/quassel.cpp:378
 msgctxt "Quassel|"
 msgid "Enables debugging for bufferswitches."
 msgstr "Aktiverar felsökning för buffertbyten."
 
-#: ../src/common/quassel.cpp:377
+#: ../src/common/quassel.cpp:379
 msgctxt "Quassel|"
 msgid "Enables debugging for models."
 msgstr "Aktiverar felsökning för modeller."
 
-#: ../src/common/quassel.cpp:382
+#: ../src/common/quassel.cpp:384
 msgctxt "Quassel|"
 msgid ""
 "Enable logging of all raw IRC messages to debug log, including passwords!  "
 "In most cases you should also set --loglevel Debug"
 msgstr "Aktivera loggning av alla råa IRC-meddelanden till felsökningsloggen, inklusive lösenord! I de flesta fall bör du också ange --loglevel Debug"
 
-#: ../src/common/quassel.cpp:383
+#: ../src/common/quassel.cpp:385
 msgctxt "Quassel|"
 msgid "Limit raw IRC logging to this network ID.  Implies --debug-irc"
 msgstr "Begränsa rå IRC-loggning till detta nätverks-id. Medför --debug-irc"
 
-#: ../src/common/quassel.cpp:383 ../src/common/quassel.cpp:385
+#: ../src/common/quassel.cpp:385 ../src/common/quassel.cpp:387
 msgctxt "Quassel|"
 msgid "database network ID"
 msgstr "databasens nätverks-ID"
 
-#: ../src/common/quassel.cpp:384
+#: ../src/common/quassel.cpp:386
 msgctxt "Quassel|"
 msgid ""
 "Enable logging of all parsed IRC messages to debug log, including passwords!"
 "  In most cases you should also set --loglevel Debug"
 msgstr "Aktivera loggning av alla tolkade IRC-meddelanden till felsökningsloggen, inklusive lösenord! I de flesta fall bör du också ange --loglevel Debug"
 
-#: ../src/common/quassel.cpp:385
+#: ../src/common/quassel.cpp:387
 msgctxt "Quassel|"
 msgid ""
 "Limit parsed IRC logging to this network ID.  Implies --debug-irc-parsed"
 msgstr "Begränsa tolkad IRC-loggning till detta nätverks-id. Medför --debug-irc-parsed"
 
-#: ../src/common/quassel.cpp:392
+#: ../src/common/quassel.cpp:394
 msgctxt "Quassel|"
 msgid "Quassel IRC is a modern, distributed IRC client."
 msgstr "Quassel IRC är en modern, distribuerad IRC-klient."
